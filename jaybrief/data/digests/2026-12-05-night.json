@@ -1,0 +1,182 @@
+{
+ "generated_at": "2026-12-05T12:22:58Z",
+ "date": "2026-12-05",
+ "edition": "night",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아 젠슨 황 CEO를 둘러싼 미국 의회의 조사와 대중국 수출 규제 리스크가 심화되면서 반도체 섹터 전반의 불확실성이 확대되고 있습니다. TSMC는 지정학적 리스크와 AI 투자 둔화 우려로 외국인 자금 이탈이 가속화되는 모습입니다.",
+   "stories": [
+    {
+     "headline": "젠슨 황 엔비디아 CEO, 미 의회 청문회서 대중국 사업 관련 불확실성 증폭",
+     "facts": [
+      "젠슨 황 CEO가 비공개 의회 청문회에서 중국 유출 의혹 관련 답변을 260차례 회피함",
+      "미 의회가 엔비디아에 대한 수출 통제 강화를 예고함",
+      "엔비디아가 내부 통제 약점을 이유로 분기 보고서 제출을 지연함"
+     ],
+     "interpretation": "의회 청문회에서의 불투명한 대응은 규제 당국의 압박 강도를 높이는 요인이며, 이는 엔비디아의 대중국 매출 타격 및 컴플라이언스 비용 증가로 이어질 수 있음",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "10일 예정된 하원 정보위원회 비공개 청문회 결과 및 수출 통제 세부 지침 발표 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b841fdc050c94ff8",
+      "87f9baf91c6099d5",
+      "94afc617a4312fcf",
+      "9e873e11e7f3f6da"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "TSMC, AI 반도체 수요에도 불구하고 외국인 투자자 이탈 지속",
+     "facts": [
+      "TSMC 주가 올해 50% 상승했으나 외국인 보유 비중은 20년 만에 최저 수준",
+      "미국의 대중국 수출 규제와 글로벌 AI 투자 열기 둔화가 자금 유입 제약"
+     ],
+     "interpretation": "실적 개선세에도 불구하고 지정학적 리스크와 AI 산업의 성장 둔화 우려가 겹치며 수급 불안정이 심화되는 국면",
+     "affected_company_ids": [
+      "tsmc"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "글로벌 AI 인프라 투자 규모의 실제 집행 데이터 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "86258330ce6cbbde"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "중국 AI 기업들의 엔비디아 GPU 우회 확보 시도와 프로젝트 보류",
+     "facts": [
+      "중국 AI 기업들이 엔비디아 데스크톱 GPU 1000만개 이상 주문",
+      "엔비디아는 의회 감시 강화에 따라 중국향 서버 개발 프로젝트를 보류함"
+     ],
+     "interpretation": "미국의 규제망을 피하려는 중국의 우회 수요가 존재하나, 엔비디아는 정치적 리스크를 고려해 중국 사업 확장을 극도로 자제하는 상황",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "supply_chain",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "미 상무부의 추가적인 데스크톱 GPU 수출 통제 조치 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "9506354c59ca5dff"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "빅테크 기업들의 AI 책임론이 부상하는 가운데, 삼성전자의 데이터센터 냉각 솔루션 인수 추진 등 AI 인프라 효율화 및 보안 강화 움직임이 활발합니다.",
+   "stories": [
+    {
+     "headline": "삼성전자, 미국 데이터센터 냉각업체 모덱서스 인수 추진",
+     "facts": [
+      "삼성전자가 모덱서스 솔루션스 인수를 위한 막바지 협상 중",
+      "데이터센터 공조 사업 확대를 통해 AI 인프라 시장 공략 강화"
+     ],
+     "interpretation": "AI 데이터센터의 전력 효율 및 냉각 수요가 급증함에 따라 관련 하드웨어 역량을 내재화하여 인프라 시장에서의 경쟁력을 확보하려는 전략",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "인수 완료 발표 및 향후 데이터센터 솔루션 통합 시너지 효과",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "8a5ef64f00801804"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "빅테크 기업들, 영국 국왕과 함께 AI 개발 10대 원칙 발표",
+     "facts": [
+      "엔비디아, MS, 구글, 아마존 등 주요 빅테크가 '덤프리스 하우스 AI 원칙'에 서명",
+      "인간의 통제권과 책임 강화를 핵심 원칙으로 설정"
+     ],
+     "interpretation": "AI 기술의 급격한 발전에 따른 사회적·윤리적 우려를 선제적으로 대응하여 규제 리스크를 완화하려는 기업들의 공동 대응",
+     "affected_company_ids": [
+      "nvidia",
+      "microsoft",
+      "alphabet",
+      "amazon"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "해당 원칙이 실제 기업들의 AI 개발 프로세스 및 거버넌스에 반영되는지 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "262e029cccb7e042"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "b841fdc050c94ff8",
+   "title": "Jensen Huang’s drubbing in Washington has open-source AI developers on edge",
+   "url": "https://www.cnbc.com/2026/12/05/jensen-huang-dc-hearings-china-open-weight-ai-models.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "86258330ce6cbbde",
+   "title": "주가 50% 폭등했는데도 저평가…외국인들, 삼전닉스 이어 TSMC까지 떠나는 이유",
+   "url": "https://www.etnews.com/20261205000119",
+   "source": "전자신문"
+  },
+  {
+   "id": "9506354c59ca5dff",
+   "title": "중국 AI 기업, 규제 돌파 위해 엔비디아 데스크톱 GPU 1000만개 주문",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218136",
+   "source": "AI타임스"
+  },
+  {
+   "id": "262e029cccb7e042",
+   "title": "영국 국왕, 빅테크들과 AI 개발 10대 원칙 발표…\"통제권과 책임은 인간에게\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218137",
+   "source": "AI타임스"
+  },
+  {
+   "id": "87f9baf91c6099d5",
+   "title": "젠슨 황도 청문회선 '모르쇠'…“기억 안 난다” 138번, “모른다” 122번",
+   "url": "https://www.etnews.com/20261205000109",
+   "source": "전자신문"
+  },
+  {
+   "id": "94afc617a4312fcf",
+   "title": "Nvidia says past control assessments can't be relied on, reviews 'controlled products in Taiwan'",
+   "url": "https://www.digitimes.com/news/a20261205VL202/nvidia-taiwan-investigation-2026-shipments.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "9e873e11e7f3f6da",
+   "title": "美 하원 정보위 \"젠슨 황, 10일 비공개 청문회 출석\"",
+   "url": "https://zdnet.co.kr/view/?no=20261205090858",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "8a5ef64f00801804",
+   "title": "삼성전자, AI 데이터센터 냉각업체 인수 막바지 협상",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218144",
+   "source": "AI타임스"
+  }
+ ]
+}

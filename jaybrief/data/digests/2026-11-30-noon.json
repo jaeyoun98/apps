@@ -1,0 +1,161 @@
+{
+ "generated_at": "2026-11-30T03:35:36Z",
+ "date": "2026-11-30",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 데이터센터 수요 급증에 따른 파운드리 가동률 상승과 메모리 업계의 HBM 경쟁 심화, 그리고 미국 정부의 대중국 및 동남아시아 AI 칩 수출 통제 강화가 주요 이슈입니다.",
+   "stories": [
+    {
+     "headline": "미국, 동남아시아 대상 AI 칩 수출 통제 강화 및 아마존의 자체 칩 외부 판매 추진",
+     "facts": [
+      "미국 상무부 BIS가 인도네시아, 말레이시아, 싱가포르 등 동남아 국가로의 고급 AI 칩 수출에 라이선스를 요구하는 원격 접속 규정을 신설함",
+      "아마존이 자체 AI 칩 'Trainium'을 2027년 말부터 외부 기업 데이터센터에 공급할 계획임"
+     ],
+     "interpretation": "미국의 수출 통제는 NVIDIA의 동남아 시장 매출에 불확실성을 높이며, 아마존의 자체 칩 외부 판매는 클라우드 인프라 시장에서 NVIDIA의 독점적 지위에 대한 직접적인 도전으로 작용할 전망임",
+     "affected_company_ids": [
+      "nvidia",
+      "tsmc",
+      "amazon"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국의 추가적인 수출 통제 범위 확대 여부와 아마존 Trainium의 실제 시장 점유율 확보 속도를 확인해야 함",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "3cfd590cf4b465c6",
+      "371695d394f8d0ff"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "SK하이닉스, HBM 경쟁력 강화를 위한 TSMC 출신 인재 영입 및 특허 방어",
+     "facts": [
+      "SK하이닉스가 HBM 및 AI 연구 분야 강화를 위해 TSMC 3nm 공정 인재를 대상으로 채용 캠페인을 진행함",
+      "SK하이닉스가 NPE 'Monolithic 3D'의 미국 특허 2건에 대해 결정계 재심사를 청구함"
+     ],
+     "interpretation": "HBM 시장 주도권 유지를 위해 공정 기술 인력을 확보하려는 전략이며, 특허 재심사 청구는 향후 발생할 수 있는 지식재산권 분쟁 리스크를 선제적으로 관리하려는 조치임",
+     "affected_company_ids": [
+      "sk-hynix",
+      "tsmc"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "HBM 공정 기술 인력 확보 성과와 미국 내 특허 재심사 결과가 향후 기술 격차에 미칠 영향을 주시해야 함",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "3ce37e5e5b52ec3f",
+      "edcf5de1af45119b"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "삼성전자, DX·DS 조직 개편 및 AI 로봇 상용화 추진",
+     "facts": [
+      "삼성전자가 DX·DS 부문 조직 개편을 통해 M&A와 B2B 사업을 강화하고 DS 부문 개발 지휘 체계를 일원화함",
+      "삼성전자가 내년 1월 CES 2027에서 자체 개발한 첫 휴머노이드 로봇을 공개할 계획임"
+     ],
+     "interpretation": "조직 개편은 AI 및 프리미엄 제품 중심의 사업 효율성을 높이기 위한 전략이며, 휴머노이드 로봇 진출은 폴더블폰 등에서 축적된 초정밀 가공 기술을 로봇 분야로 확장하려는 시도로 판단됨",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "조직 개편 이후 DS 부문의 실적 개선 속도와 CES에서 공개될 로봇의 상용화 가능성을 확인해야 함",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b2a6351e1305c9dd",
+      "56d0d61adb9067d5"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "생성형 AI 모델의 성능 고도화 경쟁과 함께 기업들의 AI 도입에 따른 보안 및 데이터 관리 수요가 증가하고 있습니다.",
+   "stories": [
+    {
+     "headline": "구글 제미나이 성능 도약 및 AI 에이전트 시장 경쟁 가속화",
+     "facts": [
+      "구글의 '제미나이 4 네온'이 코딩과 추론 성능 평가에서 최상위권을 기록함",
+      "구글 AI 수장이 최근 성능 개선이 AI 스스로 이루어지고 있으며 AGI를 목표로 한다고 밝힘"
+     ],
+     "interpretation": "구글의 AI 모델 성능 향상은 오픈AI 및 앤트로픽과의 선두 경쟁을 심화시키며, AI 에이전트 중심의 시장 재편을 가속화할 것으로 보임",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "제미나이 4 네온의 실제 기업용 서비스 적용 사례와 경쟁사들의 대응 모델 출시 여부를 확인해야 함",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fbbdbc9f4d698ca4",
+      "da96bc0c59532b5c"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "3cfd590cf4b465c6",
+   "title": "Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity",
+   "url": "https://www.digitimes.com/news/a20261130PD200/nvidia-capacity-2026-asic-tsmc.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "b2a6351e1305c9dd",
+   "title": "삼성전자, DX·DS 조직 개편…M&A·B2B 강화",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=65992",
+   "source": "디일렉"
+  },
+  {
+   "id": "371695d394f8d0ff",
+   "title": "아마존, 자체 AI 칩 외부 판매 추진…엔비디아에 도전장",
+   "url": "https://zdnet.co.kr/view/?no=20261130101041",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "3ce37e5e5b52ec3f",
+   "title": "SK Hynix targets TSMC 3nm talent for customized HBM expansion",
+   "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "edcf5de1af45119b",
+   "title": "SK하이닉스, 모노리식3D 美ITC 쟁점특허 12건 모두 재심사 청구",
+   "url": "https://zdnet.co.kr/view/?no=20261129232733",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "fbbdbc9f4d698ca4",
+   "title": "\"구글 AI가 달라졌다\"…제미나이 성능 도약 비결은",
+   "url": "https://zdnet.co.kr/view/?no=20261130083007",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "da96bc0c59532b5c",
+   "title": "구글 AI 수장 \"최근 성능 개선 AI 스스로 이뤄…AGI 목표\"",
+   "url": "https://www.hankyung.com/article/2026113079367",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "56d0d61adb9067d5",
+   "title": "삼성전자, CES서 첫 휴머노이드 공개…로봇 손에 폴더블 기술",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217915",
+   "source": "AI타임스"
+  }
+ ]
+}
