@@ -1,0 +1,333 @@
+{
+ "generated_at": "2026-12-04T04:40:00Z",
+ "date": "2026-12-04",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아의 대중국 수출 통제 이슈가 상원 청문회로 확대되며 지정학적 리스크가 부각되었고, 국내 메모리 반도체 기업들은 AI 수익성 우려로 주가 변동성을 겪음. 한편, 엣지 AI 및 차세대 메모리 분야에서의 기술 협력과 수출 성과는 지속됨.",
+   "stories": [
+    {
+     "headline": "엔비디아 젠슨 황 CEO, 상원 청문회서 대중국 수출 통제 및 지배구조 집중 추궁",
+     "facts": [
+      "젠슨 황 CEO가 미국 상원 은행위원회 청문회에 출석함",
+      "엔비디아 칩의 중국 밀수 사실을 인정했으나 고의적 판매는 부인함",
+      "엔비디아가 수출 조건 초안을 중국 기업과 공유했다는 의혹이 제기됨"
+     ],
+     "interpretation": "미국 정부의 대중국 반도체 규제 강도가 높아지는 가운데 엔비디아의 책임론이 부각됨. 이는 향후 엔비디아의 중국 매출 감소 및 규제 비용 증가로 이어질 수 있는 리스크 요인임.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미 상무부의 추가적인 대중국 수출 규제 강화 조치 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f2786419d0f2b742",
+      "aaf464ffc533219d",
+      "d6b2d12d277c1773",
+      "654ad45e2ab01e20",
+      "2ae15ea66bdee4b7",
+      "f3aac32c87e163bc",
+      "5b8cdd2d547f895b",
+      "1098c567688a7147",
+      "e1995f968851e479",
+      "8547c987bfa8c693",
+      "79df1bd78eb42700"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AI 산업 수익성 우려 재부각에 삼성전자·SK하이닉스 주가 약세",
+     "facts": [
+      "챗GPT 개발사 오픈AI의 매출 부진 소식이 전해짐",
+      "4일 오후 삼성전자와 SK하이닉스 주가가 각각 3%대 하락함"
+     ],
+     "interpretation": "AI 인프라 투자에 대한 회수 시점이 불확실해지면서 메모리 반도체 수요의 지속성에 대한 시장의 의구심이 커짐. 단기적으로 국내 반도체 주가에 하방 압력으로 작용함.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "주요 AI 기업들의 차기 분기 실적 및 AI 인프라 투자 계획 수정 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5e11fb081e497693"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "AWS, 차세대 HBM 공급 위해 삼성전자·SK하이닉스와 협상 중",
+     "facts": [
+      "AWS가 Trainium4 AI 가속기를 위한 HBM4 및 HBM4E 공급을 논의 중임"
+     ],
+     "interpretation": "클라우드 서비스 제공업체(CSP)들의 자체 AI 칩 개발이 가속화되면서 차세대 메모리 확보 경쟁이 치열해지고 있음. 이는 국내 메모리 기업의 장기적인 수주 모멘텀임.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix",
+      "amazon"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "AWS의 차세대 AI 칩 양산 시점 및 HBM 공급사 최종 선정 결과",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "6257c796de31c863"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "시높시스, 엔비디아 AI 활용해 칩 검증 효율 11배 향상",
+     "facts": [
+      "시높시스가 엔비디아 네모트론 모델을 칩 검증에 적용함",
+      "프런티어 모델 대비 토큰 효율을 11배 높였다고 발표함"
+     ],
+     "interpretation": "반도체 설계 및 검증 과정에 AI 도입이 가속화됨. 엔비디아의 AI 생태계가 반도체 설계 자동화(EDA) 영역까지 확장되며 기술적 우위를 공고히 하고 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "AI 기반 설계 툴 도입에 따른 반도체 개발 기간 단축 성과",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5cda44209b1eff3b"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 모델의 안전성 문제가 대두되며 오픈웨이트 정책에 변화가 감지되고, 양자컴퓨팅 발전에 따른 암호화 체계 전환이 시급한 과제로 부상함. AWS 등 빅테크는 AI 에이전트 중심의 클라우드 인프라 재설계에 집중함.",
+   "stories": [
+    {
+     "headline": "미국 빅테크 및 정부, 양자내성암호(PQC)로의 신속한 전환 촉구",
+     "facts": [
+      "미 국가안보국(NSA)이 AI 발견으로 기존 암호체계가 위협받는다고 경고함",
+      "오픈AI, 앤트로픽, 구글 등 8개사가 PQC 전환 공동성명을 발표함",
+      "글로벌 은행권의 보안 체계 교체 비용이 최대 33조원에 달할 전망"
+     ],
+     "interpretation": "AI 기술의 발전이 기존 보안 인프라를 무력화할 수 있다는 위기감이 고조됨. 보안 관련 SW 및 인프라 교체 수요가 급증할 것으로 예상되며 관련 기업들에 기회이자 비용 부담이 될 것임.",
+     "affected_company_ids": [
+      "alphabet",
+      "microsoft"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "기업들의 실제 PQC 도입 속도 및 관련 보안 솔루션 시장의 성장세",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4aefc1967cf06777",
+      "90a142c231fe6e16",
+      "081aaff83d4123aa",
+      "3a378ff951325bb0",
+      "c9ddabeb3538b8cb"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AWS, AI 에이전트 시대 맞춰 클라우드 인프라 전면 재설계",
+     "facts": [
+      "AWS가 데이터센터 네트워크, 스토리지 아키텍처를 AI 에이전트 중심으로 변경함",
+      "자체 AI 반도체와 AI 모델을 공동 설계하여 성능과 비용 효율을 개선함"
+     ],
+     "interpretation": "클라우드 사업자들이 AI 에이전트의 효율적 운영을 위해 인프라 하드웨어와 소프트웨어의 수직 계열화를 강화하고 있음. 이는 클라우드 서비스의 경쟁력을 결정짓는 핵심 요소임.",
+     "affected_company_ids": [
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "AWS의 인프라 재설계가 실제 고객의 비용 절감 및 성능 향상으로 이어지는지 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fda990b755b66b34",
+      "3831cafa463903e8",
+      "b6d560b8a1d41a4f",
+      "758af77d85248619"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "딥시크, AI 안전 문제로 고성능 모델 오픈웨이트 공개 제한",
+     "facts": [
+      "딥시크가 위험 수준에 따라 모델 가중치 공개를 제한하는 정책을 마련함",
+      "사이버 공격 및 생물학적 위협 등을 이유로 꼽음"
+     ],
+     "interpretation": "오픈 소스 AI 진영에서도 안전성 관리가 핵심 이슈로 부상함. 모델 성능 경쟁에서 안전성 규제로 패러다임이 이동하고 있으며, 이는 AI 개발 속도에 제약이 될 수 있음.",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "다른 오픈 소스 AI 기업들의 유사한 안전 정책 도입 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "21874d1e4bbd666e"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "5cda44209b1eff3b",
+   "title": "시높시스, 엔비디아 AI로 칩 검증 토큰 효율 11배 향상",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66357",
+   "source": "디일렉"
+  },
+  {
+   "id": "4aefc1967cf06777",
+   "title": "\"시간 없다\" 美 빅테크, 양자내성암호 조속 전환 이례적 촉구",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66359",
+   "source": "디일렉"
+  },
+  {
+   "id": "f2786419d0f2b742",
+   "title": "젠슨 황, 상원서 여야 집중 추궁...\"수출 관리, 게임용 칩 기업 수준\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218083",
+   "source": "AI타임스"
+  },
+  {
+   "id": "5e11fb081e497693",
+   "title": "[ET특징주] 오전까진 '불기둥', 오후되자 '털썩'…삼성전자·SK하이닉스 약세 전환",
+   "url": "https://www.etnews.com/20261204000185",
+   "source": "전자신문"
+  },
+  {
+   "id": "6257c796de31c863",
+   "title": "AWS in talks with Samsung, SK Hynix for next-gen HBM",
+   "url": "https://www.digitimes.com/news/a20261204VL222/aws-amazon-hbm-sk-hynix-samsung.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "aaf464ffc533219d",
+   "title": "젠슨 황發 거세지는 中 수출 통제…삼성·SK도 영향권",
+   "url": "https://zdnet.co.kr/view/?no=20261204103722",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "d6b2d12d277c1773",
+   "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "654ad45e2ab01e20",
+   "title": "Jensen Huang faces bipartisan Senate questioning on smuggling, Megaspeed ties and his reinstatement",
+   "url": "https://www.digitimes.com/news/a20261204VL200/nvidia-ceo-chips-jensen-huang-2025.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "fda990b755b66b34",
+   "title": "AI에 맞춰 클라우드의 모든 것을 재설계하는 AWS",
+   "url": "https://byline.network/2026/12/3-496/",
+   "source": "바이라인네트워크"
+  },
+  {
+   "id": "f3aac32c87e163bc",
+   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "5b8cdd2d547f895b",
+   "title": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "1098c567688a7147",
+   "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "2ae15ea66bdee4b7",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "90a142c231fe6e16",
+   "title": "AI 암호화 위협에 은행권 최대 33조 부담...암호화폐 시총 263조 증발",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218105",
+   "source": "AI타임스"
+  },
+  {
+   "id": "21874d1e4bbd666e",
+   "title": "딥시크, AI 안전 문제로 고성능 모델의 오픈웨이트 공개 제한 방침",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218098",
+   "source": "AI타임스"
+  },
+  {
+   "id": "3831cafa463903e8",
+   "title": "AI 시대, AWS 파트너의 변신",
+   "url": "https://byline.network/2026/12/3-498/",
+   "source": "바이라인네트워크"
+  },
+  {
+   "id": "b6d560b8a1d41a4f",
+   "title": "사람 대신 성과로 돈 번다…한국 AWS 파트너, AI 시대 사업 모델 전환",
+   "url": "https://zdnet.co.kr/view/?no=20261204102257",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "e1995f968851e479",
+   "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+   "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "8547c987bfa8c693",
+   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "79df1bd78eb42700",
+   "title": "What Huang said. What senators asked: Visualization",
+   "url": "https://www.cnbc.com/2026/12/03/what-huang-said-what-senators-asked-visualization.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "3a378ff951325bb0",
+   "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+   "source": "The Register"
+  },
+  {
+   "id": "c9ddabeb3538b8cb",
+   "title": "The NSA's six steps to prepare for post-quantum cryptography",
+   "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "081aaff83d4123aa",
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "758af77d85248619",
+   "title": "\"AI로 속도 내려면 먼저 늦춰라\"…AWS 부사장이 말하는 에이전트 잘쓰는법",
+   "url": "https://www.hankyung.com/article/202612048589i",
+   "source": "한국경제 IT"
+  }
+ ]
+}

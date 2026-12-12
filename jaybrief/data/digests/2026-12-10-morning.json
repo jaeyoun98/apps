@@ -1,0 +1,141 @@
+{
+ "generated_at": "2026-12-10T00:13:59Z",
+ "date": "2026-12-10",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 섹터는 AI 수요에 따른 실적 성장세가 지속되는 가운데, 주요 기업의 지배구조 리스크와 규제 이슈가 투자 심리에 영향을 미치고 있음.",
+   "stories": [
+    {
+     "headline": "브로드컴, AI 반도체 수요 폭증으로 시장 예상치 상회하는 실적 달성",
+     "facts": [
+      "2026회계연도 4분기 매출 354억 4,000만 달러 기록 (전년 동기 대비 97% 증가)",
+      "조정 주당순이익(Non-GAAP EPS) 3.91달러로 시장 예상치 상회",
+      "2027회계연도 1분기 매출 전망치를 약 387억 달러로 제시"
+     ],
+     "interpretation": "맞춤형 AI 프로세서 및 인프라 소프트웨어 수요가 실적 성장을 견인하고 있으며, AI 인프라 투자 기조가 여전히 강력함을 시사함.",
+     "affected_company_ids": [
+      "broadcom"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "AI 반도체 및 인프라 투자 수요가 향후 분기에도 지속적인 매출 성장으로 이어질지 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "55f428a523d4c664",
+      "da13bfed79c5dd73"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아, 젠슨 황 CEO 연봉 1달러로 삭감 및 분기보고서 제출",
+     "facts": [
+      "젠슨 황 CEO의 연봉을 1달러로 삭감하고 향후 주식 보상도 포기하기로 결정",
+      "내부 통제 문제로 지연되었던 분기보고서(10-Q)를 SEC에 제출",
+      "임시 CEO를 맡았던 CFO 등 주요 임원들에게 잔류 보너스 지급"
+     ],
+     "interpretation": "최근 국가안보 논란 및 경영진 리스크에 따른 지배구조 쇄신 의지를 시장에 보여주기 위한 상징적 조치로 판단됨.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "지배구조 개선 조치가 향후 SEC 및 정부 당국의 조사 결과에 미칠 영향과 경영 안정성 회복 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e27e9b56614f8e57",
+      "029ef8a63c80bd92",
+      "c4c4682cb825fd7e",
+      "99e62187c1433426"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 및 AI 에이전트 시장은 기업용 솔루션 출시와 함께 생태계 확장 경쟁이 치열해지고 있으며, 보안 및 데이터 활용 전략이 핵심 과제로 부상함.",
+   "stories": [
+    {
+     "headline": "구글, 기업용 '제미나이 에이전트' 출시 및 타사 모델 지원",
+     "facts": [
+      "기업용 '제미나이 에이전트' 전 세계 출시 및 업무 전담 AI 에이전트 '미니' 공개",
+      "오픈AI, 앤트로픽 모델 및 마이크로소프트 업무 소프트웨어 지원 포함"
+     ],
+     "interpretation": "AI 에이전트 시장 선점을 위해 폐쇄적인 생태계 대신 타사 모델과의 호환성을 강화하는 전략을 취하고 있음.",
+     "affected_company_ids": [
+      "alphabet",
+      "microsoft"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "기업 고객들이 구글의 에이전트 플랫폼을 얼마나 적극적으로 도입하고 타사 모델과의 연동성이 실제 업무 효율로 이어질지 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5cb6b67e4d5b0def",
+      "bb994bdbbf0d30d8"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "c4c4682cb825fd7e",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "55f428a523d4c664",
+   "title": "브로드컴, 매출 전망치 상회…AI가 견인",
+   "url": "https://www.etnews.com/20261210000034",
+   "source": "전자신문"
+  },
+  {
+   "id": "da13bfed79c5dd73",
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "e27e9b56614f8e57",
+   "title": "엔비디아, 젠슨황 연봉 1달러로 삭감",
+   "url": "https://www.etnews.com/20261210000031",
+   "source": "전자신문"
+  },
+  {
+   "id": "029ef8a63c80bd92",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "99e62187c1433426",
+   "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "5cb6b67e4d5b0def",
+   "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218273",
+   "source": "AI타임스"
+  },
+  {
+   "id": "bb994bdbbf0d30d8",
+   "title": "구글, 기업용 AI 에이전트 정식 출시…오픈AI·앤트로픽 모델도 지원",
+   "url": "https://www.etnews.com/20261210000026",
+   "source": "전자신문"
+  }
+ ]
+}

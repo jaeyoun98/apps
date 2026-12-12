@@ -1,0 +1,114 @@
+{
+ "generated_at": "2026-11-28T19:37:41Z",
+ "date": "2026-11-29",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아의 최첨단 AI 반도체 블랙웰이 수출 통제를 우회해 중국 데이터센터에서 발견되면서 대중국 수출 규제 준수 및 보안 리스크가 재부각됨.",
+   "stories": [
+    {
+     "headline": "엔비디아 블랙웰 서버, 중국 데이터센터에서 발견",
+     "facts": [
+      "수출 통제 대상인 블랙웰 및 블랙웰 울트라 탑재 서버가 상하이 데이터센터에서 발견됨",
+      "해당 서버를 보유한 기업들은 젠슨 황 전 CEO의 불륜 상대였던 앨리스 황과 연계됨",
+      "미국 상무부는 메가스피드 등 관련 기업을 수출통제 명단에 추가함"
+     ],
+     "interpretation": "수출 규제에도 불구하고 중국 내 첨단 AI 반도체 유입 경로가 확인됨에 따라 엔비디아의 컴플라이언스 관리 역량에 대한 시장의 의구심이 커질 수 있음. 향후 미 의회 청문회 등에서 수출 통제 준수 여부가 핵심 쟁점이 될 전망.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "다음 달 1일 하원 비공개 조사 및 3일 상원 청문회에서 엔비디아의 대중국 수출 통제 준수 관련 추가 증거 공개 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "8515c12772f08394",
+      "1cef21901db5f80f"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 서비스 확산에 따른 사회적 부작용과 AI 기술의 미래 위험성에 대한 경고가 이어짐.",
+   "stories": [
+    {
+     "headline": "메타 '뮤즈' 등 AI 에이전트 확산에 따른 서비스 산업 갈등",
+     "facts": [
+      "메타의 AI 에이전트 '뮤즈'가 영국에 출시되면서 식당 예약 선점 등 부작용 발생",
+      "일부 소상공인은 AI 봇 예약을 막기 위해 온라인 예약을 중단하고 전화 예약으로 회귀",
+      "아마존은 메타 뮤즈를 통한 자사 플랫폼 내 상품 구매를 차단함"
+     ],
+     "interpretation": "AI 에이전트가 실질적인 업무를 대행하면서 기존 서비스 산업의 운영 방식과 충돌하고 있음. 플랫폼 기업 간의 상호 차단 등 서비스 생태계 내 갈등이 가시화되고 있어 향후 규제 및 운영 정책 변화가 필요함.",
+     "affected_company_ids": [
+      "amazon",
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "메타와 아마존 간의 뮤즈 차단 해제 협상 결과 및 AI 에이전트 관련 각국 정부의 규제 도입 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "bb00122db278ea8e"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "유발 하라리, AI의 최대 위협으로 '집단적 치매' 경고",
+     "facts": [
+      "유발 하라리는 AI 발전이 인류의 현실 파악 능력을 상실케 하는 '집단적 치매'를 초래할 수 있다고 경고",
+      "인류가 이해할 수 없는 수준의 시스템이 현대 문명을 지배할 가능성 제기",
+      "AI 개발 시 인간의 의식과 행복에 대한 이해에도 투자가 병행되어야 한다고 강조"
+     ],
+     "interpretation": "AI 기술의 급격한 발전이 인류의 통제권 상실과 정신적 파괴를 야기할 수 있다는 철학적·사회적 경고가 지속됨. 이는 향후 AI 개발의 윤리적 가이드라인 및 규제 강화 논의에 영향을 줄 수 있음.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "unclear",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "AI 개발 기업들의 안전성 입증 체계 마련 및 인간 통제권 유지를 위한 기술적·제도적 대응책 발표.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "82eef1867cb7750a"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "8515c12772f08394",
+   "title": "\"밀반입 어렵다\"던 블랙웰 서버…앨리스 황 연계 中데이터센터서 발견",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66037",
+   "source": "디일렉"
+  },
+  {
+   "id": "1cef21901db5f80f",
+   "title": "\"美정보당국, 젠슨 황 불륜 상대 간첩 증거 찾지 못해\"",
+   "url": "https://zdnet.co.kr/view/?no=20261128130441",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "82eef1867cb7750a",
+   "title": "유발 하라리 \"AI 최대 위협은 '집단적 치매'...인류, 세상 이해 못할 것\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217900",
+   "source": "AI타임스"
+  },
+  {
+   "id": "bb00122db278ea8e",
+   "title": "메타 '뮤즈', 영국 상륙에 식당 온라인 예약 차단…아마존도",
+   "url": "https://www.etnews.com/20261128000042",
+   "source": "전자신문"
+  }
+ ]
+}

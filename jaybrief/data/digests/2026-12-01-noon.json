@@ -1,0 +1,261 @@
+{
+ "generated_at": "2026-12-01T01:16:01Z",
+ "date": "2026-12-01",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "메모리 시장의 가격 조정과 AI 인프라 공급망의 병목 현상이 지속되는 가운데, NVIDIA를 둘러싼 지정학적 리스크와 경영진 이슈가 주요 변수로 부상함.",
+   "stories": [
+    {
+     "headline": "NVIDIA, 미 의회 청문회 앞두고 법적 대응 및 수출 통제 강화",
+     "facts": [
+      "젠슨 황 CEO가 미 하원 외교·중국공산당·정보위원회 공동 청문회에 출석 예정",
+      "NVIDIA는 중국향 AI 칩 우회 수출 의혹을 차단하기 위해 GPU 추적 및 재고 모니터링 강화",
+      "청문회 대응을 위해 대형 로펌 및 법조계 전문가 영입"
+     ],
+     "interpretation": "미국 정부의 대중국 반도체 수출 통제 기조가 강화되는 가운데, NVIDIA의 대중국 사업 불확실성이 최고조에 달함. 청문회 결과에 따라 추가적인 수출 제한이나 경영진 책임론이 부각될 수 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "미 의회 청문회에서 제기될 구체적인 수출 통제 위반 혐의와 NVIDIA의 대응 논리 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "885873b6e18c2828",
+      "dc958a6fb9f104b5",
+      "f3c6b023afe48de8",
+      "d7e9a19363b051b5",
+      "675b68eca93733df",
+      "b8d6293c6b73e31a"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "메모리 가격 상승세 둔화 및 낸드 하락 전환",
+     "facts": [
+      "11월 128Gb MLC 낸드 평균가격 전월 대비 7.97% 하락",
+      "PC용 D램 가격 상승폭 크게 둔화",
+      "메모리 업계는 AI 수요에 힘입어 실적을 유지 중이나 중국 경쟁사의 기술 격차 추격 위협 존재"
+     ],
+     "interpretation": "메모리 사이클의 정점 통과 가능성이 제기됨. AI 서버향 수요는 견조하나 범용 메모리 시장의 공급 과잉과 가격 하락이 실적 모멘텀을 약화시킬 수 있음.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix",
+      "micron"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "주요 메모리 제조사의 다음 분기 가이던스 및 재고 수준 변화.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "2603c1bfee0f40a2",
+      "3534f2ac32f750c1"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "AI 인프라 투자 급증에 따른 광통신 장비 품귀 현상",
+     "facts": [
+      "AI 인프라 투자 확대로 광전송·광네트워크 장비 납기 18개월까지 연장",
+      "광네트워크 장비 가격 2026년 초 대비 약 50% 상승"
+     ],
+     "interpretation": "AI 데이터센터 확장이 GPU를 넘어 네트워크 인프라 전반의 공급망 병목으로 확산됨. 관련 장비 공급업체에는 수혜이나, 데이터센터 구축 속도에는 제약 요인으로 작용.",
+     "affected_company_ids": [
+      "broadcom"
+     ],
+     "event_type": "supply_chain",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "광통신 장비 공급망 병목이 AI 서버 출하량에 미치는 영향 확인.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1c6c16c57165b46f"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 모델의 안전성 확보를 위한 업계의 자정 노력과 함께, 기업용 AI 에이전트 서비스가 실질적인 업무 효율화 도구로 진화 중.",
+   "stories": [
+    {
+     "headline": "주요 AI 기업, 초지능 개발 속도 조절 및 안전 기준 마련 촉구",
+     "facts": [
+      "앤트로픽, 차세대 모델 사전학습 6주 연기 및 14일 대기 기간 도입",
+      "오픈AI, AI 지능 제한 및 업계 공동 안전 기준 마련 제안",
+      "재귀적 자기개선(RSI) 과정에서의 통제력 상실 우려가 주된 배경"
+     ],
+     "interpretation": "AI 기술 경쟁이 안전성 이슈로 전환되는 국면임. 기업들이 자발적으로 개발 속도를 조절하는 것은 규제 리스크를 선제적으로 방어하고 기술적 신뢰도를 높이려는 전략적 판단으로 해석됨.",
+     "affected_company_ids": [
+      "microsoft",
+      "alphabet"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "실제 AI 개발 속도 조절이 기업의 AI 모델 성능 향상 경쟁에 미치는 영향.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ae547f0102385da3",
+      "39749941c1e9bcde",
+      "47a85b6e22cfc4dd",
+      "fa1457a5c34a73fa",
+      "74926eb11193105b",
+      "18f544071f41860a"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "아마존, AI 에이전트 기반의 실질적 업무 자동화 서비스 확대",
+     "facts": [
+      "AWS, 고객 상담을 넘어 반품·환불 등 문제 해결을 수행하는 에이전틱 AI 기능 공개",
+      "아마존, 문서 편집 및 협업을 지원하는 AI 에이전트 생산성 소프트웨어 출시"
+     ],
+     "interpretation": "AI가 단순 정보 제공을 넘어 기업의 실제 업무 프로세스(B2B)를 대체하는 단계로 진입함. AWS의 클라우드 서비스 경쟁력 강화 및 기업 고객 락인 효과 기대.",
+     "affected_company_ids": [
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "신규 AI 에이전트 서비스의 실제 기업 고객 채택률 및 수익 기여도.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5b7c9ef4afb33459",
+      "b4f19aed44aa981c",
+      "819ac8eb14725170",
+      "854b1f109363fae7"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2603c1bfee0f40a2",
+   "title": "메모리 가격 상승세 주춤…낸드 하락 전환, D램도 상승폭 둔화",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66099",
+   "source": "디일렉"
+  },
+  {
+   "id": "1c6c16c57165b46f",
+   "title": "AI 열풍에 광통신장비도 '품귀'...납기 18개월까지 늘어",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66098",
+   "source": "디일렉"
+  },
+  {
+   "id": "885873b6e18c2828",
+   "title": "젠슨 황, 대형 로펌·의회 인사 영입해 美 청문회 대응 부심",
+   "url": "https://zdnet.co.kr/view/?no=20261201020216",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "3534f2ac32f750c1",
+   "title": "Chinese rivals threaten South Korea's memory chip lead",
+   "url": "https://www.digitimes.com/news/a20261130VL220/memory-chips-market-share-samsung-2027.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "dc958a6fb9f104b5",
+   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "f3c6b023afe48de8",
+   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "d7e9a19363b051b5",
+   "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "b8d6293c6b73e31a",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "675b68eca93733df",
+   "title": "Nvidia strengthens AI chip export controls as Jensen Huang heads to Congress",
+   "url": "https://www.cnbc.com/2026/11/30/nvidia-ai-chip-export-controls-jensen-huang.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "ae547f0102385da3",
+   "title": "앤트로픽, 미공개 '클로드' 암호 연구 공개...\"실질적 위협 없어\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217963",
+   "source": "AI타임스"
+  },
+  {
+   "id": "39749941c1e9bcde",
+   "title": "앤트로픽, 양자내성암호 취약점 발견...전문가 \"당장 위협은 없어\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217961",
+   "source": "AI타임스"
+  },
+  {
+   "id": "5b7c9ef4afb33459",
+   "title": "고객 문의 전에 문제 파악하고 환불한다…AWS, AI 고객상담 고도화",
+   "url": "https://zdnet.co.kr/view/?no=20261201092142",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "819ac8eb14725170",
+   "title": "[르포] 택배 분류부터 용접·신약 개발까지…AWS와 성장하는 피지컬 AI",
+   "url": "https://zdnet.co.kr/view/?no=20261201090426",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "47a85b6e22cfc4dd",
+   "title": "오픈AI \"AI가 인간보다 얼마나 똑똑해질지 제한해야\"...공동 기준 제안",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217959",
+   "source": "AI타임스"
+  },
+  {
+   "id": "fa1457a5c34a73fa",
+   "title": "앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217958",
+   "source": "AI타임스"
+  },
+  {
+   "id": "74926eb11193105b",
+   "title": "앤트로픽, 차기 AI 모델 학습 6주 연기…인간 통제 상실 우려",
+   "url": "https://www.etnews.com/20261201000002",
+   "source": "전자신문"
+  },
+  {
+   "id": "b4f19aed44aa981c",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "854b1f109363fae7",
+   "title": "아마존 CTO가 내다본 2027년…스스로 학습하고 방어하는 컴퓨터 온다",
+   "url": "https://zdnet.co.kr/view/?no=20261201024532",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "18f544071f41860a",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "source": "Ars Technica"
+  }
+ ]
+}

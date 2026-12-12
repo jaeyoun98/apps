@@ -1,0 +1,248 @@
+{
+ "generated_at": "2026-11-30T22:45:33Z",
+ "date": "2026-12-01",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "NVIDIA의 대중국 수출 통제 강화 및 경영진 리스크와 관련된 지정학적·거버넌스 이슈가 지속되는 가운데, HBM 시장의 견조한 수요와 기술적 협력 성과가 주목받고 있습니다.",
+   "stories": [
+    {
+     "headline": "NVIDIA, 대중국 수출 통제 강화 및 경영진 거버넌스 리스크 직면",
+     "facts": [
+      "NVIDIA는 중국으로의 AI 칩 우회 수출을 막기 위해 GPU 위치 추적 및 인벤토리 모니터링을 의무화함",
+      "젠슨 황 CEO가 의회 청문회에 출석하여 대중국 수출 및 트럼프 전 대통령과의 관계에 대해 증언할 예정",
+      "스캔들 이후 NVIDIA 이사회 개편 및 컴플라이언스 책임자 신설 등 거버넌스 강화 움직임 포착"
+     ],
+     "interpretation": "미 의회의 강도 높은 조사와 수출 규제 압박은 NVIDIA의 중국 매출 불확실성을 높이는 요인입니다. 특히 경영진의 도덕적 리스크와 정치적 연루 의혹은 단기적으로 주가 변동성을 확대할 수 있습니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "의회 청문회 결과와 향후 추가적인 대중국 수출 제재 수위 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "dc958a6fb9f104b5",
+      "f3c6b023afe48de8",
+      "d7e9a19363b051b5",
+      "52ff62458494a4f0",
+      "02ec86eb36ba5e28",
+      "b8d6293c6b73e31a"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "HBM 시장 호황 지속 및 SK하이닉스-imec 기술 협력",
+     "facts": [
+      "삼성전자 HBM 가격 150% 인상 및 메모리 수요 조정 징후 없음",
+      "SK하이닉스와 imec이 3D 적층 HBM-on-GPU 효율화를 위한 공동 연구 발표",
+      "마이크론 및 SK하이닉스 ADR 주가 급등"
+     ],
+     "interpretation": "AI 인프라 확장에 따른 HBM 수요는 여전히 강력하며, 메모리 제조사들의 기술적 해자(Moat) 강화가 실적 개선으로 이어지고 있습니다.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics",
+      "micron"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "메모리 제조사들의 차세대 HBM 수율 및 공급 계약 체결 공시.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "17a778d8daccb8a4",
+      "35c7cec28868bf06",
+      "6a12a0ecefa6fc63",
+      "86af98d07fd3bafc"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 업계의 초지능 통제 및 안전성 확보를 위한 자발적 속도 조절 움직임이 확산되고 있으며, 클라우드 기업 간 AI 에이전트 기반 생산성 도구 경쟁이 격화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "AI 업계, 초지능 안전성 확보를 위한 개발 속도 조절 및 규제 논의",
+     "facts": [
+      "Anthropic은 차세대 모델 사전학습을 6주 연기하고 14일 대기 기간 도입",
+      "OpenAI는 초지능 AI의 지능 제한 및 업계 공동 안전 기준 마련 제안",
+      "Anthropic CEO 다리오 아모데이는 AI 개발 속도 조절을 위한 법적 근거 마련 촉구"
+     ],
+     "interpretation": "AI 기업들이 자발적으로 개발 속도를 늦추는 것은 규제 당국의 개입을 선제적으로 방어하고, 기술적 안전성을 확보하여 장기적인 시장 신뢰를 구축하려는 전략적 포석입니다.",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "정부 차원의 AI 규제 법안 구체화 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fa1457a5c34a73fa",
+      "47a85b6e22cfc4dd",
+      "dee93b50d71c40e9",
+      "74926eb11193105b",
+      "f6051fdd9e80d36d",
+      "18f544071f41860a"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "AWS, AI 에이전트 기반 생산성 도구 출시로 MS·구글에 도전",
+     "facts": [
+      "AWS는 AI 에이전트가 포함된 생산성 앱 'AWS Quick' 공개",
+      "기존 Microsoft와 Google이 주도하던 오피스 소프트웨어 시장 경쟁 심화",
+      "Amazon CTO는 2027년 이후 AI 에이전트의 자율 보안 및 생물학적 컴퓨팅 전망"
+     ],
+     "interpretation": "클라우드 3사의 AI 경쟁이 인프라를 넘어 기업용 생산성 소프트웨어 영역으로 확장되고 있습니다. AI 에이전트의 실질적인 업무 효율성 입증이 향후 점유율의 핵심이 될 것입니다.",
+     "affected_company_ids": [
+      "amazon",
+      "microsoft",
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "기업 고객들의 AWS 생산성 도구 채택률 및 기존 오피스 제품군과의 점유율 변화.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "231b907dea3d51c3",
+      "f70f88a01d060c7c",
+      "b4f19aed44aa981c",
+      "854b1f109363fae7"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "17a778d8daccb8a4",
+   "title": "KB證 “삼성전자, 메모리 수요 조정 징후 없다⋯HBM 가격 150% 인상·주주환원 기대”",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UQVY4eFdNVDloTktGSlVPQU1LTFJYMkFyZFF6b1oxS0ZkdDV0bVpSUGJ6aEtuTy1LcmxSMEp3M1dBSXRkZm9RWFI5RFdIVHVlVXU0ag?oc=5",
+   "source": "이투데이"
+  },
+  {
+   "id": "35c7cec28868bf06",
+   "title": "마이크론 6.73%·SK하이닉스 ADR 6.66% 급등…HBM 호황 국내 장비주 훈풍불",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9Pd2tSZlctZ1JuS3RacnZ2YUNldEczY1g4SnZ6TEJTeVZ5RldpQ0I0WHFreDZHLU1qY2ljNnVPZHQ4TU1TaWQzT1B1My1NcThGREZPdEZONlh5OFNBd3B1bVNiMjd5R0ZRd1FLZkRVWmtWOXPSAXdBVV95cUxQZDlzQXJoUXNzWXp4amNaTnl0NnlpX1htS2U3YVdYWmVSQk45cUM3YWVTRDZCRWVmY2hzWUdlV1Jrd05OMXY4TGlGa3dTdVhPMlFTNUxVTURnYXk3eC1pLU56REptLW5RMUVEWWhwWXgyQ3ZSRzRWWQ?oc=5",
+   "source": "핀포인트뉴스"
+  },
+  {
+   "id": "dc958a6fb9f104b5",
+   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+   "url": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "86af98d07fd3bafc",
+   "title": "AI반도체 '훈풍' 불었다…앤트로픽 15%↑·마이크론 6%↑ [뉴욕증시 브리핑]",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1JZ3dJRnZxSXU3eWZyREktQVdBak1SS21BWmoweHVDZ0pBcHBWYkl5TlBDSjM0S2JweU0wQzM2UTFEN1pHMEtBOHJLQ0cwQzQ1Sm1YWUFydEphdw?oc=5",
+   "source": "한국경제"
+  },
+  {
+   "id": "f3c6b023afe48de8",
+   "title": "U.S. warns new Chinese rules pose 'heightened risks' for businesses",
+   "url": "https://www.cnbc.com/2026/11/30/trump-china-business-risks-nvidia.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "6a12a0ecefa6fc63",
+   "title": "Coarse-Grained Data Access In 3D-Stacked HBM-On-GPU With Fine-Pitch TSVs (imec, SK hynix)",
+   "url": "https://semiengineering.com/coarse-grained-data-access-in-3d-stacked-hbm-on-gpu-with-fine-pitch-tsvs-imec-sk-hynix/",
+   "source": "Semiconductor Engineering"
+  },
+  {
+   "id": "d7e9a19363b051b5",
+   "title": "Nvidia is reportedly considering ‘sweeping changes’ to its board following the Jensen Huang crisis",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-is-reportedly-considering-sweeping-changes-to-its-board-following-the-jensen-huang-crisis/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "52ff62458494a4f0",
+   "title": "Nvidia cracks down on Chinese chip smuggling with new GPU tracking mandate",
+   "url": "https://www.theregister.com/public-sector/2026/11/30/nvidia-cracks-down-on-chinese-chip-smuggling-with-new-gpu-tracking-mandate/5313464",
+   "source": "The Register"
+  },
+  {
+   "id": "02ec86eb36ba5e28",
+   "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+   "url": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "b8d6293c6b73e31a",
+   "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+   "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "47a85b6e22cfc4dd",
+   "title": "오픈AI \"AI가 인간보다 얼마나 똑똑해질지 제한해야\"...공동 기준 제안",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217959",
+   "source": "AI타임스"
+  },
+  {
+   "id": "fa1457a5c34a73fa",
+   "title": "앤트로픽, AI 개발 '14일 대기' 도입...차세대 모델 학습 6주 연기",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217958",
+   "source": "AI타임스"
+  },
+  {
+   "id": "231b907dea3d51c3",
+   "title": "AWS, AI 에이전트와 함께 일하는 오피스 공개…MS·구글에 도전장",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5ueDBEU3R5ZFRSd3hmU3k1RFB5Mi1mQVVnbVNmcUwzQkk4VFlYUWRVYm8yRjNJRFRJS1BqMXM2QVNzYkFzMGNZdklOeTJSLXpaWk0yMnRn?oc=5",
+   "source": "지디넷코리아"
+  },
+  {
+   "id": "dee93b50d71c40e9",
+   "title": "오픈AI, 초지능 공통 안전 기준 마련 촉구…“인간 추월 제한해야”",
+   "url": "https://www.etnews.com/20261201000003",
+   "source": "전자신문"
+  },
+  {
+   "id": "74926eb11193105b",
+   "title": "앤트로픽, 차기 AI 모델 학습 6주 연기…인간 통제 상실 우려",
+   "url": "https://www.etnews.com/20261201000002",
+   "source": "전자신문"
+  },
+  {
+   "id": "f6051fdd9e80d36d",
+   "title": "OpenAI echoes Anthropic’s call to pace AI, minus the details",
+   "url": "https://techcrunch.com/2026/11/30/openai-echoes-anthropics-call-to-pace-ai-minus-the-details/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "b4f19aed44aa981c",
+   "title": "Amazon takes another shot at productivity software, this time with AI agents",
+   "url": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "854b1f109363fae7",
+   "title": "아마존 CTO가 내다본 2027년…스스로 학습하고 방어하는 컴퓨터 온다",
+   "url": "https://zdnet.co.kr/view/?no=20261201024532",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "18f544071f41860a",
+   "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+   "url": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "f70f88a01d060c7c",
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "source": "TechCrunch"
+  }
+ ]
+}

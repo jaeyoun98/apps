@@ -1,0 +1,249 @@
+{
+ "generated_at": "2026-12-02T10:16:39Z",
+ "date": "2026-12-02",
+ "edition": "evening",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 섹터는 AI 데이터센터 수요에 따른 메모리 및 주문형 반도체(ASIC)의 성장세가 지속되는 가운데, 미국 정부의 대중국 수출 규제 강화와 공급망 리스크가 기업 실적 및 전략에 직접적인 변수로 작용하고 있습니다.",
+   "stories": [
+    {
+     "headline": "엔비디아, 대중국 우회 수출 의혹 부인 및 공급망 통제 강화",
+     "facts": [
+      "젠슨 황 엔비디아 CEO가 미 의회 청문회에 출석해 중국 우회 수출 및 기밀 유출 의혹을 공식 부인함",
+      "싱가포르 메가스피드를 통한 133억달러 규모의 엔비디아 칩 거래 정황이 내부 문건을 통해 드러남",
+      "미 상무부는 12월 10일 대중국 AI 칩 수출 규제 관련 청문회를 개최할 예정"
+     ],
+     "interpretation": "미 의회의 강도 높은 압박으로 엔비디아의 중국 매출 리스크가 가시화됨. 향후 미국 정부의 수출 통제 강도가 강화될 경우 엔비디아의 매출 성장세가 둔화될 가능성이 있으며, 시스템 통합 및 소프트웨어 플랫폼 중심의 생태계 전략이 더욱 중요해질 전망임.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "12월 10일 미 상무부 청문회에서 발표될 추가적인 대중국 수출 규제 수위 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e580fd860b72d7cc",
+      "a937114332b5250f",
+      "f1e98bf031835f20",
+      "5ccbf95ee5ea3d5e",
+      "9d4c6ccaa38afed4",
+      "8f8a9615bc819dc9",
+      "4bd4f85e3efa0a86",
+      "f3d8ef135cce00bc",
+      "5f2e27da02e040d5",
+      "2509645dda6af3db"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AMD, 웨이모와 자율주행 반도체 협력 강화",
+     "facts": [
+      "AMD가 자율주행 기업 웨이모와 다년간의 전략적 협력 계약을 체결함",
+      "웨이모는 자율주행 차량용 컴퓨팅 플랫폼에 AMD의 x86 기반 임베디드 프로세서를 채택함"
+     ],
+     "interpretation": "데이터센터 중심의 AI 반도체 사업을 넘어 로보택시 등 피지컬 AI 시장으로 사업 영역을 확장하려는 전략임. x86 프로세서의 공급 확대로 서버 외 매출 다변화가 기대됨.",
+     "affected_company_ids": [
+      "amd"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "피지컬 AI 시장에서의 추가적인 고객사 확보 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e55e4dae1945980e",
+      "d9f441585b20b339",
+      "2eb54363f2e21767"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "SK하이닉스, 차세대 HBF 실증 및 PCIe 6.0 SSD 준비",
+     "facts": [
+      "SK하이닉스가 차세대 AI 메모리인 고대역폭플래시(HBF) 상용화를 위해 국내 AI 가속기 기업과 기술 실증에 착수함",
+      "2027년 양산을 목표로 PCIe 6.0 엔터프라이즈 SSD 개발을 진행 중"
+     ],
+     "interpretation": "HBM 이후의 메모리 시장 주도권을 확보하기 위한 선제적 대응임. AI 가속기와의 연동 사례 확보를 통해 포스트 HBM 시장에서의 기술 격차를 유지하려는 전략으로 판단됨.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "HBF 표준 제정 및 실제 AI 가속기 탑재 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4341535c7bbd2503",
+      "f1e36d2f0115168f"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 테크 섹터는 AI 모델의 범용성을 넘어 생물학, 자율주행, 보안 등 산업 특화(Vertical) AI 에이전트 개발 및 상용화 경쟁이 치열하게 전개되고 있습니다.",
+   "stories": [
+    {
+     "headline": "아마존, 오픈웨이트 AI 모델 '에르고' 공개",
+     "facts": [
+      "아마존이 1조 1000억 파라미터 규모의 오픈웨이트 AI 모델 '에르고(Ergo)'를 공개함",
+      "코딩 및 기업용 AI 에이전트 작업에 특화된 모델로, 자체 AI 반도체를 활용해 추론 효율성을 높임"
+     ],
+     "interpretation": "오픈웨이트 모델 시장에서 중국 기업들과의 경쟁을 본격화함. 자체 인프라와 결합하여 비용 경쟁력을 확보함으로써 클라우드 고객사들의 AI 도입을 가속화하려는 전략임.",
+     "affected_company_ids": [
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "에르고 모델의 실제 기업 현장 도입률 및 성능 평가",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c55024325036c199",
+      "86296699c3a9db56"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "구글, 생물학 특화 AI '셀젬마' 공개",
+     "facts": [
+      "구글 딥마인드가 약물 및 유전자 반응 예측을 위한 AI 모델 '셀젬마(CellGemma)'를 공개함",
+      "100만회 이상의 가상 실험을 통해 암 치료 약물 후보를 발굴하고 실제 세포 실험에서 효과를 확인함"
+     ],
+     "interpretation": "AI의 적용 범위를 신약 개발 등 고부가가치 바이오 분야로 확장함. 단순 검색을 넘어 과학적 난제 해결을 통해 구글의 AI 기술 리더십을 강화하려는 시도임.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "셀젬마를 활용한 실제 신약 후보 물질의 임상 진입 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "9f8cc06f27e35108"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "e55e4dae1945980e",
+   "title": "AMD, 웨이모와 다년간 반도체 협력 계약…자율주행 사업 확대",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218041",
+   "source": "AI타임스"
+  },
+  {
+   "id": "e580fd860b72d7cc",
+   "title": "Trump Family’s Ties to Nvidia Draw Questions and Criticism",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQWWNzd29NMGh0dXY2TDN1SGpad1NpdlgxYWJ6NVRWWHhUOEtHZTBRWTM1NGZMdDJTOGNHbG04LUlTdi1ORjJuYXcyRW0tR0lxM285dVlzUmlsYTJLN2huZm1BU28wRVE5SWdabDZuR0syMEVlZEw5bVFGTkJPRThfcFJXNzdUUW9pN3hxZ1hORzRUWjRVTEtXYQ?oc=5",
+   "source": "The New York Times"
+  },
+  {
+   "id": "4341535c7bbd2503",
+   "title": "SK Hynix readies PCIe 6.0 SSDs for 2027",
+   "url": "https://www.digitimes.com/news/a20261202VL228/sk-hynix-pcie-2027-ssd-production.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "a937114332b5250f",
+   "title": "Tech Forum 2027: Nvidia's shipments may fall by 500,000 units as ASICs gain ground",
+   "url": "https://www.digitimes.com/news/a20261202PD217/nvidia-asic-capacity-high-end-shipments-2027.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "f1e98bf031835f20",
+   "title": "Jensen Huang concedes Nvidia chips did reach China as lawmakers accuse him of 'willful blindness'",
+   "url": "https://www.digitimes.com/news/a20261202VL225/nvidia-chips-jensen-huang-security.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "c55024325036c199",
+   "title": "아마존 첫 오픈웨이트 AI 모델 '에르고' 공개…중국산 대체재 부상",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66239",
+   "source": "디일렉"
+  },
+  {
+   "id": "5ccbf95ee5ea3d5e",
+   "title": "젠슨 황 \"中 반도체 우회 수출·기밀 유출 없었다\"",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66226",
+   "source": "디일렉"
+  },
+  {
+   "id": "d9f441585b20b339",
+   "title": "AMD, 웨이모 자율주행 플랫폼에 x86 프로세서 공급",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66199",
+   "source": "디일렉"
+  },
+  {
+   "id": "9d4c6ccaa38afed4",
+   "title": "메가스피드 내부 문건서 엔비디아칩 18조원 계약 확인…알리바바도 포함",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218021",
+   "source": "AI타임스"
+  },
+  {
+   "id": "86296699c3a9db56",
+   "title": "아마존, 1.1조 매개변수 '에르고' 공개...\"오픈모델 코딩 1~2위\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218011",
+   "source": "AI타임스"
+  },
+  {
+   "id": "8f8a9615bc819dc9",
+   "title": "젠슨 황, 미 의회서 기밀 유출 의혹 부인...트럼프도 옹호",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218007",
+   "source": "AI타임스"
+  },
+  {
+   "id": "2eb54363f2e21767",
+   "title": "Waymo selects AMD embedded processors to support autonomous driving expansion",
+   "url": "https://www.digitimes.com/news/a20261202PR201/waymo-amd-embedded-autonomous-driving-expansion.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "4bd4f85e3efa0a86",
+   "title": "Lutnick to attend Senate hearing on AI chip exports amid Nvidia smuggling controversy",
+   "url": "https://www.digitimes.com/news/a20261202PD227/nvidia-ai-chip-chips-chairman-bloomberg.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "f1e36d2f0115168f",
+   "title": "SK하이닉스, '포스트 HBM' HBF 실증 시동…K-팹리스와 손잡았다",
+   "url": "https://zdnet.co.kr/view/?no=20261202143700",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "f3d8ef135cce00bc",
+   "title": "Megaspeed reportedly gained US$13.3B in Nvidia compute contracts",
+   "url": "https://www.digitimes.com/news/a20261202VL221/nvidia-chips-alibaba-subsidiary-2024.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "5f2e27da02e040d5",
+   "title": "젠슨 황 청문회 후폭풍…\"부통령이 복귀 압박, 백악관 기부 시인\"",
+   "url": "https://zdnet.co.kr/view/?no=20261202135426",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "2509645dda6af3db",
+   "title": "Senate banking chair ‘prepared to compel’ Lutnick to testify on Nvidia after he backs out",
+   "url": "https://www.cnbc.com/2026/12/01/lutnick-senate-testimony-nvidia-huang.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "9f8cc06f27e35108",
+   "title": "구글, '셀젬마' 공개…100만회 가상 실험으로 암 치료 후보 발굴",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218025",
+   "source": "AI타임스"
+  }
+ ]
+}

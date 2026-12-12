@@ -1,0 +1,287 @@
+{
+ "generated_at": "2026-12-10T18:41:47Z",
+ "date": "2026-12-11",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 산업은 AI 인프라 투자 지속과 함께 고성능 메모리 및 패키징 기술 경쟁이 심화되고 있으며, 지정학적 리스크와 수출 통제 이슈가 기업들의 전략적 의사결정에 직접적인 영향을 미치고 있습니다.",
+   "stories": [
+    {
+     "headline": "NVIDIA, 수출 통제 및 재무 리스크 지속에 따른 긴축 기조 확대",
+     "facts": [
+      "NVIDIA의 분기 보고서(10-Q) 제출 지연으로 인한 불확실성 해소에도 불구하고, 대만발 칩 전용(diversion) 리스크와 수출 통제 관련 조사 부담이 지속됨",
+      "NVIDIA의 긴축 기조로 인해 Nscale 등 데이터센터 운영사의 프로젝트가 중단되거나 지연되는 사례 발생",
+      "젠슨 황 CEO의 사임 및 재취임 과정에서 스톡옵션 포기 및 1달러 급여 수령 사실이 공개됨"
+     ],
+     "interpretation": "NVIDIA의 AI 칩 공급망에 대한 미국 정부의 감시가 강화되면서, 파트너사들의 프로젝트 수행 능력과 재무 건전성이 핵심 투자 변수로 부상함. AI 인프라 구축 속도 조절 가능성에 주목해야 함.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "NVIDIA의 수출 통제 관련 조사 결과 및 주요 데이터센터 프로젝트의 재개 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "541000e6fda5f09e",
+      "4c5891401cff087c",
+      "f91d9571f39176b7",
+      "8c0189012ad7a6a6",
+      "1ef8e3d5f9f13379",
+      "1ae8a63b34382603"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "Broadcom, AI 랩의 GPU 의존도 탈피 및 커스텀 칩 전환 가속화 전망",
+     "facts": [
+      "Broadcom은 AI 모델 개발사들이 GPU 비용 부담으로 인해 훈련 및 추론용 커스텀 칩 도입을 늘릴 것으로 예상",
+      "Broadcom은 2027~2028년 수요를 대비해 웨이퍼 및 메모리 공급업체에 선급금을 지급하며 공급망 확보에 주력",
+      "2028년 AI 데이터센터 구축 계획 중 약 40%가 지연될 가능성을 가정하고 보수적인 매출 전망치 제시"
+     ],
+     "interpretation": "AI 인프라 시장이 범용 GPU에서 효율적인 커스텀 ASIC 중심으로 재편되고 있음. Broadcom은 공급망 선점 전략을 통해 경쟁 우위를 확보하려 하나, 고객사의 인프라 구축 지연 리스크를 관리 중임.",
+     "affected_company_ids": [
+      "broadcom"
+     ],
+     "event_type": "guidance",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "주요 AI 고객사들의 커스텀 칩 도입 속도 및 Broadcom의 2028년 매출 가이던스 달성 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fbe6bda6000f6d99",
+      "ab11e82dc69ecb0c",
+      "6bcd391b5287b03f",
+      "f4bd4f21636e5bd7"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "삼성전자·구글·젠틀몬스터 협력 AI 안경 출시 및 파운드리 사업 확장",
+     "facts": [
+      "삼성전자, 구글, 젠틀몬스터가 공동 개발한 AI 안경 '인텔리전트 아이웨어'가 한국과 미국에서 정식 출시됨",
+      "삼성전자는 파운드리 부문에서 현대차의 ADAS 칩을 5nm에서 2nm 공정으로 전환 제안하며 자동차 고객사 확보 추진",
+      "에이디테크놀로지가 삼성전자가 투자한 유클리드로부터 274억원 규모의 ASIC 개발 수주"
+     ],
+     "interpretation": "삼성전자는 소비자용 AI 기기 시장 진입과 함께 파운드리 부문에서 고부가가치 2nm 공정 수주를 통해 실적 반등을 모색하고 있음.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "AI 안경의 초기 판매량 및 삼성전자 파운드리의 2nm 공정 수주 확대 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f01482f4d6a518e3",
+      "2501e22fd7595b82",
+      "6d9c65c256a28a67",
+      "293e77bbb2ddf916"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 테크 섹터는 개인 AI 에이전트 서비스의 경쟁이 심화되고 있으며, 기업용 AI 도입을 위한 보안 및 인증 표준화가 주요 화두로 떠오르고 있습니다.",
+   "stories": [
+    {
+     "headline": "메타, 개인 AI 에이전트 '뮤즈'의 생태계 확장 및 반독점 조사 직면",
+     "facts": [
+      "메타의 개인 AI 에이전트 '뮤즈(Muse)'가 아고다 등 주요 비즈니스 플랫폼과 연동 시작",
+      "영국 경쟁시장청(CMA)이 메타의 왓츠앱 운영 정책이 '뮤즈'에 유리하게 편향되어 경쟁을 저해하는지 반독점 조사 착수",
+      "메타는 영상 편집 앱 'Edits'에 유료 플랜을 추가하며 수익화 모델 강화"
+     ],
+     "interpretation": "메타는 AI 에이전트 시장에서 플랫폼 영향력을 확대하고 있으나, 폐쇄적인 생태계 구축 전략이 규제 당국의 견제를 받으며 사업 확장에 리스크로 작용할 가능성이 있음.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "영국 CMA의 반독점 조사 결과 및 메타의 대응 전략",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "0b91c3df4a26c290",
+      "c163be114290a0e6",
+      "ea08c8e56634c20f",
+      "ad7b85340ef1776e",
+      "b87c1a2c647c4c13"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "오픈AI, AI 에이전트 '닷츠' 기능 고도화 및 보안 사업 확대",
+     "facts": [
+      "오픈AI는 개인 AI 에이전트 '닷츠(Dots)'에 이메일 업무 위임 기능(Dotmail) 및 전화 대행 테스트 진행",
+      "전자기기 펌웨어 보안 취약점을 탐지하는 기업용 '바이너리 스캐닝' 서비스 출시 추진",
+      "AI 에이전트의 신원 및 접근 권한 관리를 위한 개방형 표준 'WAG'를 앤트로픽 등과 공동 개발"
+     ],
+     "interpretation": "오픈AI는 단순 챗봇을 넘어 실무 수행이 가능한 에이전트 시장을 선점하고 있으며, 보안 취약점 탐지 서비스 등을 통해 B2B 보안 시장으로 영향력을 확장하고 있음.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "AI 에이전트의 실제 업무 자동화 성공률 및 기업용 보안 서비스의 시장 안착 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e511509ba1f4ba14",
+      "c319757eddc928c0",
+      "60562d6bdef9d820",
+      "1f92c97e65baa3ac"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "541000e6fda5f09e",
+   "title": "Nvidia's late quarterly filing removes 'worst-case outcomes.' But Huang's troubles remain",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-10-q-jensen-huang-investigations.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "4c5891401cff087c",
+   "title": "Nscale cancels Anyscale acquisition, halts data center build as Nvidia credit guarantee stalls",
+   "url": "https://www.digitimes.com/news/a20261210PD238/uk-acquisition-data-center-nvidia-software.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "f91d9571f39176b7",
+   "title": "Analysis: What Nvidia's 10-Q says about Taiwan and chip diversion risk",
+   "url": "https://www.digitimes.com/news/a20261210VL231/nvidia-taiwan-revenue-chips-data.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "8c0189012ad7a6a6",
+   "title": "Nscale’s Anthropic data center on hold as Nvidia’s austerity bites",
+   "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "f01482f4d6a518e3",
+   "title": "사전예약 완판 이어 오픈런…삼성·구글·젠틀몬스터 'AI 안경' 韓·美 출격",
+   "url": "https://www.etnews.com/20261210000552",
+   "source": "전자신문"
+  },
+  {
+   "id": "0b91c3df4a26c290",
+   "title": "Agoda becomes first travel platform to seamlessly connect with Meta's Muse in Korea",
+   "url": "https://www.kipost.net/news/articleView.html?idxno=344078",
+   "source": "KIPOST"
+  },
+  {
+   "id": "fbe6bda6000f6d99",
+   "title": "Broadcom thinks AI labs can’t afford to run GPUs, because custom chips are more efficient",
+   "url": "https://www.theregister.com/systems/2026/12/10/broadcom-thinks-ai-labs-cant-afford-to-run-gpus-because-custom-chips-are-more-efficient/5315779",
+   "source": "The Register"
+  },
+  {
+   "id": "1ef8e3d5f9f13379",
+   "title": "Jensen Huang kissed $189 million goodbye when he quit as CEO, embraced $1 salary to return",
+   "url": "https://www.theregister.com/legal/2026/12/10/jensen-huang-kissed-189-million-goodbye-when-he-quit-as-ceo-embraced-1-salary-to-return/5315772",
+   "source": "The Register"
+  },
+  {
+   "id": "2501e22fd7595b82",
+   "title": "[ET특징주]자이언트스텝, 삼성 AI 안경 출시에 상승세",
+   "url": "https://www.etnews.com/20261210000376",
+   "source": "전자신문"
+  },
+  {
+   "id": "6d9c65c256a28a67",
+   "title": "Samsung seeks Hyundai 2nm chip order as foundry losses persist",
+   "url": "https://www.digitimes.com/news/a20261209VL229/samsung-2nm-hyundai-manufacturing-automotive.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "1ae8a63b34382603",
+   "title": "Nvidia’s Jensen Huang forfeited up to $189 million when he resigned, will take $1 salary",
+   "url": "https://www.cnbc.com/2026/12/10/nvidia-huang-pay-cut.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "ab11e82dc69ecb0c",
+   "title": "Broadcom to prepay suppliers for wafers and memory through 2028",
+   "url": "https://www.digitimes.com/news/a20261210VL211/broadcom-2028-2027-demand-chips.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "6bcd391b5287b03f",
+   "title": "Broadcom expects AI labs to design multiple custom chips per gen",
+   "url": "https://www.digitimes.com/news/a20261210VL213/broadcom-chips-design-ceo-hock-tan.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "f4bd4f21636e5bd7",
+   "title": "Broadcom assumes 4 out of 10 customer AI sites won't be ready in 2028",
+   "url": "https://www.digitimes.com/news/a20261210VL209/broadcom-data-center-outlook-revenue-2028.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "293e77bbb2ddf916",
+   "title": "에이디테크놀로지, 삼성 투자 유럽 AI 팹리스서 274억 수주",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66635",
+   "source": "디일렉"
+  },
+  {
+   "id": "e511509ba1f4ba14",
+   "title": "오픈AI, ‘닷츠’로 사용자 대신 전화 테스트…AI 통화 대행 경쟁 합류",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218311",
+   "source": "AI타임스"
+  },
+  {
+   "id": "c319757eddc928c0",
+   "title": "오픈AI, 기기 펌웨어 보안 취약점 탐지 서비스 출시 추진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218313",
+   "source": "AI타임스"
+  },
+  {
+   "id": "60562d6bdef9d820",
+   "title": "오픈AI, 개인 에이전트 '닷츠'에 이메일 주소 부여…메일로 업무 위임",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218310",
+   "source": "AI타임스"
+  },
+  {
+   "id": "1f92c97e65baa3ac",
+   "title": "앤트로픽·오픈AI, AI 에이전트용 개방형 인증 표준 'WAG' 개발",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218300",
+   "source": "AI타임스"
+  },
+  {
+   "id": "ea08c8e56634c20f",
+   "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
+   "url": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "ad7b85340ef1776e",
+   "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
+   "url": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "c163be114290a0e6",
+   "title": "영국, 메타 반독점 조사 착수...'뮤즈'에 유리한 왓츠앱 정책 겨냥",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218305",
+   "source": "AI타임스"
+  },
+  {
+   "id": "b87c1a2c647c4c13",
+   "title": "[단독] 최강 AI 비서 메타 '뮤즈' 상륙…'일하는 AI' 경쟁 격화",
+   "url": "https://www.hankyung.com/article/2026121026951",
+   "source": "한국경제 IT"
+  }
+ ]
+}

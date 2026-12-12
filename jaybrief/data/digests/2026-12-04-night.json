@@ -1,0 +1,205 @@
+{
+ "generated_at": "2026-12-04T11:07:33Z",
+ "date": "2026-12-04",
+ "edition": "night",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "인텔의 첨단 패키징(EMIB-T) 양산 및 메모리 3사 검증 완료 소식이 전해진 가운데, AI 반도체 공급망 내 보안 이슈와 랜섬웨어 공격, 그리고 국내 팹리스의 수출 성과가 주목받음.",
+   "stories": [
+    {
+     "headline": "인텔, 첨단 패키징 'EMIB-T' 내년 양산 및 메모리 빅3와 검증 완료",
+     "facts": [
+      "인텔이 대면적 AI 반도체용 첨단 패키징 'EMIB-T'의 첫 고객사 설계를 마치고 내년 양산에 돌입함.",
+      "삼성전자, SK하이닉스, 마이크론 등 메모리 3사와 HBM 검증을 완료함."
+     ],
+     "interpretation": "인텔 파운드리가 첨단 패키징 역량을 통해 AI 반도체 시장 내 입지 강화를 시도하고 있으며, 메모리 3사와의 협력은 HBM 공급망 다변화 측면에서 긍정적임.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix",
+      "micron"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "인텔의 EMIB-T 실제 양산 수율 및 주요 빅테크 고객사의 채택 여부 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "2b2a818068010aba",
+      "7668b0a4e1c2af71",
+      "1c11b2e1c53c9fc7"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아, 랜섬웨어 데이터 탈취 주장 및 상원 청문회 여파 지속",
+     "facts": [
+      "랜섬웨어 조직 'Inc 랜섬웨어'가 엔비디아 내부 데이터 650GB를 탈취했다고 주장함.",
+      "젠슨 황 CEO가 상원 청문회에서 수출 관리 및 보안 절차 위반 문제로 추궁받음."
+     ],
+     "interpretation": "반복되는 보안 사고와 미국 정부의 수출 규제 강화 압박은 엔비디아의 운영 리스크를 높이고 있으나, 국내 AI 반도체 업계와의 협력 기조는 당장 큰 변화가 없을 것으로 전망됨.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "medium",
+     "watch_next": "미국 정부의 추가적인 엔비디아 수출 규제 조치 및 보안 강화 요구 수준 확인.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4279050950486d74",
+      "d3562b926de63ac3",
+      "10011428d6d8e66e",
+      "f2786419d0f2b742"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "국내 NPU 기업 딥엑스, '200만불 수출의 탑' 수상",
+     "facts": [
+      "딥엑스가 국내 NPU 전문기업 최초로 '200만불 수출의 탑'을 수상함.",
+      "지난해 7월부터 1년간 수출액이 약 233만달러로 전년 대비 500% 이상 증가함."
+     ],
+     "interpretation": "국내 팹리스의 독자 설계 기술과 국내 파운드리 생태계가 결합하여 글로벌 시장에서 실질적인 성과를 내기 시작했음을 시사함.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "딥엑스의 양산 제품군 확대 및 글로벌 고객사 추가 확보 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "bdbf1a7f3a3d7c66",
+      "085f75da36bba59d"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 시장의 경쟁이 격화되는 가운데, 주요 플랫폼 기업들이 외부 에이전트 접근을 제한하는 등 생태계 주도권 다툼이 발생하고 있음.",
+   "stories": [
+    {
+     "headline": "국내 플랫폼 기업들, AI 에이전트 '피클' 접근 제한",
+     "facts": [
+      "네이버, 쿠팡, 무신사 등 국내 대형 플랫폼이 AI 에이전트 '피클'의 접근을 차단함.",
+      "정부도 '모두의 AI' 출시를 앞두고 피클 접속 허용 여부를 고심 중임."
+     ],
+     "interpretation": "플랫폼 기업들이 자사 데이터 보호 및 트래픽 통제를 위해 외부 AI 에이전트의 무분별한 접근을 차단하고 있으며, 이는 향후 AI 서비스 생태계의 표준화 및 규제 논의로 이어질 가능성이 큼.",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "정부의 AI 에이전트 관련 가이드라인 발표 및 플랫폼 기업들의 대응 변화.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "17e491e64223b0aa",
+      "0c63d8656a26d72b"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "노타, 아마존 '에르고' 모델 최적화로 GPU 효율 개선",
+     "facts": [
+      "노타가 아마존의 오픈웨이트 모델 '에르고'를 경량화함.",
+      "100만 토큰 처리 환경에서 필요한 B200 GPU를 8장에서 4장으로 절반 줄임."
+     ],
+     "interpretation": "AI 추론 비용 절감이 기업들의 핵심 과제로 떠오른 가운데, 경량화 기술을 보유한 솔루션 기업의 가치가 부각되고 있음.",
+     "affected_company_ids": [
+      "nvidia",
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "경량화된 모델의 실제 성능 유지 여부 및 아마존과의 추가 협력 사례.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "316046668f74b9a2"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2b2a818068010aba",
+   "title": "인텔, 초대형 AI 반도체 패키지 생산 돌입",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66414",
+   "source": "디일렉"
+  },
+  {
+   "id": "4279050950486d74",
+   "title": "엔비디아 기밀 탈취 랜섬웨어 또 등장",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66397",
+   "source": "디일렉"
+  },
+  {
+   "id": "bdbf1a7f3a3d7c66",
+   "title": "딥엑스, 국내 NPU 전문기업 첫 ‘200만불 수출의 탑’ 수상",
+   "url": "https://www.kipost.net/news/articleView.html?idxno=343910",
+   "source": "KIPOST"
+  },
+  {
+   "id": "316046668f74b9a2",
+   "title": "노타, 아마존 '에르고' 공개 사흘 만에 최적화…\"필요 GPU 절반으로\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218116",
+   "source": "AI타임스"
+  },
+  {
+   "id": "d3562b926de63ac3",
+   "title": "“20살 어린 여성이 접근했는데, 안이상했냐”…젠슨 황 뼈 때린 질문",
+   "url": "https://www.etnews.com/20261204000330",
+   "source": "전자신문"
+  },
+  {
+   "id": "1c11b2e1c53c9fc7",
+   "title": "인텔, AI 대응 첨단 패키징 강화 “내년 EMIB-T 대량 생산 전환”",
+   "url": "https://www.etnews.com/20261204000307",
+   "source": "전자신문"
+  },
+  {
+   "id": "7668b0a4e1c2af71",
+   "title": "인텔, 'EMIB-T' 내년 양산 본격화...메모리 빅3와 검증 완료",
+   "url": "https://zdnet.co.kr/view/?no=20261204143035",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "10011428d6d8e66e",
+   "title": "젠슨 황 청문회 여파에도…엔비디아·K-AI 반도체 협력 순항 전망",
+   "url": "https://zdnet.co.kr/view/?no=20261204153156",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "f2786419d0f2b742",
+   "title": "젠슨 황, 상원서 여야 집중 추궁...\"수출 관리, 게임용 칩 기업 수준\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218083",
+   "source": "AI타임스"
+  },
+  {
+   "id": "085f75da36bba59d",
+   "title": "딥엑스, 국내 NPU 기업 최초 '수출의 탑' 수상",
+   "url": "https://www.etnews.com/20261204000197",
+   "source": "전자신문"
+  },
+  {
+   "id": "17e491e64223b0aa",
+   "title": "네이버·쿠팡·무신사, '피클' 등 외부 AI 에이전트 잇단 제한",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218106",
+   "source": "AI타임스"
+  },
+  {
+   "id": "0c63d8656a26d72b",
+   "title": "한 달 만에 57만명 몰린 '앱' 뭐길래…네이버·쿠팡 '날벼락'",
+   "url": "https://www.hankyung.com/article/2026120406361",
+   "source": "한국경제 IT"
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+{
+ "generated_at": "2026-12-07T23:05:04Z",
+ "date": "2026-12-08",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아의 대중국 수출 통제 및 공급망 리스크가 심화되는 가운데, SK하이닉스와 TSMC 등 주요 공급사들이 엔비디아 의존도를 낮추기 위한 고객 다변화 전략을 가속화하고 있습니다. 또한 마이크론에 대한 시장의 평가가 엇갈리며 메모리 업황의 지속 가능성에 대한 논쟁이 이어지고 있습니다.",
+   "stories": [
+    {
+     "headline": "엔비디아, 대중국 수출 통제 및 공급망 리스크 부각",
+     "facts": [
+      "엔비디아가 중국 규제 당국과 비밀 거래를 통해 중국 AI 연구소들의 기술 추격을 도왔다는 의혹이 제기됨",
+      "젠슨 황 CEO가 미 의회 청문회에서 중국의 AI 모델 활용 가능성을 언급하며 수출 통제 강화 논의가 진행 중",
+      "엔비디아 GPU 드라이버 취약점이 NHN클라우드 침해 사고의 경로로 악용되었을 가능성 제기"
+     ],
+     "interpretation": "미국 정부의 대중국 수출 규제 압박이 거세지면서 엔비디아의 사업 불확실성이 커지고 있습니다. 특히 기술 유출 의혹과 보안 취약점 문제는 엔비디아의 기술 리더십과 공급망 신뢰도에 부정적 영향을 미칠 수 있습니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미 의회의 추가적인 엔비디아 수출 규제 조치 및 보안 사고에 대한 후속 조사 결과.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4eb7f86015b2c8c2",
+      "4e771eea2b398c58",
+      "ede5296341a8b563",
+      "a443c627e12db580"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "SK하이닉스·TSMC, 엔비디아 의존도 축소 및 공급망 다변화",
+     "facts": [
+      "SK하이닉스와 TSMC가 엔비디아 매출 의존도를 낮추기 위해 고객 다변화 추진 중",
+      "SK하이닉스는 일본 소재 공급사 협력 강화 및 대만 R&D 확대",
+      "SK하이닉스, 미국 솔리다임의 뉴욕 낸드 공장 건설 계획 철회"
+     ],
+     "interpretation": "특정 기업에 대한 과도한 매출 집중이 리스크로 인식되면서 공급사들이 자생력 확보에 나섰습니다. 특히 지정학적 리스크로 인한 미국 내 투자 차질은 향후 공급망 전략 수정의 신호탄이 될 수 있습니다.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "tsmc",
+      "nvidia"
+     ],
+     "event_type": "supply_chain",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "SK하이닉스의 비엔비디아 매출 비중 변화 및 TSMC의 신규 고객 확보 성과.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f821ace88a1dbefc",
+      "c3644057703b573f",
+      "7a259bb6ae42162c",
+      "8279602273753304"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "마이크론, AI 메모리 붐 지속 여부 두고 월가 의견 대립",
+     "facts": [
+      "마이크론 주가 향방을 두고 월가 분석가들 사이에서 매수와 매도 의견이 팽팽하게 갈림",
+      "AI 기반 메모리 수요의 지속 가능성에 대한 시장의 의구심 존재"
+     ],
+     "interpretation": "메모리 사이클의 고점 논란과 AI 수요의 실질적 지속성에 대한 시장의 불확실성이 반영된 결과입니다. 향후 실적 발표와 가이던스가 주가 변동성을 결정할 핵심 변수가 될 것입니다.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "마이크론의 차기 분기 실적 가이던스 및 메모리 가격 추이.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "946d2f6e2a5b9c63"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 기술의 비약적인 발전과 함께 기업들의 AI 인프라 도입이 가속화되고 있으나, 사이버 보안 위협과 기업 가치 평가를 둘러싼 빅딜 무산 등 리스크 요인도 공존하고 있습니다.",
+   "stories": [
+    {
+     "headline": "테슬라-스페이스X 합병 협상 결렬",
+     "facts": [
+      "테슬라와 스페이스X가 기업가치 평가에 대한 이견으로 합병 협상을 전격 종료함",
+      "머스크의 AI, 자율주행, 우주 데이터센터 통합 구상에 차질 발생"
+     ],
+     "interpretation": "양사의 합병은 AI 생태계 통합을 위한 전략적 시도로 주목받았으나, 밸류에이션 격차를 극복하지 못했습니다. 이는 머스크의 통합 AI 전략 실행이 지연되거나 수정될 가능성을 시사합니다.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "테슬라의 독자적인 AI 인프라 투자 전략 및 스페이스X와의 향후 협력 범위.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "28d796a3f61718ae",
+      "a48393338cb1862d",
+      "c8eceae8e5e63d76",
+      "d2de3b6bc72abd65"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "LG에너지솔루션, 사이버 공격으로 글로벌 생산 차질",
+     "facts": [
+      "LG에너지솔루션이 외부 사이버 공격(랜섬웨어 추정)으로 글로벌 생산시설 가동을 일시 중단함",
+      "현재 일부 시설의 시스템 복구가 완료되어 생산이 재개되는 중"
+     ],
+     "interpretation": "글로벌 제조 기업의 사이버 보안 리스크가 실제 생산 중단이라는 물리적 피해로 이어졌습니다. 이는 기업의 IT 인프라 보안 강화가 단순한 비용이 아닌 생존을 위한 필수 투자임을 보여줍니다.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "전체 생산시설의 완전 정상화 시점 및 보안 사고의 근본 원인 규명.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "2350fd2f034a868c",
+      "adbe234bee3112f0",
+      "692a5cae7582399f",
+      "fea529cdc6364bf7"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "구글, AI 에이전트 시장 공략 가속화",
+     "facts": [
+      "구글이 '제미나이 4' 모델군을 앞세워 기업용 AI 시장에서 점유율 확대 중",
+      "AI 에이전트의 토큰 오남용을 탐지하는 기능 공개"
+     ],
+     "interpretation": "구글은 모델 성능 개선과 비용 효율성 도구를 통해 오픈AI와 앤트로픽이 선점한 기업용 AI 시장을 빠르게 추격하고 있습니다. AI 에이전트의 실질적인 비용 통제 기능은 기업 고객 유치에 강점이 될 것입니다.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "구글의 기업용 AI 시장 점유율 변화 및 고객 확보 속도.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "18f09c88183c6ff9",
+      "4748fec8797cedd2"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "4eb7f86015b2c8c2",
+   "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+   "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "946d2f6e2a5b9c63",
+   "title": "Micron has become a battleground stock. Here's what's dividing bulls and bears",
+   "url": "https://www.cnbc.com/investingclub/2026/12/07/micron-has-become-a-battleground-stock-whats-dividing-bulls-and-bears.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "4e771eea2b398c58",
+   "title": "Vance says Jensen Huang hearing shows Congress should strengthen export controls",
+   "url": "https://www.cnbc.com/2026/12/07/vance-huang-nvidia-congress-export-controls.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "ede5296341a8b563",
+   "title": "Huang tells Congress DeepSeek 'by itself is not dangerous,' prefers US-made open models",
+   "url": "https://www.digitimes.com/news/a20261207VL226/deepseek-nvidia-ceo-jensen-huang-military.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "a443c627e12db580",
+   "title": "NHN 계열사 잇단 침해사고...이번엔 국가 AI데이터센터",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66450",
+   "source": "디일렉"
+  },
+  {
+   "id": "c3644057703b573f",
+   "title": "SK Hynix taps TSMC, Japanese suppliers in race for custom HBM",
+   "url": "https://www.digitimes.com/news/a20261207VL228/sk-hynix-hbm-tsmc-development-technology.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "f821ace88a1dbefc",
+   "title": "SK하이닉스·TSMC, 엔비디아 의존도 낮춘다…매출 20% 집중 부담",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218179",
+   "source": "AI타임스"
+  },
+  {
+   "id": "7a259bb6ae42162c",
+   "title": "SK Hynix scraps plan for Solidigm's US$45 billion chip plant in New York",
+   "url": "https://www.digitimes.com/news/a20261207VL215/sk-hynix-plant-solidigm-nand-subsidiary.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "8279602273753304",
+   "title": "SK하이닉스 손자회사 솔리다임, 美 뉴욕 공장 건설 계획 철회",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66431",
+   "source": "디일렉"
+  },
+  {
+   "id": "2350fd2f034a868c",
+   "title": "LG에너지솔루션, 사이버 공격에 사상 첫 국내외 생산중단",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66434",
+   "source": "디일렉"
+  },
+  {
+   "id": "28d796a3f61718ae",
+   "title": "테슬라·스페이스X, 합병 협상 중단...머스크의 AI 통합 구상 차질",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218198",
+   "source": "AI타임스"
+  },
+  {
+   "id": "adbe234bee3112f0",
+   "title": "LG에너지솔루션, 사이버 공격 피해 복구…글로벌 생산시설 10곳 가동 재개",
+   "url": "https://www.etnews.com/20261208000011",
+   "source": "전자신문"
+  },
+  {
+   "id": "a48393338cb1862d",
+   "title": "테슬라·스페이스X 합병 결렬…3.5조 달러 빅딜 무산",
+   "url": "https://zdnet.co.kr/view/?no=20261207223542",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "d2de3b6bc72abd65",
+   "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+   "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "692a5cae7582399f",
+   "title": "LG’s battery business resumes partial production after cyberattack",
+   "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "18f09c88183c6ff9",
+   "title": "구글, '제미나이 4 네온'으로 기업 시장 약진...안티그래비티 500만명",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218180",
+   "source": "AI타임스"
+  },
+  {
+   "id": "fea529cdc6364bf7",
+   "title": "국수본, LG엔솔 사이버 공격 내사 착수",
+   "url": "https://zdnet.co.kr/view/?no=20261207223639",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "4748fec8797cedd2",
+   "title": "구글, AI 에이전트 토큰 낭비 잡는 탐지 기능 공개",
+   "url": "https://zdnet.co.kr/view/?no=20261207222917",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "c8eceae8e5e63d76",
+   "title": "테슬라·스페이스X, 합병 협상 종료…“기업가치 평가 합의 안돼”",
+   "url": "https://www.etnews.com/20261207000458",
+   "source": "전자신문"
+  }
+ ]
+}

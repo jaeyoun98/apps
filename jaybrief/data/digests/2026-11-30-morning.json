@@ -1,0 +1,137 @@
+{
+ "generated_at": "2026-11-29T19:59:55Z",
+ "date": "2026-11-30",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아의 대중국 수출 통제 우회 의혹과 경영진 리스크가 지속되는 가운데, 국내 반도체 생태계는 AI 얼라이언스 확장 및 후공정 기술 고도화에 집중하고 있음.",
+   "stories": [
+    {
+     "headline": "엔비디아 블랙웰 서버, 중국 데이터센터서 발견…수출 통제 의혹 재점화",
+     "facts": [
+      "젠슨 황 CEO가 밀반입이 어렵다고 언급한 블랙웰 서버가 중국 데이터센터에서 발견됨",
+      "해당 데이터센터는 앨리스 황과 연관된 곳으로 확인됨",
+      "엔비디아 경영진 복귀 직후 수출 통제 대상 반도체의 중국 유입 의혹이 다시 불거짐"
+     ],
+     "interpretation": "미국의 대중국 수출 통제 실효성에 대한 의구심이 커지며, 향후 미국 정부의 엔비디아에 대한 추가 제재나 조사 강도가 높아질 가능성이 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "미국 의회 및 규제 당국의 엔비디아 대상 추가 조사 착수 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "7155097c89e1a49c",
+      "a391e7d99bafec28"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "SK, K-AI 얼라이언스 회원사 100곳으로 확대 및 생태계 강화",
+     "facts": [
+      "SK AI위원회가 K-AI 얼라이언스 회원사를 현재 54곳에서 100곳으로 확대 추진",
+      "기업 협력을 통해 100조원 규모의 생태계 조성 목표",
+      "SK하이닉스 등 주요 계열사가 참여하여 AI 기술 협력 진행"
+     ],
+     "interpretation": "SK그룹이 AI 밸류체인 내 영향력을 강화하고 있으며, 특히 SK하이닉스의 HBM 등 메모리 반도체와 연계된 AI 솔루션 생태계 구축에 속도를 내고 있음.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "얼라이언스 확대에 따른 실제 SK하이닉스의 HBM 공급망 및 기술 협력 성과.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "dbc1afb21a647297"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 기술의 급격한 진화와 함께 빅테크 간 컴퓨팅 자원 확보 경쟁이 치열해지고 있으며, AI 도입에 따른 보안 및 윤리적 이슈가 부각됨.",
+   "stories": [
+    {
+     "headline": "구글, 스페이스X 컴퓨팅 자원 추가 임대 관심",
+     "facts": [
+      "일론 머스크 CEO가 구글의 스페이스X 컴퓨팅 자원 추가 임대 의사를 밝힘",
+      "구글과 앤트로픽 등 주요 AI 개발사의 컴퓨팅 수요가 급증하고 있음"
+     ],
+     "interpretation": "AI 모델 학습 및 추론을 위한 인프라 부족 현상이 심화되고 있으며, 스페이스X와 같은 비전통적 인프라 공급자의 가치가 상승하고 있음.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "주요 빅테크의 AI 인프라 확보를 위한 추가적인 외부 컴퓨팅 자원 계약 체결 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d0c3030ee10d19ed"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "오픈AI-애플, 차세대 AI 기기 개발 놓고 법적 공방",
+     "facts": [
+      "오픈AI가 애플을 상대로 영업비밀 탈취 및 AI 기기 개발 방해 혐의로 맞소송 제기",
+      "양사가 서로 기술을 훔쳤다고 주장하며 갈등이 법정 공방으로 번짐"
+     ],
+     "interpretation": "차세대 AI 기기 시장의 주도권을 둘러싼 빅테크 간 경쟁이 법적 분쟁으로 격화되고 있으며, 이는 향후 AI 서비스 출시 일정 및 기술 협력에 불확실성을 초래할 수 있음.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "법원의 소송 진행 상황 및 양사의 AI 기기 전략 변화.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "8ab9c73d2d8ee44b"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "dbc1afb21a647297",
+   "title": "SK, K-AI 얼라이언스 회원사 100곳으로 확대 추진",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66039",
+   "source": "디일렉"
+  },
+  {
+   "id": "a391e7d99bafec28",
+   "title": "[ESG칼럼] 기술패권의 시대, 첨단 기술기업의 지배구조는?",
+   "url": "https://www.etnews.com/20261129000075",
+   "source": "전자신문"
+  },
+  {
+   "id": "7155097c89e1a49c",
+   "title": "\"밀반입 어렵다\"던 블랙웰 서버…앨리스 황 연관 中데이터센터서 발견",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66037",
+   "source": "디일렉"
+  },
+  {
+   "id": "d0c3030ee10d19ed",
+   "title": "머스크 \"구글, 스페이스X 컴퓨팅 자원 추가 임대에 관심\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217903",
+   "source": "AI타임스"
+  },
+  {
+   "id": "8ab9c73d2d8ee44b",
+   "title": "\"애플이 기술 훔쳤다\"…오픈AI, AI 기기 개발 놓고 맞소송",
+   "url": "https://zdnet.co.kr/view/?no=20261129095931",
+   "source": "ZDNet Korea"
+  }
+ ]
+}
