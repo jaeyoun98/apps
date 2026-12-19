@@ -1,0 +1,189 @@
+{
+ "generated_at": "2026-12-14T03:23:59Z",
+ "date": "2026-12-14",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 인프라 수요가 지속되는 가운데, 글로벌 클라우드 서비스 장애와 반도체 공급망 내 맞춤형 칩(ASIC) 개발 프로젝트가 활발히 진행되고 있습니다.",
+   "stories": [
+    {
+     "headline": "MS 애저 스토리지 장애 발생, 한국 포함 글로벌 리전 영향",
+     "facts": [
+      "마이크로소프트의 클라우드 서비스 '애저(Azure)' 스토리지 인프라에서 장애 발생",
+      "한국을 포함한 전 세계 다수 리전에서 접속 및 서비스 오류 지속",
+      "MS는 장애 영향을 받은 가상머신(VM)의 약 80%를 복구 완료"
+     ],
+     "interpretation": "클라우드 인프라의 복잡성 증가로 인한 장애는 기업 고객의 신뢰도에 영향을 줄 수 있으며, 데이터센터 운영 안정성에 대한 중요성이 재부각됨.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "서비스 완전 정상화 시점과 장애 원인에 따른 재발 방지 대책 발표 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d9065c9d4fffc9b8",
+      "786dc98fbfc472b7"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "가온칩스, 퓨리오사AI 3세대 AI 가속기 개발 프로젝트 참여",
+     "facts": [
+      "가온칩스가 퓨리오사AI의 차세대 데이터센터용 AI 반도체 개발 프로젝트 수주",
+      "계약 규모는 약 296억원, 계약 기간은 2028년 6월 30일까지",
+      "가온칩스는 설계 및 통합 지원 업무를 담당"
+     ],
+     "interpretation": "클라우드 서비스 제공업체(CSP)들의 자체 AI 가속기 수요가 증가함에 따라 디자인하우스의 역할과 수주 규모가 확대되는 추세임.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "국내 AI 반도체 설계 기업들의 추가적인 대규모 위탁 설계 계약 체결 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b8331b5d958d54e0",
+      "6684e7beb0778ace"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트와 웨어러블 기기 간의 결합이 가속화되고 있으며, 기업들은 AI 모델의 답변을 분석하고 통제하는 거버넌스 솔루션 도입을 확대하고 있습니다.",
+   "stories": [
+    {
+     "headline": "구글·삼성전자 AI 안경에 카카오톡 기능 탑재",
+     "facts": [
+      "구글, 삼성전자, 젠틀몬스터가 협업한 '인텔리전트 아이웨어'에 카카오톡 기능 일부 제공",
+      "사용자는 음성으로 메시지 확인 및 답장, 페이스톡 지원 가능",
+      "티맵모빌리티의 실시간 도보 음성 안내 기능도 연동"
+     ],
+     "interpretation": "AI 웨어러블 기기가 스마트폰의 보조 수단을 넘어 독립적인 인터페이스로 진화하고 있으며, 플랫폼 기업들의 서비스 확장 전략이 구체화되고 있음.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "AI 안경의 시장 점유율 확대 여부와 향후 지원되는 타사 서비스의 범위.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d837f6d67a58293c",
+      "9573c270888c0709",
+      "7d94ad89b79452db",
+      "8d44c0a766ca203c",
+      "973c2a9f1d436284"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "기업용 AI 에이전트 거버넌스 및 분석 서비스 확산",
+     "facts": [
+      "인트릭스가 메타의 AI 에이전트 '뮤즈(Muse)'에 대한 답변 분석 서비스 확대",
+      "소하에이아이가 AI 비서의 브랜드 추천 여부를 확인하는 GEO 툴 출시",
+      "EDB가 AI 에이전트의 데이터 접근 권한을 관리하는 거버넌스 기능 출시"
+     ],
+     "interpretation": "AI 에이전트가 기업 업무에 도입되면서 데이터 보안, 브랜드 평판 관리, 권한 통제 등 거버넌스 솔루션에 대한 수요가 급증하고 있음.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "기업들의 AI 에이전트 도입 속도와 이에 따른 보안 솔루션 시장의 성장세.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "9bdd4d50b7ba77c7",
+      "a9b0d3decaca476c",
+      "3b022997fdf7224f"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "d9065c9d4fffc9b8",
+   "title": "MS 애저 스토리지 장애…한국 포함 대다수 국가 '먹통'",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66773",
+   "source": "디일렉"
+  },
+  {
+   "id": "d837f6d67a58293c",
+   "title": "카카오, 구글 AI 안경서 카카오톡 쓴다...음성 답장·페이스톡 지원",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218400",
+   "source": "AI타임스"
+  },
+  {
+   "id": "b8331b5d958d54e0",
+   "title": "가온칩스, 퓨리오사AI 차세대 반도체 개발 프로젝트 참여",
+   "url": "https://www.etnews.com/20261214000226",
+   "source": "전자신문"
+  },
+  {
+   "id": "6684e7beb0778ace",
+   "title": "가온칩스, 퓨리오사AI 3세대 AI 가속기 개발 참여…296억원",
+   "url": "https://zdnet.co.kr/view/?no=20261214084114",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "9573c270888c0709",
+   "title": "구글 'AI 글래스'서 음성으로 카카오톡 쓴다",
+   "url": "https://zdnet.co.kr/view/?no=20261214083709",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "7d94ad89b79452db",
+   "title": "폰은 주머니에, 길안내는 안경으로…티맵, 도보 음성 안내",
+   "url": "https://zdnet.co.kr/view/?no=20261214085705",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "9bdd4d50b7ba77c7",
+   "title": "인트릭스, 메타 '뮤즈' 대응 AI 검색·에이전트 점검 서비스 확대",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218415",
+   "source": "AI타임스"
+  },
+  {
+   "id": "8d44c0a766ca203c",
+   "title": "폰도 안 꺼냈는데 카톡 답장까지 척척…삼성·구글의 '야심작'",
+   "url": "https://www.hankyung.com/article/202612147976g",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "a9b0d3decaca476c",
+   "title": "소하 AI, 국내 첫 '뮤즈' GEO 분석 기능 출시…답변 데이터 분석 가능해져",
+   "url": "https://www.etnews.com/20261214000199",
+   "source": "전자신문"
+  },
+  {
+   "id": "786dc98fbfc472b7",
+   "title": "MS 애저, 글로벌 스토리지 장애…국내 리전도 영향권",
+   "url": "https://www.etnews.com/20261214000194",
+   "source": "전자신문"
+  },
+  {
+   "id": "3b022997fdf7224f",
+   "title": "EDB, AI 에이전트 통제 기능 출시…데이터베이스서 권한·행동 관리",
+   "url": "https://zdnet.co.kr/view/?no=20261214101432",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "973c2a9f1d436284",
+   "title": "안경이 길 알려주는 시대…티맵, 웨어러블로 영토 확장",
+   "url": "https://www.hankyung.com/article/202612147671i",
+   "source": "한국경제 IT"
+  }
+ ]
+}

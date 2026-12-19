@@ -1,0 +1,242 @@
+{
+ "generated_at": "2026-12-01T21:44:22Z",
+ "date": "2026-12-02",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 인프라 확장과 공급망 다변화가 지속되는 가운데, 엔비디아의 대중국 수출 이슈와 공급 과잉 우려가 시장의 주요 변수로 부상함.",
+   "stories": [
+    {
+     "headline": "AWS, 자체 AI 칩 성능 10배 향상 및 엔비디아 GPU 200만 개 추가 도입",
+     "facts": [
+      "AWS가 차세대 자체 AI 반도체 연산 성능을 기존 대비 10배로 높임",
+      "향후 2년간 엔비디아 GPU 200만 개를 추가 배치할 계획"
+     ],
+     "interpretation": "자체 칩을 통한 비용 효율화와 엔비디아 GPU 기반의 인프라 확장을 병행하여 AI 인프라 시장 지배력을 강화하려는 전략임.",
+     "affected_company_ids": [
+      "nvidia",
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "AWS의 자체 칩 실제 도입 속도와 엔비디아 GPU 의존도 변화 추이 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "8069a3b00d338bdd"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아 젠슨 황 CEO, 대중국 수출 규제 준수 및 국가 안보 의혹 해명",
+     "facts": [
+      "젠슨 황 CEO가 미 의회 청문회에 출석하여 수출 통제 규칙 준수를 강조",
+      "중국 관련 국가 안보 위반 의혹을 부인함"
+     ],
+     "interpretation": "지정학적 리스크가 엔비디아의 경영 불확실성으로 작용하고 있으며, 향후 대중국 규제 강화 시 실적 타격 가능성이 상존함.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "미 정부의 추가 대중국 반도체 수출 규제 발표 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1baceeadfa1eedde",
+      "ff6e581cfbc23ee0",
+      "0ef44e0f325edbaf",
+      "c36e01f69ac70821"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아 GPU 공급 과잉 조짐 및 서버 임대료 하락",
+     "facts": [
+      "일부 시장에서 고성능 GPU 서버 공급이 수요를 앞지르는 현상 발생",
+      "GPU 장기 임대료가 최근 몇 주간 최대 40% 하락"
+     ],
+     "interpretation": "데이터센터 건설 지연과 규제 강화로 인해 단기적인 GPU 수급 불균형이 나타나고 있으며, 이는 엔비디아의 단기 실적 기대치를 낮추는 요인이 될 수 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "데이터센터 가동률 및 GPU 서버 주문 취소 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1badff40af09c08f",
+      "0f29491ec3d6560b"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "SK하이닉스, PCIe 6.0 SSD 양산 준비 및 EUV 신너 공급망 다변화",
+     "facts": [
+      "SK하이닉스가 내년 하반기 PCIe 6.0 SSD 양산을 목표로 검사장비 확보",
+      "EUV용 신너 신규 공급사로 SK머티리얼즈퍼포먼스(SKMP) 선정"
+     ],
+     "interpretation": "차세대 메모리 규격 대응과 소재 공급망 내재화를 통해 기술 경쟁력과 수급 안정성을 동시에 확보하려는 움직임임.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "PCIe 6.0 SSD의 본격적인 시장 채택 시점.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "42d82bf28f856442",
+      "a73e44a4899b8d63"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "클라우드 기업들의 AI 에이전트 서비스 강화와 오픈웨이트 모델 경쟁이 심화되는 가운데, 보안 및 거버넌스 이슈가 부각됨.",
+   "stories": [
+    {
+     "headline": "아마존, 오픈웨이트 AI 모델 '에르고' 공개로 기업용 AI 시장 공략",
+     "facts": [
+      "AWS가 1조 1000억 파라미터 규모의 자체 오픈웨이트 모델 '에르고(Ergo)' 출시",
+      "기업 데이터 보안과 추론 효율성에 초점"
+     ],
+     "interpretation": "중국계 모델에 대응하여 기업 고객의 데이터 주권을 보장하고, 클라우드 인프라와 결합된 AI 에이전트 생태계를 구축하려는 전략임.",
+     "affected_company_ids": [
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "기업 고객들의 '에르고' 모델 채택률 및 기존 모델 대비 성능 우위 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "75df9343cf8a1f62",
+      "04edd203b5af7241",
+      "754b993e80957dc7",
+      "b0c368cddbf503a8"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "유럽연합, 아마존·MS 클라우드 대상 빅테크 규제 적용 추진",
+     "facts": [
+      "EU가 디지털시장법(DMA) 규제 대상을 클라우드 서비스로 확대 검토",
+      "아마존과 마이크로소프트가 주요 타깃"
+     ],
+     "interpretation": "AI 산업의 핵심 인프라인 클라우드 시장에 대한 규제가 강화될 경우, 빅테크의 시장 지배력 남용 방지 조치로 인해 운영 비용 증가 및 전략 수정이 불가피할 수 있음.",
+     "affected_company_ids": [
+      "amazon",
+      "microsoft"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "EU의 DMA 규제 적용 범위 및 세부 시행령 발표.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "64d3ddbfe3f2ca23"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "1baceeadfa1eedde",
+   "title": "Nvidia’s Jensen Huang says he didn’t believe Alice Huang was a Chinese spy",
+   "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "ff6e581cfbc23ee0",
+   "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+   "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "75df9343cf8a1f62",
+   "title": "中 주도 오픈웨이트 AI 시장에 도전장…아마존, 자체 모델 '에르고' 공개",
+   "url": "https://zdnet.co.kr/view/?no=20261202031902",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "8069a3b00d338bdd",
+   "title": "AWS, 자체 AI 칩 성능 10배로…엔비디아 GPU도 200만 개 늘린다",
+   "url": "https://zdnet.co.kr/view/?no=20261202030025",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "0ef44e0f325edbaf",
+   "title": "Nvidia CEO Jensen Huang defends export record, warns curbs could help Huawei",
+   "url": "https://www.digitimes.com/news/a20261201VL225/nvidia-ceo-jensen-huang-huawei-security.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "c36e01f69ac70821",
+   "title": "Huang defends China chip strategy, denies national security violations",
+   "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "42d82bf28f856442",
+   "title": "SK하이닉스, PCIe 6.0 SSD 생산 준비...내년 하반기 양산 전망",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66113",
+   "source": "디일렉"
+  },
+  {
+   "id": "a73e44a4899b8d63",
+   "title": "SKMP, SK하이닉스 EUV 신너 공급사 첫 선정... 이엔에프와 2파전",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66131",
+   "source": "디일렉"
+  },
+  {
+   "id": "1badff40af09c08f",
+   "title": "엔비디아 GPU 공급 과잉 조짐...서버 재고 늘고 임대료 최대 40% 하락",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217980",
+   "source": "AI타임스"
+  },
+  {
+   "id": "0f29491ec3d6560b",
+   "title": "GPU server sellers cut prices as supply outpaces demand in parts of the market",
+   "url": "https://www.digitimes.com/news/a20261201VL209/ai-server-capacity-gpu-demand-nvidia.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "04edd203b5af7241",
+   "title": "AWS, 프런티어 AI 모델 ‘에르고’ 공개…오픈웨이트 승부수",
+   "url": "https://byline.network/2026/12/1-1516/",
+   "source": "바이라인네트워크"
+  },
+  {
+   "id": "b0c368cddbf503a8",
+   "title": "'AI 백화점' 아마존의 승부수…中 저가 AI모델 대체할 '에르고' 출시",
+   "url": "https://www.hankyung.com/article/202612023098i",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "754b993e80957dc7",
+   "title": "Amazon releases its first open-weight model, Ergo, to protect enterprise ‘exhaust’",
+   "url": "https://techcrunch.com/2026/12/01/amazon-releases-its-first-open-weight-model-ergo-to-protect-enterprise-exhaust/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "64d3ddbfe3f2ca23",
+   "title": "EU, 아마존·MS 클라우드에 빅테크 규제 적용 추진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217997",
+   "source": "AI타임스"
+  }
+ ]
+}

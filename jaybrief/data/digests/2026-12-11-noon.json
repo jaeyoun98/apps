@@ -1,0 +1,170 @@
+{
+ "generated_at": "2026-12-11T05:25:18Z",
+ "date": "2026-12-11",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 산업은 지정학적 리스크에 따른 공급망 재편과 AI 인프라 고도화가 핵심 동인으로 작용하고 있습니다. 특히 엔비디아의 사업 모델 변화와 미국발 대중국 수출 규제가 메모리 및 AI 칩 시장에 미칠 영향이 주목됩니다.",
+   "stories": [
+    {
+     "headline": "엔비디아, 중국 AI 칩 불법 유출 방지 위해 '판매'에서 '임대'로 사업 모델 개편",
+     "facts": [
+      "엔비디아가 중국으로의 AI 칩 불법 유출을 막기 위해 해외 사업 모델을 개편함.",
+      "일부 해외 클라우드 사업자에게 칩을 판매하는 대신 완제품 컴퓨팅 시스템을 임대하는 방식으로 전환.",
+      "소유권을 유지하여 칩의 최종 이용자와 사용 위치를 직접 파악하겠다는 방침."
+     ],
+     "interpretation": "미국 정부의 대중국 수출 규제 강화에 대응하여 엔비디아가 하드웨어 통제권을 직접 행사하려는 전략입니다. 이는 서버 제조사들의 역할 축소와 클라우드 사업자의 비용 구조 변화를 야기할 수 있습니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "엔비디아의 임대 모델 전환이 주요 클라우드 사업자들의 수익성과 데이터센터 구축 속도에 미치는 영향 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1912a8ed4dc6d9a1",
+      "b0a4dc222e8443cd",
+      "1f8556b0efd4ba5f"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "미국 대중국 반도체 장비 수출 규제 강화, 메모리 공급 부족 장기화 우려",
+     "facts": [
+      "미국이 중국 반도체 제조 장비 수출 규제를 강화할 전망.",
+      "중국 메모리 제조사들의 생산 능력 확장이 2028년까지 지연될 가능성 제기.",
+      "글로벌 메모리 공급 부족이 장기화될 경우 삼성전자 등 한국 기업이 반사이익을 얻을 수 있음."
+     ],
+     "interpretation": "중국 메모리 기업의 성장을 억제함으로써 삼성전자와 SK하이닉스 등 한국 메모리 제조사의 시장 지배력이 유지될 환경이 조성되고 있으나, 공급망 불확실성은 여전히 리스크 요인입니다.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "supply_chain",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "미국 정부의 최종 규제안 발표 내용과 중국 기업들의 대응 전략 확인.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5ab734fe55644897"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 섹터는 AI 에이전트 시장을 선점하기 위한 빅테크 간의 경쟁이 치열하며, 기업용 AI 서비스의 실질적인 생산성 향상과 보안 문제가 주요 화두로 떠오르고 있습니다.",
+   "stories": [
+    {
+     "headline": "앤트로픽, 능동형 AI 에이전트 '클로드 듀엣' 글로벌 출시",
+     "facts": [
+      "앤트로픽이 사용자의 지시 없이 업무를 찾아 처리하는 '클로드 듀엣'을 한국 포함 153개국에 출시.",
+      "오픈AI의 '닷츠', 메타의 '뮤즈'와 본격적인 개인용 AI 에이전트 경쟁 돌입.",
+      "클로드 프로, 팀 등 유료 요금제 사용자는 즉시 이용 가능."
+     ],
+     "interpretation": "AI 시장의 중심이 단순 챗봇에서 능동적으로 업무를 수행하는 에이전트로 이동하고 있습니다. 이는 기업용 소프트웨어 시장에서 생산성 도구의 패러다임 변화를 의미합니다.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "클로드 듀엣의 실제 업무 처리 정확도와 기업 고객들의 채택률 추이.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "196a4e7cd93d1587",
+      "9950efdb6cd0f9b8",
+      "b966178e08b4cf67"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "구글, 크롬 브라우저에 AI 스킬 자동 적용 및 음성 인식 모델 강화",
+     "facts": [
+      "구글이 '제미나이 인 크롬'에 AI 스킬 자동 적용 기능 도입.",
+      "93개 언어를 지원하는 음성 인식 모델 '제미나이 트랜스크라이브 1' 공개.",
+      "기업용 음성 AI 성능을 강화하여 실시간 처리 및 장시간 녹음 변환 지원."
+     ],
+     "interpretation": "구글은 자사 브라우저 생태계에 AI를 깊숙이 통합하여 사용자 경험을 고착화하고, 기업용 AI 시장에서의 경쟁력을 강화하려는 전략을 취하고 있습니다.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "브라우저 기반 AI 기능이 사용자 리텐션과 구글의 광고/서비스 수익에 미치는 영향.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ba51cc6f6bcbf0b2",
+      "c39a588f4201948c"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "1912a8ed4dc6d9a1",
+   "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
+   "source": "AI타임스"
+  },
+  {
+   "id": "5ab734fe55644897",
+   "title": "US chip tool curbs on China could prolong memory shortages",
+   "url": "https://www.digitimes.com/news/a20261211VL209/dram-nand-flash-usa-exports-regulation-capacity-equipment-2027.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "1f8556b0efd4ba5f",
+   "title": "Six things to watch in Jensen Huang's statement to House Intelligence",
+   "url": "https://www.digitimes.com/news/a20261211VL206/nvidia-jensen-huang-ceo-chips-security.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "b0a4dc222e8443cd",
+   "title": "Nvidia to keep ownership of AI systems sold to regional clouds, upending server makers' role",
+   "url": "https://www.digitimes.com/news/a20261211VL200/nvidia-hardware-revenue-data-center-chips.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "ba51cc6f6bcbf0b2",
+   "title": "구글, 크롬 '제미나이'에 스킬 자동 적용 기능 도입",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218346",
+   "source": "AI타임스"
+  },
+  {
+   "id": "196a4e7cd93d1587",
+   "title": "앤트로픽, 업무용 에이전트 '클로드 듀엣' 정식 출시...한국 포함 153개국",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218345",
+   "source": "AI타임스"
+  },
+  {
+   "id": "c39a588f4201948c",
+   "title": "구글, 93개 언어 지원 음성 인식 AI '제미나이 트랜스크라이브 1' 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218344",
+   "source": "AI타임스"
+  },
+  {
+   "id": "9950efdb6cd0f9b8",
+   "title": "앤트로픽, 韓 AI 에이전트 시장 공략…'클로드 듀엣' 출시",
+   "url": "https://zdnet.co.kr/view/?no=20261211115141",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "b966178e08b4cf67",
+   "title": "앤트로픽, 능동형 에이전트 ‘클로드 듀엣’ 전세계 출시",
+   "url": "https://byline.network/2026/12/11-736/",
+   "source": "바이라인네트워크"
+  }
+ ]
+}

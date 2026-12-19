@@ -1,0 +1,321 @@
+{
+ "generated_at": "2026-12-18T09:55:26Z",
+ "date": "2026-12-18",
+ "edition": "evening",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 수요 확대에 따른 메모리 공급 부족 심화와 반도체 클러스터 인프라 구축, 그리고 엔비디아 중심의 AI 공급망 변화가 핵심입니다.",
+   "stories": [
+    {
+     "headline": "마이크론, 내년 HBM 완판 및 D램 공급 부족 2028년까지 지속 전망",
+     "facts": [
+      "마이크론이 2027회계연도 1분기 실적발표에서 내년 HBM 물량과 가격을 모두 확정했다고 밝힘",
+      "D램 공급 부족 현상이 2028년까지 지속될 것으로 예상함"
+     ],
+     "interpretation": "AI 인프라 투자 지속으로 인한 메모리 타이트한 수급 상황이 장기화될 것임을 시사하며, HBM 시장 내 공급자 우위가 지속될 전망입니다.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "경쟁사(SK하이닉스, 삼성전자)의 HBM 생산 능력 확대 및 수율 개선 속도 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b97224bd706b6dfb",
+      "fcbfe9591fde84cb"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아, GPU 판매 대신 임대료 배분 모델 추진",
+     "facts": [
+      "엔비디아가 해외 클라우드 업체에 GPU를 판매하는 대신 소유권을 유지하는 모델 제시",
+      "GPU당 시간당 임대료에서 5달러를 우선 확보하는 수익 공유 방식 도입"
+     ],
+     "interpretation": "하드웨어 판매 중심에서 서비스 및 인프라 수익 공유 모델로 전환하여 장기적인 현금 흐름을 확보하고 GPU 통제권을 강화하려는 전략입니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "클라우드 업체들의 해당 모델 수용 여부 및 엔비디아의 매출 인식 방식 변화 확인.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c99e348f92b72fb5",
+      "308bf4efc23d3d83",
+      "8aebf559efaa8021"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "삼성전기, 엔비디아 차세대 GPU '루빈'용 기판 샘플 투입",
+     "facts": [
+      "삼성전기가 엔비디아 관계자 방문 하에 세종사업장에서 루빈용 패키지 기판 샘플 투입식 진행",
+      "엔비디아와의 AI 인프라 공급망 유대 강화"
+     ],
+     "interpretation": "엔비디아의 차세대 AI 가속기 공급망에 삼성전기가 핵심 파트너로 참여하고 있음을 의미하며, 고부가 기판 매출 확대가 기대됩니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "루빈 GPU의 본격적인 양산 시점 및 삼성전기의 공급 물량 비중 확인.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "7556bd7d92c58e99"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "SK하이닉스, 용인 반도체 클러스터 상생협력 강화",
+     "facts": [
+      "SK하이닉스가 정부 및 지자체와 방류수 수질 기준 강화 및 고삼저수지 우회 방류 협약 체결",
+      "내년 2월 용인 클러스터 첫 클린룸 오픈 예정"
+     ],
+     "interpretation": "환경 규제 리스크를 선제적으로 해소하여 클러스터 조성의 불확실성을 제거하고, 생산 능력 확대 일정을 차질 없이 수행하려는 의도입니다.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "policy",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "클린룸 오픈 이후 실제 생산 라인 가동 및 수율 확보 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "db9f29037447a33b",
+      "10f5fdc8269f5e83",
+      "de7257d536278f82",
+      "eed84bd1b6f64aca",
+      "3e7f9e62415510ec"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "제너셈, SK하이닉스에 후공정 장비 공급",
+     "facts": [
+      "제너셈이 SK하이닉스와 약 80억원 규모의 반도체 후공정 장비 공급계약 체결",
+      "내년 추가 수주 전망"
+     ],
+     "interpretation": "SK하이닉스의 후공정 투자 확대에 따른 국내 장비 업체들의 낙수 효과가 가시화되고 있습니다.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "SK하이닉스의 추가적인 후공정 장비 발주 규모 및 제너셈의 수주 지속성.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4cfc780e7943cc8f"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 시장의 경쟁 격화와 기업용 AI 서비스 도입, 그리고 정부의 AI 관련 정책 및 규제 움직임이 주요 이슈입니다.",
+   "stories": [
+    {
+     "headline": "메타, 내년 상반기 기업용 AI 에이전트 '뮤즈' 출시",
+     "facts": [
+      "메타가 기업용 AI 에이전트 '뮤즈 포 엔터프라이즈' 출시 계획",
+      "오픈AI, MS, 구글 등과 기업용 AI 시장에서 경쟁 본격화"
+     ],
+     "interpretation": "개인용 AI에 집중하던 메타가 수익성 확보를 위해 기업용 시장으로 영역을 확장하며, AI 에이전트 시장의 경쟁이 더욱 치열해질 전망입니다.",
+     "affected_company_ids": [
+      "meta",
+      "microsoft",
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "메타의 기업용 AI 서비스 성능 및 기존 강자들과의 차별화 포인트 확인.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d5eaeb4f195410ce"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "MS '코파일럿' 유료 구독 증가세 둔화",
+     "facts": [
+      "MS 코파일럿 사용자는 1년 만에 두 배 증가했으나 유료 구독 순증 규모는 직전 분기의 절반 수준으로 감소",
+      "기업용 AI 서비스의 성장세에 대한 시장 우려 존재"
+     ],
+     "interpretation": "AI 서비스의 도입 속도에 비해 실제 유료 전환 및 수익화 속도가 기대에 미치지 못할 가능성을 시사합니다.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "earnings",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "향후 분기별 유료 구독자 증가 추이 및 기업들의 AI 투자 효율성 평가 결과.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "65205dd511127ee6"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "정부, AI기본법 제도 개선안 공개 및 규제 논의",
+     "facts": [
+      "정부가 AI기본법 개정안을 통해 대출·채용 등 AI 활용 시 고지 의무화 추진",
+      "산업계는 과도한 규제에 대한 우려 표명"
+     ],
+     "interpretation": "AI 도입 확산에 따른 소비자 보호와 기술 혁신 사이의 균형을 맞추려는 시도이며, 향후 규제 강도에 따라 국내 AI 스타트업의 사업 환경이 영향을 받을 것입니다.",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "AI 기본법 최종안의 규제 범위 및 산업계의 대응.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d67c2fef92de8fbf",
+      "babaf3d13e93a066"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "구글, 외부 AI 에이전트 데이터 통제 강화",
+     "facts": [
+      "구글이 외부 AI 에이전트의 워크스페이스 데이터 접근에 과금 및 보존 기간 30일 제한",
+      "자체 AI '제미나이' 사업 확대와 외부 에이전트 견제"
+     ],
+     "interpretation": "자사 플랫폼 내 데이터 주도권을 강화하고 자체 AI 생태계를 보호하려는 전략적 조치입니다.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "외부 개발자 및 기업들의 구글 워크스페이스 기반 AI 에이전트 개발 의지 변화.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5b9e2ce2945c5f6a"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "4cfc780e7943cc8f",
+   "title": "제너셈, SK하이닉스에 80억원 규모 후공정 장비 공급…내년 추가 수주 전망",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67075",
+   "source": "디일렉"
+  },
+  {
+   "id": "db9f29037447a33b",
+   "title": "SK하이닉스, 정부와 용인 반도체 클러스터 상생협력 강화",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67062",
+   "source": "디일렉"
+  },
+  {
+   "id": "c99e348f92b72fb5",
+   "title": "엔비디아, GPU 판매 대신 임대료 배분 추진...시간당 5달러 우선 확보",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218620",
+   "source": "AI타임스"
+  },
+  {
+   "id": "10f5fdc8269f5e83",
+   "title": "SK하이닉스, 용인 반도체 클러스터 방류수 안성 고삼저수지 우회하기로…방류 기준도 강화",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tSTBaMExnZTYwTG1YWi1JX3V1SDl4YlpNTzd3RDhZa3RQQ1NyTjI2MXB1VUtnWEhtRVoya1pCWEZyMVMxV1l4a3pRMF9NZUw1VGc?oc=5",
+   "source": "경인일보"
+  },
+  {
+   "id": "7556bd7d92c58e99",
+   "title": "'엔비디아가 찾은' 삼성전기, 세종사업장서 '루빈'용 패키지 기판 샘플 투입 개시",
+   "url": "https://www.etnews.com/20261218000443",
+   "source": "전자신문"
+  },
+  {
+   "id": "de7257d536278f82",
+   "title": "경기도·SK하이닉스, 용인 방류수 '55개 항목' 배출기준 더 강화",
+   "url": "https://www.etnews.com/20261218000435",
+   "source": "전자신문"
+  },
+  {
+   "id": "b97224bd706b6dfb",
+   "title": "마이크론 \"내년 HBM 완판...D램 공급부족 2028년까지 지속\"",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67051",
+   "source": "디일렉"
+  },
+  {
+   "id": "eed84bd1b6f64aca",
+   "title": "SK하이닉스, 정부·안성시 등과 용인 반도체 클러스터 상생협력 강화 협약 체결",
+   "url": "https://www.kipost.net/news/articleView.html?idxno=344322",
+   "source": "KIPOST"
+  },
+  {
+   "id": "3e7f9e62415510ec",
+   "title": "SK하이닉스, 용인 반도체 클러스터 상생협력 강화…정부와 협약 체결",
+   "url": "https://zdnet.co.kr/view/?no=20261218104238",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "308bf4efc23d3d83",
+   "title": "Nvidia reportedly proposes ownership and revenue-sharing model for overseas AI servers",
+   "url": "https://www.digitimes.com/news/a20261218VL209/nvidia-revenue-business-rubin-data-center.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "8aebf559efaa8021",
+   "title": "NVIDIA shifts to AI chip leasing, clouding revenue, depreciation",
+   "url": "https://www.digitimes.com/news/a20261218PD204/revenue-ai-chip-equipment-chips-sales.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "fcbfe9591fde84cb",
+   "title": "Micron names demand headwinds as sequential growth slows from early-2026 pace",
+   "url": "https://www.digitimes.com/news/a20261218VL205/micron-demand-growth-nand-2026.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "babaf3d13e93a066",
+   "title": "AI 기본법 개정 놓고 산업계·시민사회 이견…규제 범위 쟁점",
+   "url": "https://zdnet.co.kr/view/?no=20261218171729",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "d67c2fef92de8fbf",
+   "title": "대출·채용에 AI 쓰면 알려야…'AI기본법' 제도 개선안 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218615",
+   "source": "AI타임스"
+  },
+  {
+   "id": "d5eaeb4f195410ce",
+   "title": "메타, 내년 상반기 기업용 '뮤즈' 출시 추진...오픈AI·MS와 경쟁",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218602",
+   "source": "AI타임스"
+  },
+  {
+   "id": "65205dd511127ee6",
+   "title": "MS '코파일럿', 사용자 두 배 늘었지만 유료 구독 증가세 둔화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218613",
+   "source": "AI타임스"
+  },
+  {
+   "id": "5b9e2ce2945c5f6a",
+   "title": "구글, 외부 AI 에이전트 과금에 장기 기억도 제한...데이터 통제 강화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218589",
+   "source": "AI타임스"
+  }
+ ]
+}

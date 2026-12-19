@@ -1,0 +1,181 @@
+{
+ "generated_at": "2026-12-16T14:42:05Z",
+ "date": "2026-12-16",
+ "edition": "night",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "메모리 반도체 공급 계약 및 기술 전환, 미-중 반도체 협력 기류 등 주요 반도체 기업의 전략적 움직임이 포착되었습니다.",
+   "stories": [
+    {
+     "headline": "마이크론, 애플과 85억 달러 규모 메모리 공급 계약 체결",
+     "facts": [
+      "마이크론이 애플의 셀룰러 모뎀용 특수 메모리를 버지니아 공장에서 제조하기로 함",
+      "계약 규모는 85억 달러에 달함"
+     ],
+     "interpretation": "애플의 공급망 다변화 전략과 마이크론의 고부가가치 메모리 시장 점유율 확대가 맞물린 결과로, 마이크론의 실적 개선에 긍정적입니다.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "해당 계약이 마이크론의 분기별 매출 가이던스에 미치는 구체적인 영향 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d1e0c6b9af9a8ea7",
+      "1dbab6ae91656648"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "삼성전자·SK하이닉스, AI 서버향 LPDDR6 및 차세대 NAND 기술 경쟁",
+     "facts": [
+      "삼성전자는 모바일보다 AI 서버 시장에서 LPDDR6 전환이 빠를 것으로 전망",
+      "SK하이닉스는 176단 FeNAND를 통해 읽기 에너지 효율을 32% 개선"
+     ],
+     "interpretation": "AI 인프라의 전력 효율화 요구가 메모리 기술의 세대교체를 가속화하고 있으며, 이는 고성능 메모리 시장에서의 기술 주도권 경쟁으로 이어지고 있습니다.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "LPDDR6의 서버 시장 침투율 및 FeNAND의 양산 시점",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "17812c2388348bf6",
+      "4b529e05a4678c2f"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "미-중 정상회담, 반도체 분야 협력 합의",
+     "facts": [
+      "트럼프 대통령과 시진핑 주석이 마이애미 정상회담에서 반도체 협력에 합의함",
+      "무역 휴전이나 AI 안전장치 등 여타 현안에 대한 합의는 부재"
+     ],
+     "interpretation": "반도체 공급망의 불확실성이 일부 완화될 가능성이 있으나, 근본적인 무역 갈등 해소로 이어질지는 미지수입니다.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "중국 내 공장 장비 수출 규제 및 관세 면제 관련 후속 조치",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "7f268468098fcb0f",
+      "af455fb72c1a1293"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 시장의 경쟁 심화와 함께 기업들의 AI 도입 전략 및 규제 이슈가 부각되고 있습니다.",
+   "stories": [
+    {
+     "headline": "마이크로소프트, '프런티어 생태계' 구축을 통한 AI 기업 생존 전략 제시",
+     "facts": [
+      "마이크로소프트는 AI를 단순 업무 보조가 아닌 기업 운영체계로 발전시킬 것을 강조",
+      "기업 고유의 인텔리전스와 업무 환경을 결합한 생태계 구축이 핵심"
+     ],
+     "interpretation": "AI 모델 성능 경쟁을 넘어 기업용 소프트웨어 시장에서의 플랫폼 지배력을 강화하려는 전략으로, B2B AI 시장에서의 MS 영향력이 지속될 전망입니다.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "기업 고객들의 프런티어 생태계 도입 속도 및 관련 매출 성장세",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "262347f10ebce2af"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "주요 AI 기업, 안전성 문제로 4개 주 정부로부터 소송 제기",
+     "facts": [
+      "앤트로픽, 오픈AI, 메타, 알파벳 등이 안전성 우려로 소송을 당함",
+      "주 정부들은 독립적인 안전 감독 및 내부 고발자 보호 조치를 요구"
+     ],
+     "interpretation": "AI 기술의 급격한 발전과 함께 규제 리스크가 가시화되고 있으며, 이는 향후 AI 개발 비용 증가 및 출시 지연 요인으로 작용할 수 있습니다.",
+     "affected_company_ids": [
+      "alphabet",
+      "meta"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "소송 결과에 따른 AI 기업들의 안전성 강화 조치 및 규제 당국의 추가 대응",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ff9adbf9ab5a253b"
+     ],
+     "importance": 3
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "d1e0c6b9af9a8ea7",
+   "title": "Apple announces $8.5 billion deal with Micron for memory",
+   "url": "https://www.cnbc.com/2026/12/16/apple-micron-memory-deal.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "1dbab6ae91656648",
+   "title": "[美특징주]애플-마이크론, 85억弗 메모리 반도체 공급 계약…마이크론 급등",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPeHJIUTI3SzNkbmdFTkFjYWl5bkJ3TGpsZUcwQ0w0am1aVkZuUFRUVUkwelZkREFOOUNjWXZOSVV4TWpSSDItb01pdmlsa1VDZ1VqbktlUjBuM010akZIeUxhMW1xaXc2MEZNaFZBcml2aERIV3VySU9jSWplZExIaw?oc=5",
+   "source": "이데일리"
+  },
+  {
+   "id": "4b529e05a4678c2f",
+   "title": "SK Hynix's new NAND could cut read energy by 32%",
+   "url": "https://www.digitimes.com/news/a20261215VL224/sk-hynix-nand-data-ieee-production.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "262347f10ebce2af",
+   "title": "마이크로소프트가 내세운 AI 시대 기업 생존전략, ‘프런티어 생태계 구축’",
+   "url": "https://byline.network/2026/12/16-762/",
+   "source": "바이라인네트워크"
+  },
+  {
+   "id": "17812c2388348bf6",
+   "title": "삼성 차세대 저전력 D램, 스마트폰보다 AI 서버서 전환 빠를 듯",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66933",
+   "source": "디일렉"
+  },
+  {
+   "id": "7f268468098fcb0f",
+   "title": "미중 정상, 반도체만 협력 합의…무역휴전·AI 안전장치는 無",
+   "url": "https://www.etnews.com/20261216000422",
+   "source": "전자신문"
+  },
+  {
+   "id": "af455fb72c1a1293",
+   "title": "Samsung, SK Hynix await US decisions on tariffs and export licenses after G20 summit",
+   "url": "https://www.digitimes.com/news/a20261216VL217/samsung-sk-hynix-g20-nand-equipment.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "ff9adbf9ab5a253b",
+   "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns",
+   "url": "https://www.cnbc.com/2026/12/16/four-states-sue-anthropic-openai-meta-spacex-over-safety-concerns.html",
+   "source": "CNBC Technology"
+  }
+ ]
+}

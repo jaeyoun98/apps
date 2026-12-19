@@ -1,0 +1,203 @@
+{
+ "generated_at": "2026-12-15T16:06:08Z",
+ "date": "2026-12-16",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 반도체 수요 급증에 따른 장비 시장의 기록적 성장과 국내 기업들의 생산능력 확대 및 기술 고도화 움직임이 뚜렷함.",
+   "stories": [
+    {
+     "headline": "글로벌 반도체 장비 시장, AI 수요 힘입어 35% 성장 전망",
+     "facts": [
+      "SEMI는 올해 세계 반도체 장비 매출이 전년 대비 35.1% 증가한 1820억달러에 이를 것으로 전망함",
+      "특히 D램 장비 시장의 성장세가 65%로 두드러짐",
+      "2028년까지 5년 연속 최고치 경신이 예상됨"
+     ],
+     "interpretation": "AI 반도체 제조사의 공격적인 생산능력 확대가 장비 업계의 전례 없는 호황을 견인하고 있으며, 이는 메모리 반도체 공정 고도화와 직결됨.",
+     "affected_company_ids": [],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "주요 반도체 제조사의 설비 투자(CAPEX) 집행 속도 확인 필요",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "879c24ad34486632",
+      "dd57f87dec8a31d9"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "LG이노텍, FC-BGA 기판에 3조원 투자…서버용 시장 공략",
+     "facts": [
+      "LG이노텍이 2030년까지 고부가 반도체 기판 FC-BGA에 3조원을 추가 투자함",
+      "국내 및 베트남 생산 인프라 확대를 통해 서버용 CPU 시장 진출을 목표로 함"
+     ],
+     "interpretation": "AI 서버 시장 확대에 따라 고성능 반도체 기판 수요가 급증하고 있으며, LG이노텍의 대규모 투자는 하이엔드 기판 시장에서의 경쟁력 확보를 위한 선제적 대응임.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "글로벌 고객사와의 장기공급계약(LTA) 체결 규모 및 실제 가동률",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f0ea9a51b5f3a3e1",
+      "84b66b15af4fb5c8",
+      "8caf8b47c4882f29"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "엔비디아, 대중국 AI 칩 수출 일시 중단 보도",
+     "facts": [
+      "엔비디아가 미국 수출 통제 규정 내 허용되는 일부 AI 칩의 중국 수출을 일시 중단했다는 보도 발생",
+      "미국 정부의 해외 칩 수출에 대한 감시 강화가 배경으로 지목됨"
+     ],
+     "interpretation": "미·중 기술 패권 경쟁 심화로 공급망 불확실성이 커지고 있으며, 엔비디아의 대중국 매출 변동성 및 공급망 관리 부담이 가중될 가능성이 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "미국 정부의 추가 수출 규제 발표 및 엔비디아의 공식 입장",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "73ca29ebb90ce127",
+      "4b4c7313cee0bfba"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 시장의 경쟁이 격화되는 가운데, 빅테크 기업들에 대한 규제 당국의 견제와 기업용 AI 도입 확산이 주요 이슈임.",
+   "stories": [
+    {
+     "headline": "영국 CMA, 메타에 왓츠앱 내 경쟁 AI 에이전트 차단 금지 명령",
+     "facts": [
+      "영국 경쟁시장청(CMA)이 메타에 경쟁사 AI 에이전트의 왓츠앱 이용을 차단하지 말라는 임시 명령을 내림",
+      "메타가 자체 AI '뮤즈'에 유리한 환경을 조성하는지 조사 중"
+     ],
+     "interpretation": "메신저 플랫폼의 지배력을 활용한 AI 시장 독점 우려가 커지고 있으며, 이는 향후 빅테크 기업의 AI 에이전트 생태계 확장 전략에 제약 요인이 될 수 있음.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "영국 CMA의 최종 조사 결과 및 메타의 대응 전략",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "bb8ffbf9c61e0cbe",
+      "05ee1f581acac359",
+      "39b5805c85615aff"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "퍼플렉시티, 엔비디아 투자 유치로 기업가치 47조원 달성",
+     "facts": [
+      "AI 검색 스타트업 퍼플렉시티가 기업가치 350억달러(약 47조원)로 신규 투자 유치",
+      "엔비디아가 상당한 규모로 투자에 참여함"
+     ],
+     "interpretation": "AI 에이전트 및 검색 시장의 성장성을 확인한 엔비디아가 AI 생태계 확장을 위해 전략적 투자를 지속하고 있음을 시사함.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "퍼플렉시티의 기업용 AI 에이전트 매출 성장세",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5a53966392c9f92e",
+      "0a35fc156cf68923"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "879c24ad34486632",
+   "title": "SEMI, 올해 반도체 장비 시장 35% 성장 전망…D램 장비 65%↑",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66892",
+   "source": "디일렉"
+  },
+  {
+   "id": "f0ea9a51b5f3a3e1",
+   "title": "LG이노텍, 반도체 기판 생산능력 확대에 3조원 투자…고객과 LTA 협의 중",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66887",
+   "source": "디일렉"
+  },
+  {
+   "id": "73ca29ebb90ce127",
+   "title": "Nvidia reportedly pauses AI chip shipments to China",
+   "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "84b66b15af4fb5c8",
+   "title": "LG이노텍, FC-BGA에 3조원 추가투자…서버용 겨냥",
+   "url": "https://zdnet.co.kr/view/?no=20261215172527",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "4b4c7313cee0bfba",
+   "title": "Nvidia's rent-only AI model exposes deeper dilemma in Washington's chip crackdown",
+   "url": "https://www.digitimes.com/news/a20261214VL214/nvidia-infrastructure-exports-supply-chain-equipment.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "5a53966392c9f92e",
+   "title": "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218484",
+   "source": "AI타임스"
+  },
+  {
+   "id": "0a35fc156cf68923",
+   "title": "Perplexity hits US$35 billion valuation with Nvidia backing",
+   "url": "https://www.digitimes.com/news/a20261215VL217/nvidia-revenue-funding-startup-technology.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "8caf8b47c4882f29",
+   "title": "LG이노텍, 반도체 기판에 3조원 설비 투자…“AI 하이엔드 시장 공략”",
+   "url": "https://www.etnews.com/20261215000414",
+   "source": "전자신문"
+  },
+  {
+   "id": "dd57f87dec8a31d9",
+   "title": "\"올 세계 반도체 장비 매출 244조원\"…역대 최대치 경신",
+   "url": "https://zdnet.co.kr/view/?no=20261215163052",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "bb8ffbf9c61e0cbe",
+   "title": "Brit competition cops order Meta to let rival AI agents back into WhatsApp",
+   "url": "https://www.theregister.com/applications/2026/12/15/brit-competition-cops-order-meta-to-let-rival-ai-agents-back-into-whatsapp/5316672",
+   "source": "The Register"
+  },
+  {
+   "id": "05ee1f581acac359",
+   "title": "UK’s CMA orders WhatsApp to allow other AI agents after it blocked Instinct",
+   "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "39b5805c85615aff",
+   "title": "영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218474",
+   "source": "AI타임스"
+  }
+ ]
+}

@@ -1,0 +1,265 @@
+{
+ "generated_at": "2026-12-03T02:50:34Z",
+ "date": "2026-12-03",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 섹터는 지정학적 리스크와 기술 패권 경쟁이 심화되는 가운데, AI 데이터센터 및 고성능 컴퓨팅을 위한 차세대 기술 도입과 공급망 다변화가 핵심 이슈로 부상하고 있습니다.",
+   "stories": [
+    {
+     "headline": "젠슨 황 엔비디아 CEO, AI 반도체 중국 우회 유출 사실상 시인",
+     "facts": [
+      "젠슨 황 엔비디아 CEO가 미 하원 비공개 조사에서 AI 반도체의 중국 우회 유출을 사실상 인정함",
+      "엔비디아의 대중국 수출 통제 준수 여부 및 회계 관행에 대해 미 의회의 조사가 강화되고 있음",
+      "미 국무부와 국방부 등 정부 부처 간 엔비디아 사태에 대한 대응 메시지가 엇갈리고 있음"
+     ],
+     "interpretation": "미 의회의 강도 높은 조사는 엔비디아의 대중국 사업 리스크를 확대하고 있으며, 향후 수출 통제 규제 강화 및 추가적인 법적·행정적 제재 가능성을 높여 주가 변동성을 키울 수 있음",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "12월 17일 예정된 하워드 러트닉 상무장관의 청문회 발언 및 추가 규제 발표 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e69461d2b402131f",
+      "5d12bac0540400ac",
+      "621310d93eaab570",
+      "52843632d9a3a878",
+      "9f1ce7dfa4d002bb",
+      "b7f6f55bddf0cacc"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AWS, 자체 AI 칩 Trainium 및 고성능 컴퓨팅 엔진 확대",
+     "facts": [
+      "AWS가 자체 개발한 AI 칩 Trainium 기반 시스템을 외부 고객에게 판매할 계획",
+      "AWS는 고속 AI 추론을 위해 SRAM을 활용한 Trainium 3SR 칩을 공개함",
+      "AWS는 앤트로픽과 협력하여 클로드 모델을 기업 온프레미스 환경에 배포할 수 있도록 지원"
+     ],
+     "interpretation": "클라우드 사업자의 자체 칩 내재화 가속화는 엔비디아 의존도를 낮추려는 전략으로, 장기적으로 AI 가속기 시장의 경쟁 구도를 변화시킬 수 있음",
+     "affected_company_ids": [
+      "amazon",
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "AWS의 자체 칩 도입이 실제 엔비디아 GPU 수요 감소로 이어지는지 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f04f56722e21ab56",
+      "9ce7c8c178163027",
+      "6964b7efd4b2276a",
+      "4afd692e295d2435",
+      "177e5b254d87a720"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "삼성전자, 반도체 공장 무인화 및 차세대 NAND 개발 가속",
+     "facts": [
+      "삼성전자가 반도체 공장 무인화를 위해 로봇팀을 구성하고 로봇 투입을 추진함",
+      "온디바이스 AI 시장을 겨냥해 430단급 NAND 플래시 메모리 개발 및 제품화를 추진 중",
+      "삼성전자는 넥슨과 협력하여 갤럭시 스마트폰에 게이밍 서비스 '플레이커넥트'를 탑재함"
+     ],
+     "interpretation": "공정 자동화 및 고단수 NAND 기술 확보는 원가 경쟁력 강화와 AI 메모리 시장 점유율 확대에 기여할 것으로 보임",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "430단 NAND의 수율 안정화 및 실제 양산 시점",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4272638893f728b9",
+      "f69e85392b8812a4",
+      "5c256186d45de7c1"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 테크 섹터는 AI 에이전트 도입을 통한 생산성 혁신과 함께, 보안 리스크 관리 및 기업용 AI 솔루션 시장의 경쟁이 치열해지고 있습니다.",
+   "stories": [
+    {
+     "headline": "AI 에이전트 보안 위협 증가 및 기업 대응 강화",
+     "facts": [
+      "AI 기반 공격 도구인 '아르텍스' 등이 기업 서버 침투에 악용되는 사례가 보고됨",
+      "퍼플렉시티 등 AI 기업들이 자사 토큰 탈취를 시도하는 자율 AI 해커를 포착함",
+      "NSA는 AI 발견 기술로 인한 보안 리스크를 경고하며 암호화 업그레이드를 촉구함"
+     ],
+     "interpretation": "AI 에이전트의 확산은 새로운 형태의 사이버 보안 위협을 동반하고 있으며, 이는 기업들의 보안 솔루션 투자 증가와 관련 소프트웨어 시장의 성장을 견인할 것임",
+     "affected_company_ids": [],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "AI 보안 관련 규제 도입 및 기업들의 보안 인프라 투자 규모",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "dbe6cdb7752e95dc",
+      "8f6c4af21958ce2a",
+      "c563fe8a701fc005",
+      "809596784c543366"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "메타바이오메드, 지투지바이오 경영권 인수 추진",
+     "facts": [
+      "지투지바이오가 메타바이오메드 경영권 인수를 목적으로 공개 매수를 진행함",
+      "공개 매수 소식에 메타바이오메드 주가가 상한가를 기록함"
+     ],
+     "interpretation": "바이오 및 헬스케어 분야의 기업 인수합병은 기술 시너지 창출을 통한 기업 가치 제고를 목적으로 하며, 관련 섹터의 투자 심리에 긍정적인 영향을 미칠 수 있음",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "공개 매수 완료 후 지투지바이오와 메타바이오메드 간의 구체적인 사업 통합 계획",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "56078e8500825e23",
+      "16057988a7e01817"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "5c256186d45de7c1",
+   "title": "넥슨 게임, 갤럭시폰 기본 앱으로 들어간다",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66300",
+   "source": "디일렉"
+  },
+  {
+   "id": "e69461d2b402131f",
+   "title": "젠슨 황, 엔비디아 칩 중국 유출 인정...핵심 질문엔 '모르쇠'",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218050",
+   "source": "AI타임스"
+  },
+  {
+   "id": "5d12bac0540400ac",
+   "title": "엔비디아 사태에 엇갈린 미 정부 메시지...국무부 조사 요구·국방부 옹호",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218045",
+   "source": "AI타임스"
+  },
+  {
+   "id": "52843632d9a3a878",
+   "title": "Mellanox deal came with secret China pledge against US onshoring, NVIDIA lawyer tells Congress",
+   "url": "https://www.digitimes.com/news/a20261203VL206/nvidia-acquisition-technology-equipment-security.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "621310d93eaab570",
+   "title": "Nvidia lawyer Teter testified suspected Chinese spy asked CEO Jensen Huang for job: Meeks",
+   "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "f04f56722e21ab56",
+   "title": "AWS takes aim at Google with Trainium sales",
+   "url": "https://www.digitimes.com/news/a20261203PD209/aws-google-amazon-sales-chips.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "4272638893f728b9",
+   "title": "삼성, 로봇팀 꾸렸다...반도체 공장 무인화",
+   "url": "https://www.etnews.com/20261202000526",
+   "source": "전자신문"
+  },
+  {
+   "id": "f69e85392b8812a4",
+   "title": "Samsung eyes AI market for 430-layer NAND",
+   "url": "https://www.digitimes.com/news/a20261202VL222/samsung-nand-market-manufacturing-nand-flash.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "9ce7c8c178163027",
+   "title": "AWS Trainium 3SR taps SRAM for nearly 5x faster AI inference",
+   "url": "https://www.digitimes.com/news/a20261202PD225/aws-amazon-ai-inference-sram-chips.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "b7f6f55bddf0cacc",
+   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
+   "url": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "6964b7efd4b2276a",
+   "title": "AWS Forges Its Own SRAM-Heavy AI Compute Engine For Decode",
+   "url": "https://www.nextplatform.com/compute/2026/12/02/aws-forges-its-own-sram-heavy-ai-compute-engine-for-decode/5313987",
+   "source": "The Next Platform"
+  },
+  {
+   "id": "9f1ce7dfa4d002bb",
+   "title": "美 하원 \"젠슨 황, AI 반도체 중국 우회수출 사실상 시인\"",
+   "url": "https://zdnet.co.kr/view/?no=20261202194624",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "56078e8500825e23",
+   "title": "[ET특징주] 지투바이오, 기업 인수 목적으로 공개 매수… 메타바이오메드 上",
+   "url": "https://www.etnews.com/20261203000180",
+   "source": "전자신문"
+  },
+  {
+   "id": "16057988a7e01817",
+   "title": "메타바이오메드, 지투지바이오 경영권 인수 목적 공개매수에 상한가",
+   "url": "https://www.hankyung.com/article/202612036682i",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "dbe6cdb7752e95dc",
+   "title": "숭실대 \"읽는대로 믿는 '해킹AI' 기만 국내외서 잇달아 성공\"",
+   "url": "https://zdnet.co.kr/view/?no=20261203094652",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "4afd692e295d2435",
+   "title": "앤트로픽 클로드, 기업 데이터센터에 두고 쓴다",
+   "url": "https://byline.network/2026/12/2-517/",
+   "source": "바이라인네트워크"
+  },
+  {
+   "id": "c563fe8a701fc005",
+   "title": "NSA urges faster encryption upgrades as AI discovery raises security risks",
+   "url": "https://www.cnbc.com/2026/12/02/nsa-post-quantum-cryptography-ai-risk.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "809596784c543366",
+   "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+   "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+   "source": "The Register"
+  },
+  {
+   "id": "8f6c4af21958ce2a",
+   "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+   "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "177e5b254d87a720",
+   "title": "AWS will let you run Claude on-prem so you don't have to trust Anthropic with your data",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/02/aws-will-let-you-run-claude-on-prem-so-you-dont-have-to-trust-anthropic-with-your-data/5314063",
+   "source": "The Register"
+  }
+ ]
+}

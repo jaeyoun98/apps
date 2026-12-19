@@ -1,0 +1,228 @@
+{
+ "generated_at": "2026-12-14T19:49:37Z",
+ "date": "2026-12-15",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 반도체 공급망의 지정학적 리스크와 기술 표준화, 그리고 메모리 시장의 수요 변화가 주요 이슈로 부상함.",
+   "stories": [
+    {
+     "headline": "Nvidia, AI 칩 수출 규제 속 중국 내 공급망 다변화 및 의존도 논란",
+     "facts": [
+      "DeepSeek가 Nvidia GPU와 Huawei NPU를 혼합하여 모델을 학습함",
+      "바이두가 수출 통제 대상인 Nvidia B300 6000개 이상을 사용했다는 의혹 제기",
+      "Nvidia는 하위 유통망에 대한 관리 감독 강화 압박을 받는 중"
+     ],
+     "interpretation": "미국의 대중국 반도체 수출 규제에도 불구하고 중국 기업들이 우회 경로를 통해 최신 칩을 확보하거나 국산 NPU로 대체하는 등 공급망의 복잡성이 심화되고 있음. 이는 Nvidia의 중국 매출 불확실성을 높이는 요인임.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "supply_chain",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "미국 정부의 대중국 추가 수출 통제 조치 및 Nvidia의 규제 준수 강화 방안 발표 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f3cd895c56e14275",
+      "d885216e0a762148",
+      "6a74b46c1c62b8bb",
+      "69471698f409eec5"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "삼성전자, AI 반도체 생태계 강화 위해 리벨리온 투자 추진",
+     "facts": [
+      "삼성전자가 국내 AI 팹리스 리벨리온에 3000억원 규모 지분 투자 검토",
+      "삼성카탈리스트펀드(SCF)를 통한 제3자 배정 유상증자 방식 거론",
+      "리벨리온의 차세대 칩 'R200' 파운드리 제조 수주 가능성 주목"
+     ],
+     "interpretation": "삼성전자가 파운드리 고객사 확보 및 AI 반도체 생태계 내 영향력 확대를 위해 전략적 투자를 단행함. 이는 비메모리 부문의 경쟁력 강화와 미래 성장 동력 확보를 위한 행보로 해석됨.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "삼성전자와 리벨리온의 최종 투자 계약 체결 및 파운드리 협력 구체화 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "0121364dcd017c90",
+      "4d4a79330f15cc6e",
+      "83314efd9fad73c4"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "글로벌 빅테크의 AI 에이전트 경쟁이 가속화되는 가운데, 보안 사고와 서비스 장애가 주요 리스크로 작용.",
+   "stories": [
+    {
+     "headline": "글로벌 빅테크, AI 에이전트 서비스 경쟁 및 표준화 협력체 출범",
+     "facts": [
+      "구글이 Gemini AI 에이전트를 개편하여 구매, 일정 관리 등 기능 강화",
+      "오픈AI, MS, 엔비디아 등이 주도하는 '인터오퍼러블 컨텍스트' 협력체에 솔트룩스 합류",
+      "메타의 AI 에이전트 '뮤즈'에 어도비 편집 툴 지원"
+     ],
+     "interpretation": "단순 챗봇을 넘어 사용자의 업무를 직접 수행하는 '에이전트' 시장이 개화함. 기업들은 상호운용성 표준을 마련하여 생태계 주도권을 확보하고 사용자를 락인(Lock-in)하려는 전략을 취하고 있음.",
+     "affected_company_ids": [
+      "alphabet",
+      "microsoft",
+      "nvidia",
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "주요 빅테크 간 AI 에이전트 성능 차별화 및 표준화 협력체의 실질적 성과.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d7bdd7355f78a3c1",
+      "2fa66f42dde95ead",
+      "ef449f1501e9bd5a",
+      "99be68e623d38f21",
+      "c029d492dfb214c3"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "Microsoft 365 서비스 장애 및 보안 취약점 노출",
+     "facts": [
+      "Microsoft 365(Teams, SharePoint 등) 서비스 장애 발생",
+      "MS 서버의 보안 결함으로 미국 정부 웹사이트 해킹 발생",
+      "영국 핵융합 연구기관이 사이버 공격으로 MS 서비스 중단"
+     ],
+     "interpretation": "클라우드 및 협업 툴의 의존도가 높은 상황에서 MS의 서비스 장애와 보안 취약점은 기업 및 정부 고객의 신뢰도에 타격을 줄 수 있음. 보안 강화 비용 증가 및 운영 리스크가 부각됨.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "MS의 보안 패치 적용 속도 및 추가적인 서비스 장애 발생 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "3518e03bb2f201ee",
+      "e54713df75f7fca1",
+      "888efb466acba2d8",
+      "c8d3120d14ea475e",
+      "5ae2e2f2711f4066"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "f3cd895c56e14275",
+   "title": "DeepSeek hasn't kicked its Nvidia habit yet, but it's spreading the wealth to Huawei NPUs",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/14/deepseek-hasnt-kicked-its-nvidia-habit-yet-but-its-spreading-the-wealth-to-huawei-npus/5316510",
+   "source": "The Register"
+  },
+  {
+   "id": "d885216e0a762148",
+   "title": "Who controls AI compute? Nvidia's rent-only AI model exposes a deeper dilemma in Washington's chip crackdown",
+   "url": "https://www.digitimes.com/news/a20261214VL214/nvidia-infrastructure-exports-supply-chain-equipment.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "0121364dcd017c90",
+   "title": "삼성전자, 리벨리온에 3000억원 투자 추진",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66770",
+   "source": "디일렉"
+  },
+  {
+   "id": "ef449f1501e9bd5a",
+   "title": "솔트룩스, 오픈AI·MS·엔비디아 주도 'AI 컨텍스트 표준 협력체' 합류",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218432",
+   "source": "AI타임스"
+  },
+  {
+   "id": "69471698f409eec5",
+   "title": "바이두, 중국 수출 금지 엔비디아 B300 6144개 사용 의혹",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218403",
+   "source": "AI타임스"
+  },
+  {
+   "id": "4d4a79330f15cc6e",
+   "title": "삼성전자, 리벨리온 투자 검토에 차세대 'R200' 칩 파운드리 향방 주목",
+   "url": "https://zdnet.co.kr/view/?no=20261214162400",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "c029d492dfb214c3",
+   "title": "솔트룩스, 오픈AI·MS 등 주도 '글로벌 AI 표준화 협력체' 합류",
+   "url": "https://www.etnews.com/20261214000482",
+   "source": "전자신문"
+  },
+  {
+   "id": "6a74b46c1c62b8bb",
+   "title": "Blackwell in China, part 1: Tencent, Alibaba models give away Nvidia's banned chips",
+   "url": "https://www.digitimes.com/news/a20261214VL204/tencent-alibaba-nvidia-blackwell-chips.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "83314efd9fad73c4",
+   "title": "Samsung eyes stake in South Korean AI chipmaker Rebellions",
+   "url": "https://www.digitimes.com/news/a20261214VL207/samsung-investment-packaging-data-center-funding.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "d7bdd7355f78a3c1",
+   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
+   "url": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "3518e03bb2f201ee",
+   "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+   "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "2fa66f42dde95ead",
+   "title": "Google’s new Gemini agent takes on Muse and Instinct",
+   "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "e54713df75f7fca1",
+   "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+   "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "888efb466acba2d8",
+   "title": "Microsoft's NemesIIS nightmare deepens as ransomware crews pile in",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/microsofts-nemesiis-nightmare-deepens-as-ransomware-crews-pile-in/5316408",
+   "source": "The Register"
+  },
+  {
+   "id": "c8d3120d14ea475e",
+   "title": "UK nuclear fusion agency pulls plug on Microsoft services after cyberattack",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/14/uk-nuclear-fusion-agency-pulls-plug-on-microsoft-services-after-cyberattack/5316366",
+   "source": "The Register"
+  },
+  {
+   "id": "99be68e623d38f21",
+   "title": "어도비, 메타 AI 에이전트 '뮤즈'에 편집 툴 지원…생태계 확장",
+   "url": "https://www.etnews.com/20261214000513",
+   "source": "전자신문"
+  },
+  {
+   "id": "5ae2e2f2711f4066",
+   "title": "Microsoft's latest outage is mostly over",
+   "url": "https://www.theregister.com/off-prem/2026/12/13/microsofts-latest-outage-is-mostly-over/5316267",
+   "source": "The Register"
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "generated_at": "2026-11-29T03:07:27Z",
+ "date": "2026-11-29",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아의 대중국 수출 통제 우회 논란과 글로벌 IT 기업들의 AI 중심 인력 재편이 반도체 섹터의 주요 이슈로 부상함.",
+   "stories": [
+    {
+     "headline": "엔비디아, 중국 내 블랙웰 서버 발견으로 수출 통제 준수 의문 제기",
+     "facts": [
+      "중국 상하이 데이터센터에서 엔비디아의 최신 AI 시스템인 GB300 NVL72 서버 랙이 확인됨",
+      "해당 서버는 대만 기가바이트 제품으로 파악되었으며, 미국 수출 통제 대상 품목임",
+      "젠슨 황 CEO는 그간 우회 반출 증거가 없다고 주장해왔으나 이번 발견으로 신뢰성 논란 및 의회 조사 직면"
+     ],
+     "interpretation": "미국 정부의 수출 통제 체계에 대한 실효성 논란이 커지며, 엔비디아에 대한 미 의회의 강도 높은 조사와 추가적인 수출 규제 강화 가능성이 존재함. 이는 엔비디아의 대중국 매출 리스크를 심화시킬 수 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "12월 초 예정된 미 의회 청문회에서의 엔비디아 측 해명 및 추가적인 수출 통제 조치 발표 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "145fca0969942097"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "글로벌 IT 기업들의 AI 전환에 따른 인력 구조조정과 국내 게임사의 IP 기반 신작 흥행이 주요 흐름임.",
+   "stories": [
+    {
+     "headline": "글로벌 IT 기업, AI 전환 가속화로 인력 재배치 및 구조조정",
+     "facts": [
+      "마이크로소프트, SAP, 시스코 등 글로벌 IT 기업들이 AI 도입에 맞춰 인력 구조를 재편 중",
+      "기존 제품 개발 및 고객 지원 인력을 감축하고 AI 구축 및 반도체·보안 등 성장 분야로 인력을 재배치하거나 신규 채용",
+      "일부 기업은 재배치와 함께 전체 인원 감축을 병행하며 인력 교체가 축소로 이어질 가능성 제기"
+     ],
+     "interpretation": "AI 기술 도입이 단순한 업무 효율화를 넘어 기업의 핵심 인력 구조와 투자 우선순위를 근본적으로 변화시키고 있음. 성장 분야로의 자원 집중은 장기적으로 기업 경쟁력을 강화하겠으나, 단기적으로는 고용 불안 및 비용 구조 변화를 초래함.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "주요 IT 기업들의 분기별 인력 구조 변화 및 AI 관련 신규 사업의 실질적인 수익 기여도.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e3f6f217f2e2ca9a"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "넥슨 신작 '템빨: 오버기어드' 출시 3일 만에 구글플레이 매출 1위",
+     "facts": [
+      "넥슨의 신작 MMORPG '템빨: 오버기어드'가 출시 3일 만에 국내 구글플레이 매출 1위 달성",
+      "웹소설·웹툰 합산 14억 조회수를 기록한 인기 IP를 게임으로 재해석한 전략이 주효",
+      "한국, 대만, 홍콩, 마카오 등에서 PC·모바일 크로스 플랫폼으로 서비스 중"
+     ],
+     "interpretation": "검증된 콘텐츠 IP를 활용한 게임화 전략이 초기 흥행을 견인하고 있음. 다만 장기 흥행 여부는 게임 자체의 완성도와 지속적인 콘텐츠 공급 능력에 달려 있음.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "출시 초기 매출 상승세가 장기적인 이용자 정착 및 매출 유지로 이어질지 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4e87e03698190922",
+      "ccaa00a829c40fbf"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "e3f6f217f2e2ca9a",
+   "title": "인력 판 다시 짜는 글로벌 IT…어떤 직무에 힘 싣나",
+   "url": "https://zdnet.co.kr/view/?no=20261128125236",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "145fca0969942097",
+   "title": "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
+   "url": "https://zdnet.co.kr/view/?no=20261129025205",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "ccaa00a829c40fbf",
+   "title": "14억뷰 웹소설의 변신 통했다…넥슨 '템빨' 출시 3일 만에 1위 [정지은의 테크킥]",
+   "url": "https://www.hankyung.com/article/202611296733i",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "4e87e03698190922",
+   "title": "넥슨 '템빨: 오버기어드', 출시 3일 만에 구글플레이 매출 1위",
+   "url": "https://www.etnews.com/20261129000052",
+   "source": "전자신문"
+  }
+ ]
+}

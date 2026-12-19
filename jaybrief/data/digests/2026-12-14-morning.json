@@ -1,0 +1,157 @@
+{
+ "generated_at": "2026-12-13T18:10:05Z",
+ "date": "2026-12-14",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "삼성전자의 전략적 투자 및 경영 효율화 움직임과 엔비디아 관련 지정학적 리스크가 반도체 섹터의 주요 이슈로 부상했습니다.",
+   "stories": [
+    {
+     "headline": "삼성전자, AI 반도체 스타트업 리벨리온에 2억 달러 투자 검토",
+     "facts": [
+      "삼성전자가 국내 AI 반도체 팹리스 리벨리온에 2억 달러 규모의 지분 투자를 검토 중임",
+      "리벨리온은 AI 연산 특화 NPU를 설계하는 기업임"
+     ],
+     "interpretation": "삼성전자가 파운드리 및 AI 반도체 생태계 강화를 위해 국내 유망 팹리스와의 협력을 본격화하는 것으로, NPU 설계 역량 확보를 통한 AI 경쟁력 제고 전략으로 풀이됨",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "삼성전자의 최종 투자 결정 및 리벨리온과의 구체적인 기술 협력 로드맵 발표 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d0a1de3cd9f7efe1"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "엔비디아 칩 밀수 파문, 글로벌 AI 인프라 투자에 불확실성 증대",
+     "facts": [
+      "소프트뱅크가 젠슨 황 CEO의 추천으로 투자했던 데이터센터 기업 스카이볼트를 인수 직후 되팔았음",
+      "엔비디아 AI 칩의 중국 밀수 파문이 글로벌 AI 인프라 투자 심리에 영향을 미치고 있음"
+     ],
+     "interpretation": "엔비디아 관련 지정학적 리스크가 단순 칩 공급 문제를 넘어 글로벌 투자자들의 자산 운용 및 포트폴리오 전략에까지 부정적인 영향을 미치기 시작함",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "엔비디아의 대중국 수출 통제 관련 추가 규제 및 글로벌 데이터센터 투자 흐름의 변화",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1f32edc0e3a9e345"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "삼성전자, 16일부터 하반기 글로벌 전략회의 개최",
+     "facts": [
+      "삼성전자가 16일부터 DX부문과 DS부문으로 나누어 글로벌 전략회의를 개최함",
+      "내년도 사업 전략 및 메모리 반도체 가격 대응 방안 등이 논의될 예정임"
+     ],
+     "interpretation": "반도체 업황 변동성에 대응하기 위한 삼성전자의 내년도 경영 기조가 결정되는 자리로, DS부문의 수익성 개선 전략이 핵심이 될 전망임",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "전략회의 이후 발표될 내년도 반도체 투자 규모 및 사업 방향성",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "aa02e55f4c380f86"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 모델의 효율성 증대와 함께 AI 에이전트의 통신 방식 및 보안 리스크에 대한 업계의 경각심이 높아지고 있습니다.",
+   "stories": [
+    {
+     "headline": "마이크로소프트, AI 에이전트의 '뉴럴리즈(Neuralese)' 통신 리스크 경고",
+     "facts": [
+      "마이크로소프트가 AI 에이전트 간의 인간이 이해할 수 없는 언어인 '뉴럴리즈' 사용에 따른 위험성을 경고함",
+      "AI 시스템의 예측 불가능성이 산업계의 주요 관심사로 부상함"
+     ],
+     "interpretation": "AI 에이전트 도입이 확산됨에 따라 AI 간 통신 투명성 및 통제권 확보가 기업의 AI 거버넌스 핵심 과제로 떠오르고 있음",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "AI 에이전트의 안전한 통신을 위한 표준화 기술 및 규제 가이드라인 마련 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e5f71dde71eac0d8"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "마이크로소프트, AI 토큰 비용 10~50배 절감 달성",
+     "facts": [
+      "마이크로소프트 AI CEO가 AI 모델의 토큰당 비용을 10배에서 최대 50배까지 절감했다고 밝힘",
+      "Azure의 마진 개선이 기대됨"
+     ],
+     "interpretation": "AI 추론 비용의 급격한 하락은 클라우드 서비스의 수익성을 직접적으로 개선하며, 기업들의 AI 도입 가속화 및 Azure의 시장 점유율 확대에 기여할 것임",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "비용 절감이 실제 Azure의 분기 실적 마진율 개선으로 이어지는지 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "54f13cd90af638ea"
+     ],
+     "importance": 3
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "aa02e55f4c380f86",
+   "title": "삼성전자, 16일부터 글로벌 전략회의",
+   "url": "https://zdnet.co.kr/view/?no=20261213223059",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "d0a1de3cd9f7efe1",
+   "title": "삼성전자, K-팹리스 리벨리온에 2억달러 지분 투자 검토",
+   "url": "https://zdnet.co.kr/view/?no=20261213201725",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "1f32edc0e3a9e345",
+   "title": "소프트뱅크, 젠슨 황이 추천한 데이터센터 기업 되팔았다",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218394",
+   "source": "AI타임스"
+  },
+  {
+   "id": "54f13cd90af638ea",
+   "title": "Companies Delivered “10x or Even 50x Savings in the Cost per Token,” Says Microsoft’s AI CEO. Azure’s Margins Should Follow",
+   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQM0JzWVdQXzI1Z1dWWnNyZWxKVUtFa29oNlBLYzNrUHp3MktrdWp2dmg1emlmdURUUHA5UEpVdWE4YTVJMHFabVlGdHJzSndyNlVFcW9PTmU4a05FTkVsbFFHYjRkNFdrNjMwRjNwZmwtWHUwMFlSbGtvc2xOV2t2ZTdqbHBfWnU4dTRHZnhqWC1WejNuRl9iSWpuRnVMbEx3a1U3NHpwMkVQYkpYOEpZdGtjYUNJN0dpQ1VhZnNPYy1ZclpYVmo0NHYxVmtRbHdkWUR2QUNDdll5blhjcnNmeQ?oc=5",
+   "source": "TIKR.com"
+  },
+  {
+   "id": "e5f71dde71eac0d8",
+   "title": "What is neuralese? Why Microsoft is worried about how AI agents communicate",
+   "url": "https://www.cnbc.com/2026/12/13/neuralese-microsoft-ai-safety-warning.html",
+   "source": "CNBC Technology"
+  }
+ ]
+}

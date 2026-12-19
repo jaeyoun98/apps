@@ -1,0 +1,232 @@
+{
+ "generated_at": "2026-12-11T19:56:24Z",
+ "date": "2026-12-12",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 데이터센터 인프라 구축을 위한 자금 조달 난항과 지정학적 리스크가 반도체 섹터의 주요 변수로 부상했습니다. 엔비디아의 사업 모델 변화와 관련 기업들의 자금난이 시장의 불확실성을 키우고 있습니다.",
+   "stories": [
+    {
+     "headline": "엔비디아, 중국 수출 통제 대응 위해 '칩 판매'에서 '시스템 임대'로 사업 모델 개편",
+     "facts": [
+      "엔비디아는 중국으로의 AI 칩 불법 유출을 방지하기 위해 해외 사업 모델을 개편 중임",
+      "일부 해외 클라우드 사업자에게 칩을 직접 판매하는 대신 완제품 형태의 컴퓨팅 시스템을 임대하는 방식을 도입",
+      "시스템 임대를 통해 소유권을 유지함으로써 최종 이용자와 사용 위치를 파악하려는 목적"
+     ],
+     "interpretation": "미국의 대중국 수출 통제 강화에 따른 규제 리스크를 완화하기 위한 조치로, 하드웨어 판매 중심에서 서비스 및 관리 중심의 모델로 전환하여 수익 구조와 통제력을 동시에 확보하려는 전략임",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "엔비디아의 임대 모델 전환이 실제 중국 내 매출 감소를 얼마나 방어할 수 있을지 확인 필요",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1912a8ed4dc6d9a1",
+      "f9fc5f8657e8fc34"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아 지원받는 엔스케일, 자금난으로 데이터센터 건설 잠정 중단",
+     "facts": [
+      "영국 AI 클라우드 기업 엔스케일이 미국 웨스트버지니아주 데이터센터 건설을 잠정 중단함",
+      "엔비디아의 신용보증 협상 지연이 자금 조달 차질의 주요 원인으로 지목됨",
+      "약 60조원 규모의 컴퓨팅 계약 이행에 차질이 생길 가능성 제기"
+     ],
+     "interpretation": "AI 인프라 투자 과잉 우려와 맞물려 대규모 데이터센터 프로젝트의 자금 조달 리스크가 현실화되고 있으며, 이는 엔비디아의 GPU 수요 증가세에도 간접적인 제동을 걸 수 있는 요인임",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "엔스케일의 추가 자금 확보 여부 및 엔비디아의 신용보증 관련 후속 조치",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c8525133a016ae70",
+      "d5f724b49286142d",
+      "1432253cf5f1cb55"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "DB하이텍, 정부·지자체의 상생 파운드리팹 투자 제안 거절",
+     "facts": [
+      "DB하이텍이 지자체와 산업통상부가 제안한 공공 파운드리팹 투자 제안을 거절함",
+      "삼성전자의 2030년 8인치 파운드리 사업 철수 이후 국내 팹리스 업계의 불확실성 해소 대책이 시급한 상황",
+      "부지 제공 및 부족자금 출자 등이 포함된 제안이었으나 DB하이텍이 지난달 최종 거절"
+     ],
+     "interpretation": "국내 파운드리 생태계 강화를 위한 정부의 주도적 노력이 민간 기업의 사업 전략과 충돌하며 난항을 겪고 있음. 8인치 파운드리 공급 부족 및 팹리스 업계의 생산 거점 확보에 차질이 예상됨",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "정부의 대체 파운드리 지원 정책 마련 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f85049c0c2f77e2c",
+      "36737d7a391e8bb2"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 시장의 경쟁이 격화되는 가운데, 기업들의 AI 도입에 따른 비용 효율화와 보안 문제가 핵심 이슈로 떠오르고 있습니다.",
+   "stories": [
+    {
+     "headline": "메타의 AI 에이전트 '뮤즈', 출시 첫날 27만 사용자 확보하며 시장 추격",
+     "facts": [
+      "메타가 출시한 AI 에이전트 앱 '뮤즈'가 국내 출시 첫날 일간 사용자 27만명을 기록함",
+      "기존 시장 선두인 '피클'의 일간 사용자는 98만명 수준으로, 뮤즈가 빠르게 추격 중",
+      "메타는 뮤즈에 어도비, 허브스팟 등 기업용 서비스 연동 기능을 추가하며 B2B 시장 확장 추진"
+     ],
+     "interpretation": "AI 에이전트가 단순 검색을 넘어 예약, 주문 등 실무 영역으로 확장되면서 플랫폼 간 사용자 확보 경쟁이 치열해지고 있음. 메타는 기업용 데이터 연동을 통해 수익 모델을 구체화하는 단계임",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "뮤즈의 기업용 기능 강화가 실제 메타의 광고 및 마케팅 수익으로 이어지는지 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "853d9d5a1f3096cd",
+      "be75c8cce5575f46",
+      "9d6e67479520a321"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "오라클, VA(재향군인회) 계약 비용 증액 논란으로 의회 질타",
+     "facts": [
+      "오라클이 VA와의 170억 달러 규모 계약 비용 증액 문제로 미국 의회 청문회에서 질의를 받음",
+      "래리 엘리슨 회장은 시스템 실패의 원인을 병원 간 차이로 돌리며 방어",
+      "의원들은 시스템이 제대로 작동하지 않음에도 비용이 증가하는 상황을 강하게 비판"
+     ],
+     "interpretation": "대규모 공공 부문 IT 현대화 사업에서 발생하는 비용 초과 및 성과 부진 문제가 오라클의 기업 이미지와 향후 공공 부문 수주 전략에 부정적 영향을 미칠 수 있음",
+     "affected_company_ids": [
+      "oracle"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "VA 프로젝트의 향후 성과 개선 여부 및 추가적인 비용 증액 요구 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c6c78c8e68eb5c94"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "마이크로소프트, 오픈소스 기부금 관련 '결제 오류' 사과",
+     "facts": [
+      "마이크로소프트의 깃허브(GitHub)가 오픈소스 유지보수자들에게 전달되는 일회성 기부금에서 수수료를 과다 차감하는 오류 발생",
+      "깃허브 측은 이를 반올림 오류로 설명하며 공식 사과",
+      "오픈소스 생태계 내 개발자들에게는 실질적인 금전적 피해를 입힌 사건"
+     ],
+     "interpretation": "단순 기술적 오류이나 오픈소스 커뮤니티와의 신뢰 관계에 타격을 줄 수 있는 사건임. 마이크로소프트의 플랫폼 운영 관리 능력에 대한 비판적 시각을 초래할 수 있음",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "깃허브의 재발 방지 대책 및 피해 개발자에 대한 보상 조치",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "189737e888cc77ee"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "c8525133a016ae70",
+   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "url": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "f85049c0c2f77e2c",
+   "title": "DB하이텍, 정부·지자체의 '상생 파운드리팹' 투자제안 거절",
+   "url": "https://zdnet.co.kr/view/?no=20261211161850",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "d5f724b49286142d",
+   "title": "엔스케일, 앤트로픽 데이터센터 건설 잠정 중단...엔비디아 신용보증 지연",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218350",
+   "source": "AI타임스"
+  },
+  {
+   "id": "36737d7a391e8bb2",
+   "title": "DB하이텍, 정부·지자체의 '공공 파운드리팹' 투자제안 거절",
+   "url": "https://zdnet.co.kr/view/?no=20261211161850",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "1432253cf5f1cb55",
+   "title": "Nscale weighs data center sale amid funding stall; Musk warns on neocloud outlook",
+   "url": "https://www.digitimes.com/news/a20261211PD231/uk-funding-data-center-elon-musk-financing.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "f9fc5f8657e8fc34",
+   "title": "Nvidia won’t sell GPUs to ‘regional cloud providers’ - will ship entire systems it owns instead",
+   "url": "https://www.theregister.com/systems/2026/12/11/nvidia-wont-sell-gpus-to-regional-cloud-providers-will-ship-entire-systems-it-owns-instead/5315995",
+   "source": "The Register"
+  },
+  {
+   "id": "1912a8ed4dc6d9a1",
+   "title": "엔비디아, 해외 사업 전면 개편 추진...\"AI 칩 판매 대신 임대\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218333",
+   "source": "AI타임스"
+  },
+  {
+   "id": "189737e888cc77ee",
+   "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+   "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+   "source": "The Register"
+  },
+  {
+   "id": "c6c78c8e68eb5c94",
+   "title": "Ellison blames hospital differences as lawmakers grill Oracle over $17B VA deal hike",
+   "url": "https://www.theregister.com/public-sector/2026/12/11/ellison-blames-hospital-differences-as-lawmakers-grill-oracle-over-17b-va-deal-hike/5316155",
+   "source": "The Register"
+  },
+  {
+   "id": "853d9d5a1f3096cd",
+   "title": "메타 뮤즈 출시 첫날 사용자 27만 명 몰려",
+   "url": "https://zdnet.co.kr/view/?no=20261211212619",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "be75c8cce5575f46",
+   "title": "메타 뮤즈, 국내 출시 하루만에 피클 맹추격...27만 일간 사용자 확보",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218360",
+   "source": "AI타임스"
+  },
+  {
+   "id": "9d6e67479520a321",
+   "title": "메타, '뮤즈' 기업용 기능 강화...어도비·허브스팟 연동에 유료 구독도 추진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218359",
+   "source": "AI타임스"
+  }
+ ]
+}

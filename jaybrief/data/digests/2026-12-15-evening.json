@@ -1,0 +1,190 @@
+{
+ "generated_at": "2026-12-15T09:35:58Z",
+ "date": "2026-12-15",
+ "edition": "evening",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 산업은 AI 데이터센터 수요에 대응하기 위한 대규모 설비 투자와 차세대 메모리(HBM4E) 개발 가속화가 핵심 동력으로 작용하고 있습니다. 한편, 중국의 블랙웰 GPU 사용 정황과 미국의 수출 통제 강화로 인한 지정학적 리스크가 지속되고 있습니다.",
+   "stories": [
+    {
+     "headline": "삼성전자·SK하이닉스, AI 메모리 경쟁 가속화 및 설비 투자 확대",
+     "facts": [
+      "삼성전자가 HBM4E 양산 시점을 2027년 3월로 3개월 앞당김",
+      "SK하이닉스가 용인 팹 화학약품 공급설비(CCSS)에 4500억원 투자",
+      "SK하이닉스가 일본 미야기현에 후공정 공장 건설 추진"
+     ],
+     "interpretation": "AI 가속기 시장 성장에 따라 고대역폭 메모리(HBM)의 기술 리더십 확보가 필수적이며, 생산 거점 다변화와 공정 효율화를 통해 공급망 안정성을 높이려는 전략으로 풀이됩니다.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "HBM4E 양산 일정 준수 여부 및 일본 후공정 투자 확정 공시를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e72ac2407d920964",
+      "0f05b1f0c36d1803",
+      "fc33ec4d5545f80c"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아 블랙웰 GPU 중국 내 사용 정황 포착 및 수출 통제 강화",
+     "facts": [
+      "텐센트와 알리바바 AI 모델에서 블랙웰 GPU 사용 흔적 발견",
+      "미국 상원의원이 중국 AI 개발 지원을 전면 금지하는 법안 발의",
+      "엔비디아가 해외 클라우드 사업자 대상 시스템 직접 판매 중단 및 임대 모델 전환"
+     ],
+     "interpretation": "미국의 강력한 수출 통제에도 불구하고 중국 기업들의 우회적인 최신 칩 확보 시도가 지속되고 있습니다. 엔비디아의 임대 모델 전환은 통제 준수와 수익성 방어를 위한 조치로 보입니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "미국 정부의 추가적인 대중국 반도체 수출 규제안 통과 여부가 중요합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a16cdfef9c0bc48e",
+      "58a295936a812e18",
+      "0611082f66298357"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 섹터는 AI 에이전트의 기업 도입이 본격화되면서 관련 인프라 및 보안 솔루션 수요가 급증하고 있습니다. 동시에 AI 학습 데이터 저작권 문제와 보안 취약점이 주요 리스크로 부상했습니다.",
+   "stories": [
+    {
+     "headline": "AI 에이전트 도입 확산과 기업용 보안 솔루션 수요 급증",
+     "facts": [
+      "클라우드플레어가 미국 주요 AI 기업과 86억달러 규모 컴퓨팅 공급 계약 체결",
+      "앤트로픽이 기업용 클로드에 '모델 라우터' 기능 도입",
+      "정부가 사이버보안 특화 AI 모델 개발에 1200억원 투입"
+     ],
+     "interpretation": "AI 에이전트가 단순 챗봇을 넘어 실제 업무를 수행함에 따라 인프라 컴퓨팅 자원과 보안 거버넌스에 대한 기업들의 투자가 가속화되고 있습니다.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "AI 에이전트 관련 보안 사고 발생 여부 및 기업들의 실제 도입 성과를 모니터링해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "2765bcc0b2baa6df",
+      "64e2a421ef2e50fe",
+      "650c22a4792d95cf"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "메타·MS 서비스 장애 및 AI 학습 저작권 논란 지속",
+     "facts": [
+      "메타와 마이크로소프트 주요 서비스에서 대규모 접속 장애 발생",
+      "메타가 AI 학습을 위해 2000만권 도서 디지털화 프로젝트 추진",
+      "영국 경쟁당국이 메타에 왓츠앱 내 경쟁 AI 에이전트 차단 금지 명령"
+     ],
+     "interpretation": "빅테크 기업들의 AI 경쟁이 과열되면서 인프라 안정성 문제와 저작권 침해 등 법적·윤리적 리스크가 기업 가치에 부정적인 영향을 미치고 있습니다.",
+     "affected_company_ids": [
+      "meta",
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "저작권 소송 결과 및 빅테크 기업들의 인프라 복구 및 안정화 조치를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "31ca42f3577aaec2",
+      "39b5805c85615aff",
+      "e801b6014a3a5e48"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "e72ac2407d920964",
+   "title": "SK하이닉스 용인 팹 4500억 규모 CCSS, 국내 4사가 싹쓸이",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=65744",
+   "source": "디일렉"
+  },
+  {
+   "id": "fc33ec4d5545f80c",
+   "title": "닛케이 \"SK하이닉스, 日 반도체 후공정 공장 건설 추진\"",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66836",
+   "source": "디일렉"
+  },
+  {
+   "id": "a16cdfef9c0bc48e",
+   "title": "텐센트·알리바바서 '블랙웰' 사용 흔적...중국 AI 기업 6곳으로 늘어",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218471",
+   "source": "AI타임스"
+  },
+  {
+   "id": "58a295936a812e18",
+   "title": "미 상원의원, 중국 AI 개발 지원 전면 금지 추진...\"역대 최강 칩 금지법\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218466",
+   "source": "AI타임스"
+  },
+  {
+   "id": "0f05b1f0c36d1803",
+   "title": "Samsung reportedly moves up HBM4E production to March 2027",
+   "url": "https://www.digitimes.com/news/a20261215VL216/samsung-hbm-hbm4-production-2027.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "0611082f66298357",
+   "title": "Nvidia to retain ownership of chips rented to overseas cloud operators",
+   "url": "https://www.digitimes.com/news/a20261215PD208/nvidia-chips-cloud-hardware-policy-technology.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "650c22a4792d95cf",
+   "title": "정부, 보안 특화 AI 모델 연계 사업에 내년 1200억 투입",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218482",
+   "source": "AI타임스"
+  },
+  {
+   "id": "31ca42f3577aaec2",
+   "title": "메타, 최대 2000만권 도서 스캔 추진...AI 학습 저작권료 회피 의혹",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218485",
+   "source": "AI타임스"
+  },
+  {
+   "id": "64e2a421ef2e50fe",
+   "title": "앤트로픽, 기업용 클로드에 '모델 라우터' 도입...업무별 모델 자동 선택",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218465",
+   "source": "AI타임스"
+  },
+  {
+   "id": "39b5805c85615aff",
+   "title": "영국, 메타에 '왓츠앱 내 경쟁 AI 에이전트 차단 금지' 임시 명령",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218474",
+   "source": "AI타임스"
+  },
+  {
+   "id": "2765bcc0b2baa6df",
+   "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218477",
+   "source": "AI타임스"
+  },
+  {
+   "id": "e801b6014a3a5e48",
+   "title": "메타·MS 잇단 서비스 장애...AI·기업 업무·항공 운항까지 차질",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218450",
+   "source": "AI타임스"
+  }
+ ]
+}

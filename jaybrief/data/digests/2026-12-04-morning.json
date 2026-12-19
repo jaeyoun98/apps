@@ -1,0 +1,173 @@
+{
+ "generated_at": "2026-12-03T21:38:27Z",
+ "date": "2026-12-04",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아의 대중국 수출 통제 및 밀수 이슈가 상원 청문회를 통해 구체화되며 지정학적 리스크가 고조되고 있습니다. 한편, 메모리 업계는 AI 수요에 대응하기 위해 고객사와의 장기 공급 계약을 강화하고 있으며, 중국 메모리 업체의 추격과 기술 유출 문제가 지속적인 위협 요인으로 작용하고 있습니다.",
+   "stories": [
+    {
+     "headline": "엔비디아 젠슨 황, 상원 청문회서 칩 밀수 인정 및 내부 통제 강화 약속",
+     "facts": [
+      "젠슨 황 엔비디아 CEO가 상원 은행위원회 청문회에 출석해 자사 칩이 중국으로 밀수되고 있음을 인정함",
+      "엔비디아는 이사회 내 국가안보 및 수출통제 감독위원회를 구성하고 관련 임원직을 신설할 계획임",
+      "동남아시아 지역의 매출 및 출하 내역 전체를 위원회에 제출하기로 함"
+     ],
+     "interpretation": "미 의회의 강도 높은 압박으로 엔비디아의 대중국 우회 수출 차단 조치가 더욱 엄격해질 전망입니다. 이는 엔비디아의 단기적인 매출 불확실성을 높이는 요인이지만, 규제 준수 의지를 명확히 함으로써 장기적인 사업 리스크를 관리하려는 전략으로 해석됩니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "미 상무부의 추가적인 대중국 수출 통제 강화 조치 및 엔비디아의 내부 통제 실효성 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1ea5f9bea36ce357",
+      "1098c567688a7147",
+      "2ae15ea66bdee4b7",
+      "aef49f07a4fabf36",
+      "0423e8ac0fb22bc3",
+      "b1a29cd18c84b038"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "메모리 3사, AI 수요 기반 장기 공급 계약으로 수익성 방어",
+     "facts": [
+      "삼성전자, SK하이닉스, 마이크론이 AI 수요를 바탕으로 가격 보호 조항이 포함된 다년 공급 계약을 체결 중",
+      "이는 메모리 시장의 고질적인 수익 변동성을 줄이기 위한 전략임",
+      "아마존 등 빅테크 고객사와 HBM4 등 차세대 메모리 협력 강화"
+     ],
+     "interpretation": "메모리 기업들이 과거의 사이클 중심 비즈니스 모델에서 벗어나 AI 인프라의 핵심 파트너로서 안정적인 수익 구조를 구축하고 있습니다. 이는 메모리 업황의 하방 경직성을 확보하는 데 긍정적입니다.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix",
+      "micron",
+      "amazon"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "빅테크 기업들의 AI 인프라 투자 지속 여부 및 HBM 공급 과잉 가능성",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "09a568c0c7814adc",
+      "4248ea62aa5721d1"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 모델의 발전이 기존 암호화 체계에 위협이 됨에 따라 양자내성암호(PQC) 전환이 시급한 과제로 부상했습니다. 또한, AI 에이전트 기술이 커머스 및 생산성 도구로 확산되고 있으나, 보안 및 데이터 프라이버시 문제가 주요 이슈로 논의되고 있습니다.",
+   "stories": [
+    {
+     "headline": "오픈AI·구글 등 빅테크, 양자내성암호(PQC) 전환 촉구",
+     "facts": [
+      "오픈AI, 앤트로픽, 구글 등 8개사가 공동성명을 통해 양자내성암호(PQC)로의 신속한 전환을 촉구함",
+      "AI 발전이 기존 암호화 시스템에 중대한 위협이 될 수 있다는 미국 정부의 경고를 지지함",
+      "NSA 등 미 정부 기관도 PQC 전환을 강력히 권고함"
+     ],
+     "interpretation": "AI 기술의 고도화가 보안 패러다임의 근본적인 변화를 요구하고 있습니다. PQC 전환은 기업들에게 추가적인 인프라 비용을 발생시키겠지만, 보안 리스크를 선제적으로 방어해야 하는 필수적인 투자로 자리 잡을 것입니다.",
+     "affected_company_ids": [
+      "alphabet",
+      "microsoft"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "정부 및 기업들의 PQC 전환 속도와 관련 보안 솔루션 시장의 성장세",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "874da457f5945c24",
+      "081aaff83d4123aa",
+      "ed8f7d3e35db57a7",
+      "be46f0080b1d5c15"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "1ea5f9bea36ce357",
+   "title": "5 key takeaways from Nvidia CEO Jensen Huang's Senate testimony today",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZV2p1OGlFVkFjSnl0SXM2NEFTNWp1VTE2UW9McG02YlNpdVVvY2Y1Y0Riank4N0tiRDg2ZEx2TUtjM09INkcwRDNtR1pNc0kwWThaNExGUzRaRjRlOFM0OWJQaktxYWxGREdsNkNWb3VuRFpBdkJUMG53M3RTek0?oc=5",
+   "source": "CBS News"
+  },
+  {
+   "id": "1098c567688a7147",
+   "title": "Jensen Huang hearing takeaways: Nvidia CEO's interrogation shows probe ramping up",
+   "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "2ae15ea66bdee4b7",
+   "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+   "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "aef49f07a4fabf36",
+   "title": "젠슨 황, 상원 청문회서 “칩 밀수 사실 인정”…동남아 매출 자료도 제출키로",
+   "url": "https://www.etnews.com/20261204000004",
+   "source": "전자신문"
+  },
+  {
+   "id": "0423e8ac0fb22bc3",
+   "title": "젠슨 황 \"AI 반도체 수출통제 준수 강화하겠다\"",
+   "url": "https://zdnet.co.kr/view/?no=20261203191843",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "4248ea62aa5721d1",
+   "title": "Samsung, SK Hynix and Micron bet on long-term deals to protect profits",
+   "url": "https://www.digitimes.com/news/a20261203VL228/samsung-sk-hynix-micron-price-demand.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "b1a29cd18c84b038",
+   "title": "Commerce Secretary Lutnick to face Congress over Nvidia chip export controls",
+   "url": "https://www.digitimes.com/news/a20261203PD227/nvidia-donald-trump-bloomberg.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "09a568c0c7814adc",
+   "title": "아마존 \"차세대 AI칩, 삼전닉스와 HBM4·HBM4E 협력\"",
+   "url": "https://www.hankyung.com/article/202612037664i",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "874da457f5945c24",
+   "title": "오픈AI·앤트로픽 등 8개사 공동성명...\"암호화 체계 신속 전환해야\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218082",
+   "source": "AI타임스"
+  },
+  {
+   "id": "081aaff83d4123aa",
+   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "ed8f7d3e35db57a7",
+   "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+   "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "be46f0080b1d5c15",
+   "title": "미국 정부 \"AI 암호학 연구, 당장 위협 없어\"...양자내성암호 전환 가속",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218066",
+   "source": "AI타임스"
+  }
+ ]
+}

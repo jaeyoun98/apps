@@ -1,0 +1,225 @@
+{
+ "generated_at": "2026-11-30T14:08:38Z",
+ "date": "2026-11-30",
+ "edition": "night",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "NVIDIA의 대중국 수출 통제 및 GPU 배분 이슈가 의회 청문회와 맞물려 핵심 리스크로 부상했으며, 국내 반도체 산업의 HBM 및 메모리 경쟁력 약화에 대한 우려가 심화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "NVIDIA 젠슨 황 CEO, 의회 청문회 출석 및 대중국 수출 통제 리스크 직면",
+     "facts": [
+      "젠슨 황 NVIDIA CEO가 12월 1일 하원, 3일 상원 청문회에 출석 예정",
+      "주요 의제는 중국으로의 첨단 AI 칩 유출 의혹 및 국가안보 관련 수출 통제 준수 여부",
+      "백악관은 최첨단 AI 반도체의 중국 유출 확인 시 기존 수출 통제 강화 및 차세대 칩 심사 엄격화 방침 천명"
+     ],
+     "interpretation": "의회 청문회는 NVIDIA의 대중국 사업 전략에 대한 정치적 압박을 가시화하며, 이는 향후 수출 규제 강화로 이어져 NVIDIA의 매출 변동성을 확대할 수 있는 핵심 리스크 요인임.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "청문회 이후 미국 정부의 추가적인 대중국 반도체 수출 통제 조치 발표 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fc2705e361efca29",
+      "22edac5e85680261",
+      "55c8cd6612835bfd",
+      "c220db6fb236159c"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "한국 반도체 산업, 메모리 주도권 상실 위기 및 HBM 설계 주도권 우려",
+     "facts": [
+      "한국공학한림원 반도체특별위원회는 한국 메모리 산업의 골든타임을 2~3년으로 진단",
+      "D램과 낸드 분야에서 중국의 기술 격차 축소 및 HBM 설계 주도권이 NVIDIA로 넘어갈 가능성 제기"
+     ],
+     "interpretation": "메모리 반도체에 편중된 한국 산업 구조가 AI 시대의 설계 주도권 변화로 인해 위협받고 있으며, 기술 격차 유지 및 고부가가치 제품으로의 전환이 시급함.",
+     "affected_company_ids": [
+      "nvidia",
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "주요 메모리 기업들의 차세대 HBM 기술 개발 및 수율 확보 속도",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "0ac755633726adbe",
+      "c3d9f67069c0f15a"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "NVIDIA GPU 배분 방식의 불투명성 및 클라우드 업계 영향",
+     "facts": [
+      "NVIDIA의 GPU 배분은 고객 구성, 자금력, 데이터센터 구축 능력 및 인맥에 의해 결정되는 것으로 알려짐",
+      "국내 GPU 최적화 업계는 NVIDIA의 소프트웨어 개방 전략에 대응해 인프라 통합 운영·관리로 사업 전략 재편 중"
+     ],
+     "interpretation": "NVIDIA의 GPU 배분 권한은 AI 인프라 시장 전반에 강력한 영향력을 행사하며, 소프트웨어 생태계 개방은 국내 GPU 최적화 기업들에게 사업 모델 전환을 강제하고 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "NVIDIA의 GPU 공급망 관리 정책 변화 및 국내 AI 소프트웨어 기업들의 수익성 개선 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "2337b74a8fd19cb8",
+      "53704cd715230901"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 생산성 도구 시장의 경쟁이 격화되는 가운데, 아마존이 마이크로소프트와 구글에 도전장을 내밀었으며 AI 안전성 및 규제 준수가 주요 화두로 떠오르고 있습니다.",
+   "stories": [
+    {
+     "headline": "아마존, AI 기반 생산성 앱 출시로 MS 및 구글과 경쟁 본격화",
+     "facts": [
+      "AWS는 AI 기반 문서, 스프레드시트, 슬라이드 앱을 포함한 ‘AWS Quick’ 업데이트 발표",
+      "마이크로소프트 오피스 및 구글 워크스페이스가 점유한 생산성 소프트웨어 시장에 도전"
+     ],
+     "interpretation": "클라우드 인프라 강자인 아마존이 AI 네이티브 생산성 도구를 통해 기업용 소프트웨어 시장 점유율 확대를 시도하고 있어, 기존 강자들과의 서비스 경쟁이 심화될 전망임.",
+     "affected_company_ids": [
+      "microsoft",
+      "alphabet",
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "기업 고객들의 AWS 생산성 도구 채택률 및 기존 오피스 제품군과의 시장 점유율 변화",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f70f88a01d060c7c",
+      "4abd8ce65f77d176",
+      "904fbe64f0d1ce5f"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "KT, 고효율 AI 모델 '믿:음 K 3.0 프로' 공개",
+     "facts": [
+      "KT가 고난도 추론 및 에이전틱 AI 업무 수행 능력을 강화한 '믿:음 K 3.0 프로' 발표",
+      "엔비디아 GPU 'B200' 1장으로 구동 가능한 고효율 구조로 기업 시장 공략"
+     ],
+     "interpretation": "추론 비용 절감 및 고효율 AI 모델 확보는 기업용 AI 시장에서 경쟁력을 결정짓는 핵심 요소로, KT의 이번 모델은 인프라 비용 부담을 줄여 국내 기업들의 AI 도입을 가속화할 수 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "국내 기업들의 실제 도입 사례 및 타사 고효율 모델과의 성능 비교",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "9eca3f1ecba810d2",
+      "189f1f7f7b224cd9",
+      "22acb489b262d831"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "fc2705e361efca29",
+   "title": "NVIDIA Announces Expanded National Security and Export Controls Compliance Programs",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQaUxTdnl2TEVGMFNzU3hTQjg5YXl3X182aGpYUE1lMVg5WUJxZUw5cGdEM1R5ckFjaUJlc3ItaWVsbjN4VWg3UnRTVUZLWnVfaDh2dkF2Z2ZtRFZKQUJhQkR2Z0FBUzlwOFdKX252NXJEVjBjSGF2cTNBcTVXY1lHdFFwTXlZa01xZkE4WTJyMTBwdjNhZHlKWk91U1FDb2paTXdTbmY2SjRZbVpySy1YdzE4dkJjUFdBc0E?oc=5",
+   "source": "NVIDIA Newsroom"
+  },
+  {
+   "id": "22edac5e85680261",
+   "title": "Nvidia's Huang Faces Congress Tuesday. Lawmakers Have Three Big Questions About China and AI Chip Smuggling.",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTHQ0MWFoSmk2QUowXzVRTDFKSng5bWRicnlBUDcyTUZWUmJ3UEZWTERxOWNsVjdHemQ0d1I2bXVrYXhOeDFZX2lfN1pHZV9lZ09zTTY5NXd5RF8wOUxmNnZLT3NYQnpVaXdESFNFa2ZkUFdocnNQQVJyTHlDSFFQSUx1QlNFeHA4djB1RktR?oc=5",
+   "source": "International Business Times"
+  },
+  {
+   "id": "0ac755633726adbe",
+   "title": "국내 반도체 석학들 “韓 메모리, 수성 골든타임 1~2년 남았다”",
+   "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE02QjZMUmZrdzJleFhwa2x0dUVoc0h5SFlQSGM0MVp0aWZmTTJSbXR5V2RmT01pWHg0T0xUMmo4czVSWjl6MjVxd0ZkOTYzSDAwcmZBRlVB?oc=5",
+   "source": "매일경제"
+  },
+  {
+   "id": "c3d9f67069c0f15a",
+   "title": "\"메모리 올인 韓반도체, 메모리도 위험하다\"",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66092",
+   "source": "디일렉"
+  },
+  {
+   "id": "53704cd715230901",
+   "title": "오픈소스의 공습…GPU 최적화 업계 '운영'으로 승부",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66078",
+   "source": "디일렉"
+  },
+  {
+   "id": "2337b74a8fd19cb8",
+   "title": "엔비디아 GPU 배분 기준은...고객 구성·자금력·데이터센터 구축 능력",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217945",
+   "source": "AI타임스"
+  },
+  {
+   "id": "55c8cd6612835bfd",
+   "title": "젠슨 황, 1일 하원·3일 상원 출석...중국 AI 칩 유출 집중 추궁",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217930",
+   "source": "AI타임스"
+  },
+  {
+   "id": "c220db6fb236159c",
+   "title": "백악관 \"AI 칩 중국 유출 확인되면 추가 수출 통제…차세대 칩도 엄격 심사\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217927",
+   "source": "AI타임스"
+  },
+  {
+   "id": "9eca3f1ecba810d2",
+   "title": "KT, 연산 자원 최대 80%↓ 추론 지원 AI 모델 '믿:음 K 3.0 프로' 공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=217929",
+   "source": "AI타임스"
+  },
+  {
+   "id": "189f1f7f7b224cd9",
+   "title": "KT, 최신 인공지능 모델 ‘믿:음 K 3.0 프로’ 발표",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66045",
+   "source": "디일렉"
+  },
+  {
+   "id": "22acb489b262d831",
+   "title": "KT, GPU 1개로 구동하는 AI 모델 공개",
+   "url": "https://www.hankyung.com/article/2026113097901",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "f70f88a01d060c7c",
+   "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+   "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "4abd8ce65f77d176",
+   "title": "[미국 특징주] 아마존, AI 문서·스프레드시트 앱 출시… MS 오피스에 도전장",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBYWGtVN3FKUjVMQmVRU3VNNTdmTVhfaVhienpiSzgzM2J1bGFQc3MtSEVBX3NOYUR3SU5jeTQyd080OG1uTkxSNnBOb3NaMHgzZk5VS1dON3ZDYUhL?oc=5",
+   "source": "뉴스핌"
+  },
+  {
+   "id": "904fbe64f0d1ce5f",
+   "title": "AWS, AI 기반 문서·시트·슬라이드 앱 공개…마이크로소프트 오피스에 도전장",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE8zVEI4UzNyQkNKQU53OGd3SVVnSTlMYlhWSno1Wm0yc1lrUmZtRG84SHpaNF95cjgtYWJWRFJqYlNJanRhSGFldWtDR0s2SC12ZHdmY2lZVWQ4bHBYZFY5aUJvNzJBdkU0endWZU1wOXBTXzQ?oc=5",
+   "source": "디지털투데이"
+  }
+ ]
+}

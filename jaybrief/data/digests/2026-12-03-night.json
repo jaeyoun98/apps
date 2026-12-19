@@ -1,0 +1,176 @@
+{
+ "generated_at": "2026-12-03T11:48:58Z",
+ "date": "2026-12-03",
+ "edition": "night",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 반도체 수요 대응을 위한 SK하이닉스의 조직 개편과 글로벌 거점 강화, 그리고 엔비디아의 AI 에이전트 검증 강조 및 중국 내 우회 유출 논란이 지속되고 있습니다.",
+   "stories": [
+    {
+     "headline": "SK하이닉스, 2027년 조직개편 및 임원인사 단행",
+     "facts": [
+      "미래기술연구원장에 김종환 D램개발 부문장 승진 보임",
+      "미국에 빅테크 고객 전담 조직 신설 및 글로벌 거점(미국, 일본, 대만) 강화",
+      "미래기술연구원 산하에 선행 R&D 조직 신설 및 첨단 패키징 연구 조직 이관"
+     ],
+     "interpretation": "AI 메모리 맞춤형 개발 역량을 강화하고, 고객사와의 긴밀한 협업을 통해 차세대 AI 시스템 시장에서의 주도권을 확보하려는 전략적 움직임입니다.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "신설된 미국 빅테크 전담 조직의 실제 공동 개발 프로젝트 성과를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "10e5a53eb98c3df4"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아 젠슨 황, AI 에이전트 가상공간 검증 및 우주 데이터센터 구상",
+     "facts": [
+      "GTC 2026에서 AI 에이전트의 실제 투입 전 디지털 트윈 환경에서의 검증 필요성 강조",
+      "스페이스X와 공동 설계한 우주용 슈퍼컴퓨터 '카이버 갤럭시' 공개",
+      "AI 에이전트의 안전성을 높이기 위한 신규 도구 발표"
+     ],
+     "interpretation": "AI 에이전트의 안전성 확보를 통해 기업 고객의 신뢰를 높이고, 컴퓨팅 인프라를 우주로 확장하여 신규 시장을 창출하려는 장기적 비전을 제시했습니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "디지털 트윈 기반 검증 도구가 실제 산업 현장에서 얼마나 빠르게 채택될지 지켜봐야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "62e3812c736a9bb6"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "엔비디아 AI 반도체 중국 우회 유출 논란 지속",
+     "facts": [
+      "젠슨 황 CEO가 미국 의회 비공개 조사에서 중국 우회 유출 사실을 인정",
+      "중국 암시장에서 엔비디아 AI 서버 가격이 미국 대비 최대 4배까지 급등",
+      "텐센트, 알리바바 등 중국 빅테크가 엔비디아 칩 예산을 중국산으로 전환 중"
+     ],
+     "interpretation": "미국의 수출 통제 강화에도 불구하고 중국 내 AI 칩 수요가 여전히 강력하며, 이는 엔비디아의 중국 매출 감소와 중국 내 자체 AI 반도체 생태계 성장을 동시에 가속화하고 있습니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "미국 정부의 추가적인 수출 규제 강화 여부와 엔비디아의 대응책을 주시해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fee35a8ce5d91500",
+      "323d1c3312b54716",
+      "e69461d2b402131f"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "기업용 AI 서비스의 온프레미스 도입이 본격화되고 있으며, AI 에이전트 기술이 다양한 산업 분야로 확장되고 있습니다.",
+   "stories": [
+    {
+     "headline": "AWS, 앤트로픽 클로드 온프레미스 서비스 제공",
+     "facts": [
+      "AWS AI 팩토리와 아마존 베드록을 통해 기업 자체 데이터센터에서 클로드 실행 가능",
+      "민감 데이터 외부 유출 없이 보안 규제 준수 가능",
+      "아마존 니트로 v7 기술을 통해 워크로드 격리 및 데이터 보안 강화"
+     ],
+     "interpretation": "보안과 데이터 주권을 중시하는 공공·국방 등 대규모 조직의 폐쇄형 AI 모델 도입 장벽을 낮춰 AWS의 AI 인프라 경쟁력을 강화할 것으로 보입니다.",
+     "affected_company_ids": [
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "온프레미스 클로드 도입을 결정하는 대형 엔터프라이즈 고객의 수주 규모를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "efdcfe99b692fd6e"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "오픈AI, 자체 AI 칩 '할라페뇨' 상용 배치 추진",
+     "facts": [
+      "브로드컴과 공동 개발한 자체 AI 칩 '할라페뇨' 300MW 규모 배치 추진",
+      "소프트뱅크 계열 SB에너지의 데이터센터 활용 예정",
+      "자체 칩을 통한 AI 서비스 효율화 및 비용 절감 시도"
+     ],
+     "interpretation": "빅테크 기업들의 자체 AI 칩 내재화 추세가 가속화되고 있으며, 이는 기존 GPU 공급사들에 대한 의존도를 낮추려는 전략적 행보입니다.",
+     "affected_company_ids": [
+      "broadcom"
+     ],
+     "event_type": "product",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "자체 칩의 실제 성능과 기존 엔비디아 GPU 대비 비용 효율성을 검증할 필요가 있습니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4544d249322153c5"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "efdcfe99b692fd6e",
+   "title": "기업 자체 서버서 앤트로픽 클로드 이용 가능해져",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66338",
+   "source": "디일렉"
+  },
+  {
+   "id": "62e3812c736a9bb6",
+   "title": "젠슨 황 \"AI 에이전트, 실제 투입 전 가상공간서 검증해야\"",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66310",
+   "source": "디일렉"
+  },
+  {
+   "id": "10e5a53eb98c3df4",
+   "title": "SK하이닉스 새 CTO에 김종환…美에 빅테크 고객 전담 조직 마련",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66315",
+   "source": "디일렉"
+  },
+  {
+   "id": "fee35a8ce5d91500",
+   "title": "엔비디아 B300 서버 중국 암시장서 대당 40억원...미국의 최대 4배",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218077",
+   "source": "AI타임스"
+  },
+  {
+   "id": "323d1c3312b54716",
+   "title": "텐센트·알리바바·바이트댄스, 엔비디아 칩 예산 중국산으로 전환",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218065",
+   "source": "AI타임스"
+  },
+  {
+   "id": "4544d249322153c5",
+   "title": "오픈AI, 자체 AI 칩 '할라페뇨' 첫 상용 배치 추진...300MW 규모",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218070",
+   "source": "AI타임스"
+  },
+  {
+   "id": "e69461d2b402131f",
+   "title": "젠슨 황, 엔비디아 칩 중국 유출 인정...핵심 질문엔 '모르쇠'",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218050",
+   "source": "AI타임스"
+  }
+ ]
+}
