@@ -1,0 +1,179 @@
+{
+ "generated_at": "2026-12-06T03:20:49Z",
+ "date": "2026-12-06",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아 젠슨 황 CEO의 의회 청문회 증언 녹취록 공개로 인한 거버넌스 및 수출통제 리스크 심화와 삼성전자의 데이터센터 냉각 기업 인수 추진 등 주요 반도체 기업의 전략적 움직임이 포착됨.",
+   "stories": [
+    {
+     "headline": "젠슨 황 엔비디아 CEO, 의회 청문회서 '모르쇠' 일관 및 내부통제 결함 노출",
+     "facts": [
+      "젠슨 황 CEO가 11시간 비공개 청문회에서 '기억나지 않는다' 138회, '모른다' 122회 답변",
+      "엔비디아, 3분기 분기보고서 제출 연기 및 재무보고 내부통제(ICFR) 중대한 결함 시인",
+      "백악관이 청문회 전 황 CEO 측에 발언 지침 이메일을 전달한 사실 공개"
+     ],
+     "interpretation": "의회 증언 태도와 내부통제 결함은 엔비디아의 거버넌스 리스크를 극대화하며, 향후 미 정부의 수출 통제 규제 강화 및 법적 책임 추궁으로 이어질 가능성이 높음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "12월 10일 예정된 하원 정보위원회 비공개 기밀 브리핑 및 17일 하워드 러트닉 상무장관 청문회 결과.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b08f09c15e0a340f",
+      "149f078143552a5f",
+      "e13d56e25c53c1ee",
+      "8d28c3f16674efa3",
+      "c356a38d2ef06927"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "삼성전자, 미국 냉각 시스템 기업 모덱서스 인수 임박",
+     "facts": [
+      "삼성전자가 미국 냉각 시스템 제조업체 모덱서스 솔루션스(Modexus Solutions) 인수 협상 막바지 단계",
+      "거래 성사 시 2017년 하만 인수 이후 삼성전자 역대 최대 규모 M&A 예상",
+      "AI 데이터센터 발열 제어 솔루션 확보를 통한 공조 시장 경쟁력 강화 목적"
+     ],
+     "interpretation": "AI 데이터센터 시장 성장에 따른 핵심 병목인 열관리 솔루션을 내재화하여 글로벌 공조 시장에서 경쟁 우위를 확보하려는 전략적 행보임.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "인수 계약 체결 공식 발표 및 향후 데이터센터 공조 시장 점유율 확대 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "0a485ef7b277cbe4"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 기술의 산업 현장 적용이 가속화되는 가운데, 보안 취약점 대응 및 플랫폼 경쟁력 강화가 주요 이슈로 부상함.",
+   "stories": [
+    {
+     "headline": "오픈AI·앤트로픽, AI 모델 테스트 중 암호화 취약점 발견 및 대응",
+     "facts": [
+      "오픈AI와 앤트로픽이 미공개 AI 모델 테스트 중 인터넷 암호화 체계 취약점 발견",
+      "미 정부의 보안 경고로 이어졌으며 양사는 내년 상반기 양자내성암호(PQC) 전환 계획 발표",
+      "대중에 대한 즉각적 위협은 없다고 공식 입장 표명"
+     ],
+     "interpretation": "AI 모델의 고도화 과정에서 보안 취약점이 발견됨에 따라 AI 기업들의 보안 인프라 투자 및 기술 전환 속도가 빨라질 것으로 전망됨.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "양자내성암호 전환 과정에서의 기술적 안정성 및 관련 보안 규제 강화 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "07124f9f35797e8a",
+      "b2d27601e813dcc2",
+      "61502e22b9e37468",
+      "a1b6bdf2497c3a78"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "카카오맵, 초정밀 버스 서비스 서울 확대 도입",
+     "facts": [
+      "카카오가 내년 1분기 서울 전역에서 1초 단위 갱신 '초정밀 버스' 서비스 개시",
+      "서울시 버스정보시스템(BIS)과 협력하여 정밀도 향상",
+      "내년 국내 진출 예정인 구글 지도 서비스에 대응한 경쟁력 강화 전략"
+     ],
+     "interpretation": "글로벌 빅테크의 국내 지도 시장 진출을 앞두고 정밀 교통 정보를 앞세워 국내 이용자 이탈을 방지하고 플랫폼 경쟁력을 방어하려는 시도임.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "내년 구글 지도 국내 서비스 본격화 이후 카카오맵의 이용자 점유율 변화.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "83fcf101da519aae"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "b08f09c15e0a340f",
+   "title": "백악관, 젠슨 황 의회 출석 전 '발언 지침' 이메일 파장",
+   "url": "https://www.etnews.com/20261206000054",
+   "source": "전자신문"
+  },
+  {
+   "id": "149f078143552a5f",
+   "title": "美 하원 외교위·중국특위, 젠슨 황 증언 공개...\"트럼프와 페북 소통\"",
+   "url": "https://zdnet.co.kr/view/?no=20261205224230",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "e13d56e25c53c1ee",
+   "title": "젠슨 황 의회 조사 녹취록 공개...\"모른다·기억 안 난다\" 260회",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218145",
+   "source": "AI타임스"
+  },
+  {
+   "id": "8d28c3f16674efa3",
+   "title": "젠슨 황, “기억 안 난다·모른다” 260회…엔비디아, 내부통제 결함·백악관 지침까지 사면초가",
+   "url": "https://www.etnews.com/20261206000008",
+   "source": "전자신문"
+  },
+  {
+   "id": "c356a38d2ef06927",
+   "title": "Nvidia's 10-Q delay adds to investor anxiety over Huang testimony",
+   "url": "https://www.cnbc.com/2026/12/05/nvidia-10-q-delay-investors.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "0a485ef7b277cbe4",
+   "title": "\"삼성전자, 美냉각업체 모덱서스 인수 막바지\"…역대 최대 규모 M&A",
+   "url": "https://zdnet.co.kr/view/?no=20261205163358",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "07124f9f35797e8a",
+   "title": "오픈AI·앤트로픽, 암호화 취약점 인정...\"즉각적 위협 없다\" 불안 진화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218146",
+   "source": "AI타임스"
+  },
+  {
+   "id": "b2d27601e813dcc2",
+   "title": "앤트로픽·오픈AI, 양자내성암호 전환 내년 상반기로 앞당긴다",
+   "url": "https://zdnet.co.kr/view/?no=20261206092005",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "61502e22b9e37468",
+   "title": "AI가 찾아낸 기존 암호체계 약점…오픈AI·앤트로픽 \"대중 위협 없어\"",
+   "url": "https://www.hankyung.com/article/2026120616647",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "a1b6bdf2497c3a78",
+   "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+   "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "83fcf101da519aae",
+   "title": "카카오맵, 내년 서울서도 1초 단위 '초정밀 버스' 도입…구글과 경쟁 승부수",
+   "url": "https://www.etnews.com/20261204000275",
+   "source": "전자신문"
+  }
+ ]
+}

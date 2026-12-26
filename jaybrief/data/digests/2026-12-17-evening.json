@@ -1,0 +1,235 @@
+{
+ "generated_at": "2026-12-17T10:16:01Z",
+ "date": "2026-12-17",
+ "edition": "evening",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 공급망 다변화와 차세대 메모리 기술 고도화가 핵심 이슈입니다. 삼성전자와 SK하이닉스는 공급망 안정화 및 HBM 기술 리더십 확보를 위해 적극적인 투자와 연구를 지속하고 있습니다.",
+   "stories": [
+    {
+     "headline": "삼성전자, 일본 호리바 MFC 대체 공급망 확보 추진",
+     "facts": [
+      "삼성전자가 일본 호리바의 질량유량제어기(MFC)를 대체할 공급업체를 찾고 있음",
+      "호리바의 물량 공급 지연이 주요 원인임",
+      "생산라인 전체 공정을 대상으로 대체 가능 여부를 평가 중"
+     ],
+     "interpretation": "핵심 장비 부품의 특정 국가·기업 의존도를 낮추어 공급망 리스크를 완화하려는 전략입니다. 성공 시 생산 안정성이 향상될 것으로 기대됩니다.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "대체 공급업체 선정 및 실제 공정 적용 시점 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fccf4a994697cc28"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "SK하이닉스, 차세대 HBM용 STCO 플랫폼 공개",
+     "facts": [
+      "SK하이닉스가 IEDM 2026에서 STCO(시스템-기술 공동 최적화) 플랫폼을 선보임",
+      "차세대 메모리의 물리적 특성과 AI 서버 성능 간 연관성을 분석하고 최적화하는 기술임"
+     ],
+     "interpretation": "HBM 시장 리더십을 유지하기 위해 소자부터 시스템까지 아우르는 기술적 차별화를 시도하고 있습니다. AI 서버 성능 향상에 기여할 것으로 보입니다.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "해당 플랫폼의 실제 제품 적용 및 성능 검증 결과",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "97af42a4f6ec7a38"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "삼성전자, 미국 테일러 반도체 투자 1330억달러로 확대",
+     "facts": [
+      "삼성전자가 미국 테일러 파운드리 투자 규모를 기존 370억달러에서 최대 1330억달러로 확대",
+      "파운드리 팹 2개 추가 및 첨단 패키징 시설 구축 계획"
+     ],
+     "interpretation": "미국 내 생산 거점 강화 및 첨단 패키징 역량 확보를 통해 AI 반도체 수요에 대응하려는 대규모 투자입니다. 중장기적 생산 능력 확대가 예상됩니다.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "policy",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "추가 팹 건설 일정 및 미국 정부 보조금 등 정책 환경 변화",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "15d5d005a7763d65",
+      "3abcf2d3d45c6eda"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "애플-마이크론, 85억달러 규모 미국산 D램 공급 협력",
+     "facts": [
+      "애플과 마이크론이 85억달러 규모의 메모리 반도체 공급 계약 체결",
+      "애플의 5세대 이동통신 모뎀용 저전력 D램을 마이크론이 미국에서 생산하여 공급"
+     ],
+     "interpretation": "미국 내 반도체 공급망을 강화하려는 애플의 전략과 마이크론의 안정적인 매출 확보가 맞물린 결과입니다. 미국산 메모리 비중 확대가 가속화될 전망입니다.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "마이크론의 미국 내 생산 수율 및 추가 공급 계약 가능성",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e19a93ac4491e955"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트의 확산과 함께 기업들의 비용 관리 및 보안 이슈가 부각되고 있습니다. 주요 빅테크 기업들은 AI 모델의 고도화와 함께 서비스 표준화 경쟁을 벌이고 있습니다.",
+   "stories": [
+    {
+     "headline": "메타, 직원 대상 AI 토큰 예산제 도입",
+     "facts": [
+      "메타가 내년 1월부터 직원별 월간 AI 토큰 사용 예산을 책정함",
+      "올해 AI 활용을 적극 장려했으나 비용 관리 차원에서 정책을 변경함"
+     ],
+     "interpretation": "AI 도입 초기 단계의 무분별한 사용에서 벗어나, 효율적인 운영과 비용 최적화 단계로 진입하고 있음을 시사합니다. AI 운영 비용에 대한 기업들의 경각심이 높아지고 있습니다.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "타 빅테크 기업들의 유사한 비용 관리 정책 도입 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c09faef3d2a49e92"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "미국 4개 주, 주요 AI 기업 대상 안전성 소송 제기",
+     "facts": [
+      "로드아일랜드 등 미국 4개 주 법무장관이 오픈AI, 구글, 앤트로픽, 메타 등을 상대로 소송 제기",
+      "외부 평가를 통한 안전성 확인 전까지 고위험 AI 모델 개발 및 출시 중단 요구"
+     ],
+     "interpretation": "AI 기술 경쟁에 따른 안전성 우려가 법적 분쟁으로 이어지고 있습니다. 향후 AI 개발 및 출시 과정에서 규제 리스크가 강화될 가능성이 큽니다.",
+     "affected_company_ids": [
+      "alphabet",
+      "meta"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "소송 결과 및 미국 내 AI 관련 규제 입법 동향",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c47f5b37ec287da3",
+      "6671b5d8ba53efa1"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "일론 머스크, 스페이스X-브로드컴 AI 칩 개발설 부인",
+     "facts": [
+      "로이터가 스페이스X와 브로드컴이 AI 칩을 공동 개발 중이라고 보도했으나 머스크가 이를 부인함",
+      "머스크는 스페이스X AI 인프라에 엔비디아 칩만 사용하겠다는 방침을 재확인"
+     ],
+     "interpretation": "자체 칩 개발에 대한 시장의 기대와 우려가 공존하는 가운데, 엔비디아의 AI 칩 지배력이 여전히 강력함을 보여줍니다. 다만 머스크의 전략적 행보에 대한 의구심은 지속될 수 있습니다.",
+     "affected_company_ids": [
+      "nvidia",
+      "broadcom"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "immediate",
+     "confidence": "medium",
+     "watch_next": "스페이스X의 실제 AI 인프라 투자 방향성 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b661388e6baa3761",
+      "e6987f968642ddee"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "fccf4a994697cc28",
+   "title": "삼성전자, 日호리바 MFC 대체품 찾는다…전 공정서 평가",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66999",
+   "source": "디일렉"
+  },
+  {
+   "id": "e19a93ac4491e955",
+   "title": "애플, 마이크론과 85억달러 협력…미국산 D램 조달",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66968",
+   "source": "디일렉"
+  },
+  {
+   "id": "97af42a4f6ec7a38",
+   "title": "SK하이닉스, 소자부터 AI 시스템까지 잇는 차세대 HBM ‘STCO’ 플랫폼 IEDM 2026서 공개",
+   "url": "https://www.kipost.net/news/articleView.html?idxno=344299",
+   "source": "KIPOST"
+  },
+  {
+   "id": "b661388e6baa3761",
+   "title": "머스크, 스페이스X 자체 AI 칩 개발설 부인...로이터 보도에 \"사실 아니다\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218547",
+   "source": "AI타임스"
+  },
+  {
+   "id": "e6987f968642ddee",
+   "title": "Musk denies SpaceX-Broadcom chip report, but dual-track AI strategy questions remain",
+   "url": "https://www.digitimes.com/news/a20261217VL211/spacex-broadcom-nvidia-infrastructure-financing.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "3abcf2d3d45c6eda",
+   "title": "Samsung raises Texas chip investment to US$133 billion",
+   "url": "https://www.digitimes.com/news/a20261217VL208/samsung-investment-texas-hbm-austin.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "15d5d005a7763d65",
+   "title": "삼성전자, 美 테일러 투자 확대…파운드리 팹 총 4개에 첨단패키징까지",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66964",
+   "source": "디일렉"
+  },
+  {
+   "id": "c09faef3d2a49e92",
+   "title": "AI 활용도 인사고과에 반영하던 메타...내년부터 직원별 '토큰 예산제'",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218568",
+   "source": "AI타임스"
+  },
+  {
+   "id": "c47f5b37ec287da3",
+   "title": "미국 4개 주, 미·중 AI 기업 제소...\"안전성 확인까지 개발 중단해야\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218541",
+   "source": "AI타임스"
+  },
+  {
+   "id": "6671b5d8ba53efa1",
+   "title": "미국 4개 주, AI 기업 집단 제소…안전성 검증 없는 고위험 AI 개발 제동",
+   "url": "https://zdnet.co.kr/view/?no=20261217102834",
+   "source": "ZDNet Korea"
+  }
+ ]
+}

@@ -1,0 +1,137 @@
+{
+ "generated_at": "2026-12-13T03:59:15Z",
+ "date": "2026-12-13",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "SK하이닉스의 글로벌 기술 리더십 입증과 삼성전자의 경영 현안 및 가전 전략이 주요 이슈입니다.",
+   "stories": [
+    {
+     "headline": "SK하이닉스, 2년 연속 GSA 어워즈 '우수 아시아 태평양 반도체 기업상' 수상",
+     "facts": [
+      "SK하이닉스가 12월 10일(현지시간) 미국 산타클라라에서 열린 GSA 어워즈 2026에서 수상함",
+      "HBM4 공급 본격화, iHBM 기술 공개, 192GB SOCAMM2 양산 등 AI 메모리 기술 리더십을 인정받음"
+     ],
+     "interpretation": "HBM 시장에서의 압도적 기술 우위가 글로벌 반도체 업계에서 재확인됨. AI 메모리 포트폴리오 다변화와 차세대 기술 선점이 실적 성장세 유지의 핵심 동력으로 작용 중임.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "HBM4 및 차세대 메모리 솔루션의 고객사 공급 확대 속도와 수익성 유지 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4b261c3fa459b6aa",
+      "59b3d2e2d525e169"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "삼성전자 준법감시위원회, 15일 박학규 사업지원실장과 간담회 개최",
+     "facts": [
+      "삼성 준감위가 15일 삼성전자 사업지원실과 간담회를 열고 노사 관계 및 주주환원 정책을 논의할 예정임",
+      "사업지원실은 삼성전자 및 전자 계열사의 경영전략과 인사를 총괄하는 조직임"
+     ],
+     "interpretation": "성과급 갈등 등 지속되는 노사 리스크와 주주환원 정책에 대한 준감위의 관리 감독이 강화되는 국면임. 경영진의 대응이 향후 주주 가치 제고 및 노사 관계 안정화에 영향을 줄 것임.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "간담회 이후 발표될 주주환원 실행 방안 및 노사 갈등 해소책의 구체성.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "9b5df717b01e4afd"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "구글의 AI API 요금 정책 변경과 메타의 뇌 신호 기반 AI 모델 연구 등 빅테크의 AI 기술 및 비즈니스 모델 변화가 두드러집니다.",
+   "stories": [
+    {
+     "headline": "구글, 내년 1월부터 '제미나이 4' 프롬프트 캐싱에 25% 추가 요금 부과",
+     "facts": [
+      "구글이 1월 12일부터 제미나이 4 모델의 프롬프트 캐시 저장에 기본 입력 요금의 1.25배를 부과함",
+      "저장된 토큰 재사용 시 95% 할인 혜택은 유지되며, 캐싱은 자동 활성화됨"
+     ],
+     "interpretation": "AI 에이전트 등 반복 호출이 많은 서비스의 비용 효율성을 높이려는 전략이나, 일회성 작업이 많은 사용자에게는 비용 부담이 증가할 수 있음. API 수익화 모델을 정교화하는 과정으로 해석됨.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "요금 정책 변경 이후 개발자들의 API 이용 패턴 변화 및 경쟁사 대비 가격 경쟁력 유지 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fd020968d53e1e9f"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "메타, 뇌 활동 신호로 영상·소리·대사 복원하는 AI 모델 공개",
+     "facts": [
+      "메타가 fMRI 데이터를 분석해 시청한 영상과 소리, 대사를 재구성하는 '브레인 퍼셉션 디코더'를 공개함",
+      "참가자 4명의 뇌 활동 데이터를 학습했으며, 장면의 맥락과 의미를 복원하는 데 강점을 보임"
+     ],
+     "interpretation": "비침습적 뇌-컴퓨터 인터페이스(BCI) 기술의 진전을 보여주며, 향후 임상 분야 및 인간-AI 상호작용의 새로운 가능성을 제시함. 다만 실시간 활용과 상용화까지는 기술적 제약이 큼.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "추가 연구를 통한 복원 정확도 개선 및 임상 적용 가능성 검증 단계.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "3efc08e10589faf3"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "4b261c3fa459b6aa",
+   "title": "SK hynix Wins Major Honor at GSA Awards for Second Consecutive Year",
+   "url": "https://www.kipost.net/news/articleView.html?idxno=344148",
+   "source": "KIPOST"
+  },
+  {
+   "id": "59b3d2e2d525e169",
+   "title": "SK하이닉스, 2년 연속 'GSA 어워즈' 아·태 우수 반도체 기업상 수상",
+   "url": "https://zdnet.co.kr/view/?no=20261213090019",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "3efc08e10589faf3",
+   "title": "메타 AI, 인간 뇌 활동 읽어 30초 분량 영상·소리·대사 복원",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218386",
+   "source": "AI타임스"
+  },
+  {
+   "id": "fd020968d53e1e9f",
+   "title": "구글, '제미나이 4' 캐시 저장에 25% 추가 요금...내년 1월 시행",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218385",
+   "source": "AI타임스"
+  },
+  {
+   "id": "9b5df717b01e4afd",
+   "title": "삼성 준감위, 박학규 사업지원실장과 간담회…노사·주주환원 논의 예정",
+   "url": "https://zdnet.co.kr/view/?no=20261213101114",
+   "source": "ZDNet Korea"
+  }
+ ]
+}

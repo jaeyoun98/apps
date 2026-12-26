@@ -1,0 +1,169 @@
+{
+ "generated_at": "2026-12-25T10:55:32Z",
+ "date": "2026-12-25",
+ "edition": "evening",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "글로벌 HBM 시장 점유율 경쟁이 심화되는 가운데, 미국 정부의 대중국 반도체 수출 통제 강화와 엔비디아의 우회 수출 단속 등 지정학적 리스크가 지속되고 있습니다.",
+   "stories": [
+    {
+     "headline": "트렌드포스, 새해 HBM 매출 점유율 삼성전자 1위 전망",
+     "facts": [
+      "트렌드포스가 예상한 새해 HBM 매출 점유율은 삼성전자 40%, SK하이닉스 32%, 마이크론 23%임",
+      "삼성전자가 SK하이닉스를 제치고 매출 및 출하량 1위를 차지할 것이라는 전망이 제기됨"
+     ],
+     "interpretation": "HBM 시장의 공급 과잉 우려 속에서도 삼성전자의 점유율 확대가 가시화될 경우, 메모리 반도체 부문의 수익성 개선 및 시장 지배력 강화가 기대됨",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix",
+      "micron"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "삼성전자의 실제 HBM3E/4 공급 물량과 주요 고객사 채택 여부 확인 필요",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "66ea08b73ce5fd98"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "미국, 대중국 반도체 수출통제 현대화법 발효 임박",
+     "facts": [
+      "미 상·하원이 중국의 AI 반도체 및 제조장비 확보를 제한하는 법안을 만장일치로 통과시킴",
+      "트럼프 대통령이 법안 서명을 예고했으며, 수출 허용 품목은 대통령 재량으로 결정될 예정"
+     ],
+     "interpretation": "중국향 반도체 및 장비 수출 규제 강화는 글로벌 반도체 공급망의 불확실성을 높이며, 특히 중국 매출 비중이 높은 기업에 부정적 영향을 미칠 수 있음",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "대통령 재량권 행사에 따른 구체적인 수출 제한 품목 리스트 발표 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "cacc628629252230"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "싱가포르, 엔비디아 GPU 중국 우회 수출 의혹 기업 기소",
+     "facts": [
+      "싱가포르 법무장관실이 엔비디아 GPU를 중국으로 우회 수출한 혐의를 받는 '메가스피드 인터내셔널'을 형사 기소할 예정",
+      "범죄수익 몰수법 등을 적용하여 28일 기소 진행 예정"
+     ],
+     "interpretation": "미국의 대중국 수출 규제 우회 경로에 대한 단속이 강화되고 있으며, 이는 엔비디아의 간접적인 규제 준수 리스크를 부각시킴",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "유사한 우회 수출 경로에 대한 추가 적발 및 규제 당국의 제재 강도",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c1da277827e5602a"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "빅테크 기업들의 AI 스타트업 우회 인수 규제와 AI 기술의 사생활 침해 및 보안 리스크가 주요 이슈로 부상하고 있습니다.",
+   "stories": [
+    {
+     "headline": "미국 정부, 빅테크의 AI 스타트업 우회 인수 제동",
+     "facts": [
+      "FTC와 DOJ가 스타트업의 인력과 기술 사용권만 확보하는 '역인재인수' 거래도 기업결합 신고 대상에 포함한다고 발표함",
+      "빅테크의 AI 스타트업 우회 인수에 대한 감시를 강화하겠다는 의지 표명"
+     ],
+     "interpretation": "빅테크 기업들의 AI 인재 및 기술 확보 전략에 제동이 걸리면서, 향후 M&A를 통한 AI 경쟁력 강화 속도가 둔화될 가능성이 있음",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "실제 빅테크 기업들의 AI 관련 거래에 대한 당국의 구체적인 제재 사례 발생 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "25653af4f58418cf",
+      "13f55c330a76d4e7"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "네덜란드 법원, 메타 스마트안경 판매 중단 명령",
+     "facts": [
+      "네덜란드 법원이 메타의 스마트안경이 사생활 침해 우려가 있다며 판매 중단을 명령함",
+      "메타의 영상 처리 및 AI 모델 훈련용 데이터 사용도 금지됨"
+     ],
+     "interpretation": "AI 하드웨어 제품의 데이터 수집 방식에 대한 유럽 내 규제가 강화되고 있으며, 이는 메타의 AI 디바이스 사업 확장에 걸림돌이 될 수 있음",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "메타의 항소 여부 및 타 유럽 국가로의 규제 확산 가능성",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "03765cc2d1bf5e74",
+      "8fa4452dc6a51218"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "66ea08b73ce5fd98",
+   "title": "\"삼성전자, 새해 HBM 매출 1위 전망\"",
+   "url": "https://zdnet.co.kr/view/?no=20261225180934",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "cacc628629252230",
+   "title": "美 트럼프 대통령, 반도체 수출규제 강화 법안 서명 예고",
+   "url": "https://zdnet.co.kr/view/?no=20261225114854",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "c1da277827e5602a",
+   "title": "싱가포르, 엔비디아 GPU 中 우회수출 의혹 '메가스피드' 기소 예정",
+   "url": "https://zdnet.co.kr/view/?no=20261225113221",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "25653af4f58418cf",
+   "title": "미국, 빅테크 AI 스타트업 우회 인수에 제동...기술·인력도 신고 대상",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218859",
+   "source": "AI타임스"
+  },
+  {
+   "id": "13f55c330a76d4e7",
+   "title": "미국, 빅테크의 AI 스타트업 우회 인수에 제동...기술·인력 확보도 신고 대상",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218859",
+   "source": "AI타임스"
+  },
+  {
+   "id": "03765cc2d1bf5e74",
+   "title": "네덜란드 법원 “메타 스마트안경 팔지 마라”…사생활 침해 판단",
+   "url": "https://www.etnews.com/20261225000028",
+   "source": "전자신문"
+  },
+  {
+   "id": "8fa4452dc6a51218",
+   "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
+   "url": "https://www.etnews.com/20261225000022",
+   "source": "전자신문"
+  }
+ ]
+}

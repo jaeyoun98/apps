@@ -1,0 +1,270 @@
+{
+ "generated_at": "2026-12-10T02:31:48Z",
+ "date": "2026-12-10",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 반도체 수요가 지속되는 가운데, 주요 기업들의 실적 호조와 공급망 다변화, 그리고 지정학적 리스크에 따른 규제 영향이 가시화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "브로드컴, AI 반도체 수요 급증으로 분기 매출 시장 전망치 상회",
+     "facts": [
+      "브로드컴의 2026회계연도 4분기 매출이 354억 4천만 달러를 기록하며 시장 전망치를 상회함",
+      "AI 반도체 매출이 전년 동기 대비 245% 급증함"
+     ],
+     "interpretation": "AI 인프라 구축을 위한 고성능 반도체 수요가 견조함을 입증하며, AI 밸류체인 내 브로드컴의 핵심적인 지위가 재확인됨",
+     "affected_company_ids": [
+      "broadcom"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "AI 관련 자본 지출(Capex) 흐름의 지속 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "add196c6c99159c6",
+      "55f428a523d4c664",
+      "da13bfed79c5dd73"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "SK하이닉스, 말레이시아에 대규모 메모리 후공정 거점 구축",
+     "facts": [
+      "SK하이닉스가 말레이시아에 메모리 후공정 생산 거점을 건설하기로 이사회에서 결정함",
+      "2027년 이후 웨이퍼 생산량 증가에 대응하고 중국 중심의 후공정 역량을 분산하려는 목적"
+     ],
+     "interpretation": "지정학적 리스크를 완화하고 글로벌 공급망을 다변화하려는 전략적 행보로, 향후 생산 효율성 제고가 기대됨",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "말레이시아 공장 가동 시점 및 후공정 기술 내재화 수준",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c26b3d0dbc7cbe88"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "미국 수출 규제로 중국향 AI 반도체 공급망 차질 발생",
+     "facts": [
+      "미국의 대중국 AI 반도체 수출 규제가 중국의 스마트 드라이빙용 칩 공급망에 영향을 미치고 있음",
+      "TSMC와 삼성전자 등 주요 파운드리 업체들이 규제 대상 칩 생산과 관련해 어려움을 겪는 것으로 알려짐"
+     ],
+     "interpretation": "미국의 규제 범위가 범용 AI 칩을 넘어 자율주행 등 특정 산업용 반도체로 확대되면서 파운드리 기업의 중국 매출 불확실성이 증대됨",
+     "affected_company_ids": [
+      "tsmc",
+      "samsung-electronics"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "미국 상무부의 추가 규제 발표 및 파운드리 기업의 대응 전략",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ddecaf228cc71f25"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아, 젠슨 황 CEO 보수 삭감 및 10-Q 보고서 내 리스크 경고",
+     "facts": [
+      "젠슨 황 CEO가 기본 연봉을 1달러로 삭감하고 미확정 주식 보상을 포기함",
+      "엔비디아가 SEC에 제출한 10-Q 보고서에서 중국 매출, 수출 규제, 클라우드 관련 리스크를 언급함"
+     ],
+     "interpretation": "경영진의 책임 경영 의지를 표명하는 동시에, 사업 환경의 복잡성과 규제 리스크를 공식화하여 시장의 경계감을 높임",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "엔비디아의 중국 시장 매출 회복세 및 규제 대응 결과",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "33267c2552b78ba0",
+      "025347554cde9d7f",
+      "c4c4682cb825fd7e",
+      "e27e9b56614f8e57",
+      "d040a4d316ff8525",
+      "633fb957bd2a3e4c",
+      "029ef8a63c80bd92",
+      "99e62187c1433426"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 시장을 선점하기 위한 빅테크 기업들의 경쟁이 치열하며, 기업용 AI 도입이 실질적인 성과 창출 단계로 진입하고 있습니다.",
+   "stories": [
+    {
+     "headline": "메타, 개인용 AI 에이전트 '뮤즈' 한국 출시",
+     "facts": [
+      "메타가 개인용 AI 에이전트 '뮤즈(Muse)'를 국내에 정식 출시함",
+      "오픈AI 등 경쟁사에 이어 국내 개인 AI 에이전트 시장 경쟁이 본격화됨"
+     ],
+     "interpretation": "메타가 플랫폼 영향력을 바탕으로 한국 시장 내 AI 에이전트 점유율 확대를 꾀하고 있으며, 이는 향후 사용자 데이터 확보 및 광고 모델 고도화로 이어질 전망",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "국내 사용자들의 뮤즈 채택률 및 서비스 만족도",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "bef7d10cabf5842e",
+      "2c4021173c4951d6",
+      "2aa0321490eb61a2"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "구글, 기업용 '제미나이 에이전트' 출시 및 멀티 모델 지원",
+     "facts": [
+      "구글이 기업용 '제미나이 에이전트'를 전 세계 출시함",
+      "오픈AI, 앤트로픽 모델 및 MS 소프트웨어와의 연동을 지원함"
+     ],
+     "interpretation": "폐쇄적인 생태계 전략에서 벗어나 개방형 멀티 모델 지원을 통해 기업용 AI 시장의 표준 플랫폼으로 자리 잡으려는 전략",
+     "affected_company_ids": [
+      "alphabet",
+      "microsoft"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "기업 고객들의 구글 AI 에이전트 도입 규모 및 경쟁사 대응",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5cb6b67e4d5b0def",
+      "bb994bdbbf0d30d8"
+     ],
+     "importance": 3
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "add196c6c99159c6",
+   "title": "브로드컴, AI 반도체 매출 245% 급증…연매출 1000억달러 돌파",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1tRnZRMUxZVlF1US1udENEdjZhaGxNcnprbDFjc3phdXp5aC1hNFI2UUNCVjJjbmZScGNnWnk0YU13dFpZY0pWaGUzYw?oc=5",
+   "source": "아이뉴스24"
+  },
+  {
+   "id": "33267c2552b78ba0",
+   "title": "젠슨 황, 연봉 1달러로 삭감…2490억원 주식 보상도 포기",
+   "url": "https://zdnet.co.kr/view/?no=20261210091232",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "ddecaf228cc71f25",
+   "title": "US export rule aimed at AI chips leaves China's smart-driving silicon stranded at TSMC, Samsung",
+   "url": "https://www.digitimes.com/news/a20261209VL225/chips-samsung-tsmc.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "d040a4d316ff8525",
+   "title": "Nvidia cuts Jensen Huang's base salary to US$1 and grants retention awards to four executives",
+   "url": "https://www.digitimes.com/news/a20261210VL202/nvidia-salary-jensen-huang-president-2028.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "633fb957bd2a3e4c",
+   "title": "Nvidia files delayed 10-Q as Taiwan shipment review continues",
+   "url": "https://www.digitimes.com/news/a20261210VL201/nvidia-taiwan.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "025347554cde9d7f",
+   "title": "Nvidia just issued a slew of new warnings about problems with its business",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "c26b3d0dbc7cbe88",
+   "title": "SK하이닉스, 말레이시아에 대규모 후공정 거점 짓는다",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66621",
+   "source": "디일렉"
+  },
+  {
+   "id": "c4c4682cb825fd7e",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "55f428a523d4c664",
+   "title": "브로드컴, 매출 전망치 상회…AI가 견인",
+   "url": "https://www.etnews.com/20261210000034",
+   "source": "전자신문"
+  },
+  {
+   "id": "da13bfed79c5dd73",
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "url": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "e27e9b56614f8e57",
+   "title": "엔비디아, 젠슨황 연봉 1달러로 삭감",
+   "url": "https://www.etnews.com/20261210000031",
+   "source": "전자신문"
+  },
+  {
+   "id": "029ef8a63c80bd92",
+   "title": "Nvidia has reduced CEO Jensen Huang’s salary to $1",
+   "url": "https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "99e62187c1433426",
+   "title": "Nvidia prioritized growth over governance. Now it's paying the price",
+   "url": "https://www.cnbc.com/2026/12/09/nvidia-jensen-huang-governance-controls.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "bef7d10cabf5842e",
+   "title": "메타, 개인 AI 에이전트 '뮤즈' 한국 출시...국내 시장 경쟁 본격화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218278",
+   "source": "AI타임스"
+  },
+  {
+   "id": "2c4021173c4951d6",
+   "title": "메타 주가 폭등시킨 '특급 비서'…드디어 한국 상륙",
+   "url": "https://www.hankyung.com/article/202612100961g",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "5cb6b67e4d5b0def",
+   "title": "구글, '제미나이 에이전트' 출시...클로드·GPT·MS 365까지 품었다",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218273",
+   "source": "AI타임스"
+  },
+  {
+   "id": "2aa0321490eb61a2",
+   "title": "[단독] 메타 AI 비서 '뮤즈' 한국 상륙…시장 쟁탈전 본격화",
+   "url": "https://www.hankyung.com/article/202612100622i",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "bb994bdbbf0d30d8",
+   "title": "구글, 기업용 AI 에이전트 정식 출시…오픈AI·앤트로픽 모델도 지원",
+   "url": "https://www.etnews.com/20261210000026",
+   "source": "전자신문"
+  }
+ ]
+}

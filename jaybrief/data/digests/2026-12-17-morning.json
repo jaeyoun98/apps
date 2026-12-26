@@ -1,0 +1,187 @@
+{
+ "generated_at": "2026-12-16T20:51:19Z",
+ "date": "2026-12-17",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 섹터는 NVIDIA의 경영 리스크와 공급망 보안 이슈가 지속되는 가운데, TSMC의 공정 기술 진전과 Micron의 실적 발표를 앞둔 기대감이 공존하고 있습니다.",
+   "stories": [
+    {
+     "headline": "NVIDIA, CEO 리스크 및 2억 달러 규모 AI 칩 도난 사건으로 경영 불확실성 증대",
+     "facts": [
+      "Jensen Huang CEO 관련 스캔들로 인한 경영진 리스크가 지속되고 있음",
+      "캘리포니아에서 2억 달러 이상의 NVIDIA AI 칩을 실은 트레일러 도난 사건 발생 및 회수",
+      "미 의회에서 NVIDIA의 AI 칩 유통 및 판매 경로에 대한 조사 요구가 제기됨"
+     ],
+     "interpretation": "CEO 리스크와 공급망 보안 문제는 NVIDIA의 단기적 평판 리스크를 높이며, 의회의 규제 압박은 향후 칩 수출 및 유통 전략에 부정적인 영향을 미칠 수 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "미 의회의 NVIDIA 유통망 조사 결과 및 경영진 관련 추가 발표 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "7c78d7829f08b3d2",
+      "e7764ba57a44662d",
+      "7406dfe8bccc3742"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "Micron, Apple 메모리 공급 계약 이후 실적 발표 앞둬",
+     "facts": [
+      "Micron은 최근 Apple과의 대규모 메모리 공급 계약을 체결함",
+      "목요일 밤 예정된 실적 발표가 최근의 상승세를 이어갈지 결정할 중요한 시험대가 될 전망"
+     ],
+     "interpretation": "Apple향 공급 계약은 Micron의 시장 점유율 확대와 수익성 개선을 시사하나, 실적 발표를 통해 실제 매출 기여도와 향후 가이던스를 확인해야 함.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "earnings",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "목요일 실적 발표에서의 매출 가이던스 및 메모리 시장 수요 전망.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "134bb57aebbf1a61"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "TSMC, 2nm 공정 SRAM 셀 전류 7% 향상",
+     "facts": [
+      "TSMC가 2nm(N2) 플랫폼의 SRAM 셀 전류를 수율 저하 없이 7% 향상시킴",
+      "차세대 A14 공정을 위한 더 작은 SRAM 셀 개발을 진행 중"
+     ],
+     "interpretation": "공정 미세화 과정에서의 기술적 난제인 SRAM 성능 개선을 성공적으로 달성함으로써, 차세대 파운드리 시장에서의 기술적 우위를 공고히 함.",
+     "affected_company_ids": [
+      "tsmc"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "2nm 공정의 실제 양산 수율 및 주요 고객사 채택 현황.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "aa6bc88b12e17b3c"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 섹터는 구글의 AI 보안 모델 출시와 규제 당국의 압박, 그리고 기업들의 AI 서비스 확장 전략이 주요 이슈로 부상했습니다.",
+   "stories": [
+    {
+     "headline": "구글, 사이버 보안 특화 AI '제미나이 티타늄' 출시 및 FTC 합의로 인한 교육용 AI 정책 변경",
+     "facts": [
+      "구글이 보안 취약점 탐지 및 패치 자동화 모델 '제미나이 티타늄'을 출시함",
+      "FTC와 10억 달러 규모의 합의를 통해 학교 내 AI 검색 기능 선택적 비활성화 허용",
+      "구글은 기존에 AI와 검색의 통합으로 인해 기능 분리가 어렵다고 주장해왔음"
+     ],
+     "interpretation": "보안 AI 모델은 B2B 경쟁력을 높이는 요소이나, 교육 시장에서의 AI 기능 제한은 구글의 AI 서비스 통합 전략에 제동을 거는 선례가 될 수 있음.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "교육 시장에서의 AI 기능 비활성화가 구글 검색 점유율 및 광고 매출에 미치는 영향.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "690cba8fcb1b0e5e",
+      "bdc75307424f7d0c",
+      "5d2c38466aa4bec8"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "Meta, AI 안경에 Muse 서비스 통합",
+     "facts": [
+      "Meta AI 안경에 Muse의 연결 앱 및 서비스 기능이 추가됨",
+      "사용자는 기기 간 대화를 이어가거나 사용자 지정 웨이크 워드 사용 가능"
+     ],
+     "interpretation": "하드웨어와 AI 서비스의 결합을 통해 생태계 내 사용자 경험을 강화하고 있으며, 이는 Meta의 AI 플랫폼 확장 전략의 일환임.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "AI 안경의 판매량 증가 및 사용자 참여도 지표.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "aed30d7e289c3621"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "7c78d7829f08b3d2",
+   "title": "The unfolding Jensen Huang scandal: a timeline",
+   "url": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "134bb57aebbf1a61",
+   "title": "Micron's big Apple memory deal is the latest in a string of wins. Now comes the big test",
+   "url": "https://www.cnbc.com/investingclub/2026/12/16/microns-apple-deal-is-the-latest-in-a-string-of-wins-now-the-big-test.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "e7764ba57a44662d",
+   "title": "Nvidia cargo theft bust by Cali cops, $200M-plus in stolen chips recovered",
+   "url": "https://www.theregister.com/offbeat/2026/12/16/nvidia-cargo-theft-bust-by-cali-cops-200m-plus-in-stolen-chips-recovered/5317105",
+   "source": "The Register"
+  },
+  {
+   "id": "7406dfe8bccc3742",
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "url": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "aa6bc88b12e17b3c",
+   "title": "TSMC raises 2nm SRAM cell current by 7% as A14 advances",
+   "url": "https://www.digitimes.com/news/a20261216VL222/tsmc-sram-2nm-production-manufacturing.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "690cba8fcb1b0e5e",
+   "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+   "source": "AI타임스"
+  },
+  {
+   "id": "aed30d7e289c3621",
+   "title": "Muse arrives on Meta AI glasses in the US",
+   "url": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "bdc75307424f7d0c",
+   "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+   "url": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "5d2c38466aa4bec8",
+   "title": "Google will let schools switch off AI in Search after $1B FTC settlement",
+   "url": "https://techcrunch.com/2026/12/16/google-will-let-schools-switch-off-ai-in-search-after-1b-ftc-settlement/",
+   "source": "TechCrunch"
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "generated_at": "2026-12-23T02:39:42Z",
+ "date": "2026-12-23",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 산업은 지정학적 리스크에 따른 공급망 재편과 AI 인프라 확장을 위한 기술 고도화가 동시에 진행 중입니다. 삼성전자는 OLED 공급망 다변화와 스마트빌딩 인증을 통해 경쟁력을 강화하고 있으며, 마이크론은 국내 협력사를 통한 친환경 공정 도입을 추진하고 있습니다.",
+   "stories": [
+    {
+     "headline": "삼성전자, 중국 CSOT OLED 물량 축소 및 공급망 다변화",
+     "facts": [
+      "삼성전자가 내년 TCL CSOT로부터 공급받을 스마트폰용 OLED 물량을 200만~300만장 수준으로 대폭 축소함",
+      "삼성디스플레이는 갤럭시A5 시리즈용 OLED 공급의 대부분을 지속 담당할 예정"
+     ],
+     "interpretation": "중국 패널 업체에 대한 의존도를 낮추고 삼성디스플레이의 점유율을 방어하여 모바일 부품 공급망의 안정성을 확보하려는 전략으로 판단됩니다.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "삼성전자의 향후 중저가 스마트폰 라인업 내 패널 공급 비중 변화 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c310e5defbf69ca2"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "에코프로에이치엔, 마이크론에 반도체 온실가스 저감 촉매 공급",
+     "facts": [
+      "에코프로에이치엔이 마이크론에 온실가스 저감용 '허니컴' 촉매 초도 물량을 출하함",
+      "해외 반도체 기업에 대한 첫 공급 사례임"
+     ],
+     "interpretation": "반도체 제조 공정의 친환경 규제 강화에 대응하여 글로벌 고객사와의 협력을 확대하고 있으며, 이는 마이크론의 ESG 경영 및 공정 효율화에 기여할 것으로 보입니다.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "해당 촉매의 추가 공급 확대 및 타 글로벌 반도체 기업으로의 고객사 다변화 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4a7f67fcadcdeef1"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 및 AI 섹터는 단순한 모델 개발을 넘어 실제 산업 현장에 적용되는 '피지컬 AI'와 '에이전틱 AI'로의 전환이 가속화되고 있습니다. 기업들은 AI 인프라 투자와 함께 업무 효율성을 높이기 위한 솔루션 도입에 집중하고 있습니다.",
+   "stories": [
+    {
+     "headline": "포스코DX, 피지컬 및 에이전틱 AI 사업 조직 신설",
+     "facts": [
+      "포스코DX가 사장 직속으로 '인공지능전환(AX)사업센터'와 '피지컬(Physical)AI사업추진센터'를 신설함",
+      "제철소 등 산업 현장 중심의 AI 기술을 내년부터 외부 기업으로 확대 공급할 계획"
+     ],
+     "interpretation": "그룹 내부에서 검증된 산업용 AI 기술을 상용화하여 새로운 수익 모델을 창출하려는 시도로, 제조 현장의 디지털 전환 수요를 공략할 것으로 예상됩니다.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "신설 조직의 외부 사업 수주 실적 및 구체적인 매출 기여도",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ea9a2aa9cfacc20b",
+      "5a18377e7ccd0655",
+      "0c5daa2138b77ad1"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "LG유플러스, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+     "facts": [
+      "LG유플러스가 차량용 AI 에이전트 '익시 드라이빙'을 출시함",
+      "내년 1월 KG모빌리티의 렉스턴 PHEV에 최초 탑재 예정"
+     ],
+     "interpretation": "LLM 기반의 차량용 인포테인먼트 기능을 통해 모빌리티 시장에서의 경쟁력을 강화하고 있으며, 향후 다양한 완성차 업체로의 탑재 확대가 기대됩니다.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "실제 차량 탑재 후 사용자 반응 및 추가 완성차 업체와의 파트너십 체결 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b64d4b3f69c84488",
+      "94dcc9cf1cf4f8d5",
+      "c51cbbb6d9a3abc1"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "b64d4b3f69c84488",
+   "title": "LG U+, 차량용 AI 비서 '익시 드라이빙' 출시…렉스턴 첫 탑재",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67291",
+   "source": "디일렉"
+  },
+  {
+   "id": "ea9a2aa9cfacc20b",
+   "title": "포스코DX, AI 사업조직 2곳 신설...조선·비철금속 분야 확대",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67290",
+   "source": "디일렉"
+  },
+  {
+   "id": "c310e5defbf69ca2",
+   "title": "삼성전자, 中CSOT OLED 발주 대폭 축소…삼성D 한숨 돌렸다",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67197",
+   "source": "디일렉"
+  },
+  {
+   "id": "4a7f67fcadcdeef1",
+   "title": "에코프로에이치엔, 마이크론에 허니컴 촉매 출하 개시",
+   "url": "https://zdnet.co.kr/view/?no=20261223102650",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "94dcc9cf1cf4f8d5",
+   "title": "LGU+, 차량용 AI 에이전트 '익시 드라이빙' 출시",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218773",
+   "source": "AI타임스"
+  },
+  {
+   "id": "5a18377e7ccd0655",
+   "title": "포스코DX, 피지컬·에이전틱 AI 양날개로 대외 사업 본격화",
+   "url": "https://www.etnews.com/20261223000227",
+   "source": "전자신문"
+  },
+  {
+   "id": "0c5daa2138b77ad1",
+   "title": "포스코DX, 사장 직속 AI 조직 신설...내년 대외 사업화",
+   "url": "https://zdnet.co.kr/view/?no=20261223102847",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "c51cbbb6d9a3abc1",
+   "title": "LGU+, 차량용 AI '익시 드라이빙' 출시…렉스턴에 첫 탑재",
+   "url": "https://zdnet.co.kr/view/?no=20261223092638",
+   "source": "ZDNet Korea"
+  }
+ ]
+}

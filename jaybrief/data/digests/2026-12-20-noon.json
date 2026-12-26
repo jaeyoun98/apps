@@ -1,0 +1,105 @@
+{
+ "generated_at": "2026-12-20T01:13:40Z",
+ "date": "2026-12-20",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 산업 내 차세대 패키징 기술 도입과 소재 국산화 및 공급망 다변화 움직임이 관찰됨.",
+   "stories": [
+    {
+     "headline": "SK하이닉스-원익머트리얼즈, EUV용 주석 박막 소재 특허 공동 출원",
+     "facts": [
+      "SK하이닉스와 원익머트리얼즈가 EUV 노광 공정용 주석 박막 소재 특허를 공동 출원함.",
+      "해당 특허는 금속 산화물 레지스트(MOR)에 적용 가능한 주석 화합물 및 박막 제조 기술임.",
+      "양사가 EUV 소재 관련 특허를 공동 출원한 것은 이번이 처음임."
+     ],
+     "interpretation": "EUV 공정 미세화에 따른 차세대 소재 확보를 위해 소재 업체와 반도체 제조사 간의 기술 협력이 강화되고 있음. 향후 소재 국산화 및 공급망 안정화에 기여할 것으로 전망됨.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "해당 소재의 실제 양산 라인 적용 및 원익머트리얼즈의 공급 비중 확대 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "2826f3b3e55f7abb"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "마이크론-애플, 미국산 메모리 공급을 위한 85억 달러 규모 전략적 파트너십",
+     "facts": [
+      "애플이 마이크론의 버지니아 공장에서 생산되는 저전력 메모리 구매를 위해 약 85억 달러를 투자하기로 함.",
+      "이번 파트너십은 미국 내 반도체 공급망 강화의 일환임."
+     ],
+     "interpretation": "미국 내 반도체 생산 시설에 대한 빅테크의 직접적인 자금 지원이 확대되고 있으며, 이는 마이크론의 안정적인 매출처 확보와 미국 내 생산 역량 강화로 이어질 것임.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국 내 메모리 생산 시설의 가동률 및 추가적인 빅테크와의 공급 계약 체결 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "6afff51599269818"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 기술의 급격한 발전이 소프트웨어 개발 효율성을 높이는 동시에, 저작권 침해 및 불법 복제 등 새로운 보안·법적 리스크를 야기하고 있음.",
+   "stories": [
+    {
+     "headline": "AI 코딩 도구를 활용한 콘솔 게임의 PC 무단 포팅 사례 발생",
+     "facts": [
+      "일부 개발자들이 AI 코딩 에이전트(클로드 등)를 활용해 콘솔 전용 'GTA 6'를 PC에서 실행하는 비공식 버전을 개발함.",
+      "테이크투 인터랙티브는 저작권 침해를 이유로 관련 소프트웨어 삭제를 요청함.",
+      "앤트로픽은 게임 무단 재현을 억제하기 위해 코딩 에이전트 지침을 수정함."
+     ],
+     "interpretation": "AI 코딩 능력의 발전이 소프트웨어 개발 장벽을 낮추고 있으나, 동시에 기존 지식재산권(IP) 보호를 어렵게 만드는 부작용을 초래함. 향후 AI 기업들의 모델 사용 가이드라인 강화가 예상됨.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "AI 모델의 코딩 기능 제한이 실제 불법 복제 확산을 얼마나 억제할 수 있을지 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ef7ccc12252d4465"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2826f3b3e55f7abb",
+   "title": "원익머트리얼즈, SK하이닉스와 EUV 주석 박막 특허 공동 출원",
+   "url": "https://zdnet.co.kr/view/?no=20261220024538",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "6afff51599269818",
+   "title": "Apple teams up with Micron on US-made memory in a supply chain move with double significance",
+   "url": "https://www.digitimes.com/news/a20261218PD236/apple-micron-supply-chain-partnership-5g.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "ef7ccc12252d4465",
+   "title": "콘솔 전용 'GTA 6', 출시 2주 만에 PC서 실행...AI가 불법 복제도 가속",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218654",
+   "source": "AI타임스"
+  }
+ ]
+}

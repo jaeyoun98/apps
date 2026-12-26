@@ -1,0 +1,76 @@
+{
+ "generated_at": "2026-12-06T19:57:11Z",
+ "date": "2026-12-07",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "글로벌 AI 메모리 시장에서의 경쟁 심화와 국내 반도체 기업의 인재 확보 노력에 관한 동향입니다.",
+   "stories": [
+    {
+     "headline": "삼성전자·SK하이닉스, AI 메모리 시장 주도권 경쟁 속 중국 창신메모리(CXMT) 추격 가속화",
+     "facts": [
+      "삼성전자와 SK하이닉스가 AI 메모리 시장 점유율 확대를 위해 집중하고 있음",
+      "중국 창신메모리(CXMT)가 메모리 반도체 시장에서 추격 속도를 높이고 있음"
+     ],
+     "interpretation": "AI 가속기 수요 증가에 따른 HBM 등 고부가가치 메모리 시장의 경쟁이 치열해지고 있습니다. 중국 기업의 기술 추격은 향후 범용 메모리 시장의 가격 경쟁력을 약화시키거나 공급 과잉을 유발할 수 있는 잠재적 리스크 요인입니다.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "중국 메모리 제조사의 HBM 기술 확보 여부와 글로벌 시장 점유율 변화 추이를 모니터링해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "2b2e9ebc470cf2b3"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 및 콘텐츠 산업 관련 주요 소식입니다.",
+   "stories": [
+    {
+     "headline": "Amazon Prime Video, CCXP Brazil에서 'Vought Rising' 트레일러 공개",
+     "facts": [
+      "Amazon Prime Video가 브라질 CCXP 행사에서 'Vought Rising' 트레일러를 공개함"
+     ],
+     "interpretation": "Amazon의 콘텐츠 라인업 강화는 Prime 구독 서비스의 가치를 높여 플랫폼 경쟁력을 강화하는 전략입니다. 다만, 단일 콘텐츠 공개가 기업 전반의 재무적 성과에 미치는 영향은 제한적입니다.",
+     "affected_company_ids": [
+      "amazon"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "해당 콘텐츠의 흥행 성적과 구독자 유지율 변화를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "be1005975ba0deb7"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "2b2e9ebc470cf2b3",
+   "title": "삼성전자·SK하이닉스 AI 메모리에 집중…중국 창신메모리의 추격이 무섭다",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5ZTm9PYmpXNjM2OWo1SzlnTmUtbWR5b21FWGhrV042M0xyRTQ2d1FVcTUyOWp5WFB2YlFaLVFON25LWGdTY19xSGlTeFFGSDU0NGUzd01tRWZCTTJTUnZuR1ZjN2w5NDJRb3hTZlQ1M2tCa03SAXdBVV95cUxPc0pLTVFqcEd0MklmVnZidWEzWEpRalJ4Ni13MGo0UGdCX0RnblBPcGZrb3ViRmV3ZlhCOC1MS0hiN0Jtay1ONEo0ZUMxQTc4eTl1NkpyRWl0UVVKNjJjY2ZFNXlpbEYxTUJhdlVKYVlQd2ZFSThMYw?oc=5",
+   "source": "핀포인트뉴스"
+  },
+  {
+   "id": "be1005975ba0deb7",
+   "title": "Prime Video drops Vought Rising trailer at CCXP Brazil",
+   "url": "https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/",
+   "source": "Ars Technica"
+  }
+ ]
+}

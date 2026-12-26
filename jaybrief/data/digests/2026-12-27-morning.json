@@ -1,0 +1,172 @@
+{
+ "generated_at": "2026-12-26T15:47:51Z",
+ "date": "2026-12-27",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "엔비디아의 대중국 수출 통제 우회 논란과 AI 생태계 투자 속도 조절 전망이 주가 변동성을 키우고 있으며, 미중 간 AI 기술 격차를 둘러싼 지정학적 리스크가 지속되고 있습니다.",
+   "stories": [
+    {
+     "headline": "엔비디아, 슈퍼마이크로 통한 대중국 AI 칩 밀반출 의혹 제기",
+     "facts": [
+      "뉴욕타임스는 슈퍼마이크로가 동남아 위장 기업을 통해 엔비디아 AI 칩의 대중국 수출 통제를 우회했다고 보도함",
+      "엔비디아와 슈퍼마이크로는 1993년부터 협력 관계를 유지해 옴"
+     ],
+     "interpretation": "수출 통제 규정 위반에 따른 규제 당국의 조사 가능성이 엔비디아의 지정학적 리스크를 고조시키며, 향후 파트너사 관리 및 공급망 투명성 강화 압박으로 작용할 전망입니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "미국 정부의 공식적인 조사 착수 여부와 엔비디아의 공급망 관리 정책 변화를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a4a02ab3ca5c5b81"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "엔비디아, 올해 AI 생태계에 93조원 투입…내년 투자 속도 조절 전망",
+     "facts": [
+      "엔비디아는 올해 AI 개발사 및 데이터센터 인프라에 최소 700억달러(약 93조원)를 투자함",
+      "신용등급 하향 및 대내외 리스크로 인해 내년에는 투자 속도를 조절할 것으로 전망됨"
+     ],
+     "interpretation": "공격적인 생태계 확장을 통한 시장 지배력 강화 전략이 자금 조달 부담과 리스크 관리 차원에서 조정 국면에 진입하고 있음을 시사합니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "earnings",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "향후 분기 실적 발표에서 R&D 및 전략적 투자 규모의 구체적인 변화 추이를 모니터링해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c0ba66831d5f94f6"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "미국 대중국 반도체 수출통제법, AI 기술 격차 2개월 추가 확대 분석",
+     "facts": [
+      "미 의회를 통과한 수출통제 강화법이 미중 간 AI 기술 격차를 최소 2개월 추가 확대할 것으로 분석됨",
+      "현재 미국 기업의 최첨단 AI 모델은 중국 대비 약 6개월 앞서 있는 것으로 평가됨"
+     ],
+     "interpretation": "수출 통제 강화가 중국의 AI 고도화를 억제하는 효과는 있으나, 격차 확대 폭이 제한적이라는 분석은 향후 더 강력한 규제 도입 가능성을 시사합니다.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "중국 정부의 보복 조치 및 반도체 자립화 속도 변화를 주시해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "879c34fc798532e2"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "아마존이 AI 에이전트 시장 대응을 위해 오픈AI, 메타 등 경쟁사와 제휴를 모색하며 전략적 변화를 꾀하고 있으며, 기업들의 AI 도입 및 개발 효율화가 가속화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "아마존, 오픈AI 및 메타와 쇼핑 서비스 연동 협상",
+     "facts": [
+      "아마존이 외부 AI 에이전트 접근 차단 전략을 수정하여 오픈AI, 메타와 쇼핑 서비스 연동을 협의 중임",
+      "AI를 통한 상품 검색 및 구매 트렌드에 대응하기 위한 전략적 판단으로 풀이됨"
+     ],
+     "interpretation": "폐쇄적 생태계 전략에서 개방형 협력으로 전환하는 것은 AI 쇼핑 시장에서의 주도권을 뺏기지 않으려는 아마존의 위기감을 반영하며, 향후 플랫폼 수익 모델 변화가 예상됩니다.",
+     "affected_company_ids": [
+      "amazon",
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "실제 제휴 계약 체결 여부와 이를 통한 아마존의 광고 수익 및 데이터 통제권 변화를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "8bbf2ed8fb988bf0",
+      "a3b7898d6cd5957b",
+      "b5b7bd7d264f9144"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "마이크로소프트, AI 에이전트 활용한 윈도우 앱 개발 가속화",
+     "facts": [
+      "MS가 클로드 코드와 깃허브 코파일럿을 활용해 윈도우 11 사진 앱을 5주 만에 재개발함",
+      "개발 속도 향상으로 인해 코드 작성보다 품질 검증이 새로운 병목 구간으로 부상함"
+     ],
+     "interpretation": "소프트웨어 개발 프로세스 전반에 AI 에이전트가 도입되면서 개발 생산성은 획기적으로 개선되나, 품질 보증(QA) 역량이 기업의 새로운 경쟁력으로 부각될 것입니다.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "AI 기반 개발 도구의 오류율 감소 및 검증 자동화 기술의 발전 속도를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "6e9526f22d37f447"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "a4a02ab3ca5c5b81",
+   "title": "“슈퍼마이크로, 엔비디아 대중 AI칩 밀반출 통로 역할”",
+   "url": "https://www.etnews.com/20261226000047",
+   "source": "전자신문"
+  },
+  {
+   "id": "879c34fc798532e2",
+   "title": "“美 반도체 수출통제법, 中과 AI 기술 격차 2개월 추가 확대”",
+   "url": "https://www.etnews.com/20261226000046",
+   "source": "전자신문"
+  },
+  {
+   "id": "c0ba66831d5f94f6",
+   "title": "엔비디아, 올해 AI 생태계에 93조원 투입했다…내년엔 '속도 조절' 전망",
+   "url": "https://www.etnews.com/20261226000045",
+   "source": "전자신문"
+  },
+  {
+   "id": "8bbf2ed8fb988bf0",
+   "title": "Amazon Blinks on AI Shopping: Talks With OpenAI and Meta Could Reopen Its Store to Bots",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMi01cGRsZXFrczJ3REpZWjM5Q2dJU0xyYUFIUm00bnVCSnBPbDZjalFXQ2FyVVRBel82UjVlRC1VX3FZenJVazh5ZWRpeEZjdGRKYlJnS29ZTkptVXF4M0RsbkpuRkZEYzA1Wm1DamF3WEJkSDNTU056SUZYa0g3ekh0eWRMeGc1UDdv?oc=5",
+   "source": "Latin Times"
+  },
+  {
+   "id": "a3b7898d6cd5957b",
+   "title": "Amazon Is Discussing AI Shopping Deals With Meta and OpenAI",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9ZT3ZXT1E4N243OVY5NjR3YThPVDlySmhpcDBUV1hUV3ZxXzZXcjBnNTFXaXcxVEp0SVdoNVlRVUxHSEE3aHhqM3pZTFJFN241SlloTU9TSURBTGx1NXQwVDBxRTJKRzRKVXRjblZ3?oc=5",
+   "source": "https://www.thekeyword.co/"
+  },
+  {
+   "id": "b5b7bd7d264f9144",
+   "title": "아마존, 오픈AI·메타와 쇼핑 제휴 협상...AI 차단 전략 바꾼다",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218888",
+   "source": "AI타임스"
+  },
+  {
+   "id": "6e9526f22d37f447",
+   "title": "MS, AI에 윈도우 사진 앱 개발 맡겨...사람은 검증·승인",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218877",
+   "source": "AI타임스"
+  }
+ ]
+}
