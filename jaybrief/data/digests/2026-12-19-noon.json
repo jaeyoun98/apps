@@ -1,0 +1,143 @@
+{
+ "generated_at": "2026-12-19T01:27:21Z",
+ "date": "2026-12-19",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 산업은 AI 데이터센터 수요에 대응하기 위한 메모리 기술 고도화와 지정학적 리스크에 따른 공급망 재편이 핵심 이슈로 부상하고 있습니다.",
+   "stories": [
+    {
+     "headline": "삼성전자, 차세대 V10 NAND 투자 지연 속 V8·V9 NAND 고도화 추진",
+     "facts": [
+      "삼성전자가 차세대 V10 NAND 대규모 투자 지연에 직면함",
+      "이를 대신해 기존 V8 및 V9 NAND의 성능을 개선한 버전을 개발 중"
+     ],
+     "interpretation": "차세대 공정 투자 지연은 단기적으로 설비 투자 부담을 완화할 수 있으나, 고성능 스토리지 시장에서의 경쟁력 유지를 위해 기존 공정의 효율화가 필수적인 상황입니다.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "supply_chain",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "V10 NAND 투자 재개 시점 및 차세대 제품의 수익성 확보 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ca15d3b96fc010d1"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "구글-마이크론, 반도체 제조 공정 내 AI 기반 근본 원인 분석(RCA) 기술 협력",
+     "facts": [
+      "구글과 마이크론이 반도체 제조 공정의 근본 원인 분석을 위한 멀티 에이전트 프레임워크 기술 논문을 공동 발표함"
+     ],
+     "interpretation": "반도체 제조의 복잡성이 증가함에 따라 AI를 활용한 수율 관리 및 공정 최적화가 필수적이며, 이는 마이크론의 생산 효율성 제고와 구글의 산업용 AI 솔루션 확장성을 시사합니다.",
+     "affected_company_ids": [
+      "micron",
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "해당 기술의 실제 공정 도입을 통한 수율 개선 수치 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "008b535a314c35a0"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 및 AI 섹터는 모델 경량화와 비용 효율화, 그리고 AI 에이전트 서비스의 실질적 적용 사례가 확대되는 추세입니다.",
+   "stories": [
+    {
+     "headline": "구글, 비용 효율성 높인 '제미나이 헬륨' 출시 및 AI 에이전트 생태계 강화",
+     "facts": [
+      "구글이 기존 모델 대비 비용을 3분의 1로 절감한 '제미나이 헬륨' 모델을 출시함",
+      "해당 모델은 코딩 작업 및 AI 에이전트 실행에 최적화됨"
+     ],
+     "interpretation": "AI 모델의 성능 경쟁에서 비용 효율성 경쟁으로 시장의 초점이 이동하고 있으며, 이는 기업 고객의 AI 도입 장벽을 낮추어 구글의 클라우드 및 AI 서비스 점유율 확대에 기여할 것입니다.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "제미나이 헬륨 도입에 따른 구글 클라우드 부문 매출 성장률",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "869219fd4f18f1b0",
+      "6d82995e211921e1",
+      "5151f1e77595eefe"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "마이크로소프트, NSA 권고에 따라 양자 내성 암호화 도입 가속화",
+     "facts": [
+      "마이크로소프트가 NSA의 경고에 대응하여 2027년까지 양자 내성 암호화 시스템 도입을 앞당기기로 함"
+     ],
+     "interpretation": "양자 컴퓨팅 위협에 대비한 보안 인프라 투자가 기업들의 우선순위로 부상하고 있으며, 마이크로소프트의 선제적 대응은 보안 시장 내 기술적 우위를 공고히 할 것입니다.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "policy",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "양자 내성 암호화 기술의 표준화 및 타 경쟁사들의 도입 속도",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "40b1a591a4a175cc"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "ca15d3b96fc010d1",
+   "title": "Samsung reportedly plans faster V8, V9 NAND amid V10 investment delays",
+   "url": "https://www.digitimes.com/news/a20261216VL219/samsung-nand-investment-equipment-technology.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "008b535a314c35a0",
+   "title": "Agentic AI For Root Cause Analysis In Semiconductor Manufacturing (Google, Micron)",
+   "url": "https://semiengineering.com/agentic-ai-for-root-cause-analysis-in-semiconductor-manufacturing-google-micron/",
+   "source": "Semiconductor Engineering"
+  },
+  {
+   "id": "869219fd4f18f1b0",
+   "title": "구글, '제미나이 헬륨' 출시...오퍼스 5.5와 동급 성능에 비용은 3분의 1",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218629",
+   "source": "AI타임스"
+  },
+  {
+   "id": "40b1a591a4a175cc",
+   "title": "Microsoft accelerates post-quantum cryptography readiness to 2027 after NSA warning",
+   "url": "https://www.cnbc.com/2026/12/18/microsoft-post-quantum-cryptography.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "6d82995e211921e1",
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
+   "url": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "5151f1e77595eefe",
+   "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+   "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+   "source": "Ars Technica"
+  }
+ ]
+}

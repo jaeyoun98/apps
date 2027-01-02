@@ -1,0 +1,109 @@
+{
+ "generated_at": "2027-01-01T19:30:54Z",
+ "date": "2027-01-02",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 산업 내 기술 보안 이슈와 신규 장비 공급 및 인력 양성 등 생태계 확장 움직임이 관찰됨.",
+   "stories": [
+    {
+     "headline": "구글, 제미나이 모델 코드 유출 사고 발생",
+     "facts": [
+      "구글의 독립형 클라우드 테스트 환경에 무단 침입 발생",
+      "제미나이 4 카본 및 하이드로젠 코드 사본 탈취 확인",
+      "모델 가중치 포함 여부 및 구체적 피해 규모는 미공개"
+     ],
+     "interpretation": "AI 모델의 핵심 자산인 소스코드 유출은 기술 경쟁력 약화 및 보안 리스크를 의미함. 향후 AI 기업들의 보안 강화 비용 증가와 모델 개발 환경에 대한 신뢰도 검증이 투자 판단의 핵심이 될 것임.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "탈취된 코드의 악용 사례 발생 여부 및 구글의 보안 강화 대책 발표",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d184adab26dde83b"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "삼성전자, 2027년형 오디세이 게이밍 모니터 공개",
+     "facts": [
+      "49인치 360Hz OLED 게이밍 모니터 등 6종 공개 예정",
+      "내년 1월 4일 '더 퍼스트룩' 행사에서 발표"
+     ],
+     "interpretation": "프리미엄 게이밍 모니터 시장에서 OLED 기술 리더십을 공고히 하여 수익성 개선을 도모하려는 전략으로 해석됨.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "신제품 출시 이후 시장 반응 및 판매 실적",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "9377cc1012eedb65"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 기술의 일상 적용 확대와 함께 공공 부문의 인프라 투자 및 정책적 지원이 지속되고 있음.",
+   "stories": [
+    {
+     "headline": "남양주시·광명시, AI 경제 대전환 및 AI 기본사회 선도 의지 표명",
+     "facts": [
+      "남양주시, 2027년을 AI 경제 대전환의 원년으로 선포",
+      "광명시, 첨단산업 기반 자족형 경제도시 조성 및 AI 기본사회 실현 추진"
+     ],
+     "interpretation": "지자체의 AI 관련 정책 추진은 지역 내 데이터 센터 및 관련 SW 인프라 수요를 창출할 수 있으나, 실제 예산 집행과 기업 유치 성과를 확인하기 전까지는 정책적 의지 표명 단계로 판단됨.",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "unclear",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "지자체별 구체적인 AI 인프라 구축 예산 편성 및 기업 협력 사례",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c087f7bc2c2e5c3e",
+      "f5447e237c3c38db"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "9377cc1012eedb65",
+   "title": "삼성전자, 49인치 360Hz OLED 모니터 공개",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67593",
+   "source": "디일렉"
+  },
+  {
+   "id": "d184adab26dde83b",
+   "title": "구글 제미나이 코드 털렸다…AI 핵심 기술도 해커 표적",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67595",
+   "source": "디일렉"
+  },
+  {
+   "id": "c087f7bc2c2e5c3e",
+   "title": "[신년사]최현덕 남양주시장, 'AI 경제 대전환'…100만 자족도시 도약",
+   "url": "https://www.etnews.com/20270101000112",
+   "source": "전자신문"
+  },
+  {
+   "id": "f5447e237c3c38db",
+   "title": "[신년사]박승원 광명시장, '경제 성장 삼각축' 구축…AI기본사회 선도",
+   "url": "https://www.etnews.com/20270101000111",
+   "source": "전자신문"
+  }
+ ]
+}

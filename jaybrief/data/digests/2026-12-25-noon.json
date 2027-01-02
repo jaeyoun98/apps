@@ -1,0 +1,172 @@
+{
+ "generated_at": "2026-12-25T02:40:26Z",
+ "date": "2026-12-25",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "미국의 대중국 반도체 수출 규제 강화와 주요 기업의 AI 인프라 투자 확대가 산업의 핵심 변수로 작용하고 있습니다.",
+   "stories": [
+    {
+     "headline": "트럼프 대통령, 대중국 반도체 수출통제 강화법 서명 방침",
+     "facts": [
+      "도널드 트럼프 미국 대통령이 의회를 통과한 대중국 반도체 수출통제 강화법에 거부권 행사 없이 서명하겠다고 밝힘",
+      "미·중 무역 휴전 6개월 연장 발표 직후 나온 결정으로 양국 간 기술 패권 갈등 재점화 우려"
+     ],
+     "interpretation": "미국의 대중국 제재 기조가 정치적 타협과 무관하게 기술 패권 차원에서 지속될 것임을 시사하며, 관련 공급망의 불확실성이 장기화될 전망입니다.",
+     "affected_company_ids": [
+      "nvidia",
+      "tsmc"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "중국의 구체적인 보복 조치 및 미국 기업들의 수출 허가 관련 추가 가이드라인 발표 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "508a51f7c1479b00",
+      "2e35551a21326b1b",
+      "1abf747a9b39be69"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "SK하이닉스, AI 확장을 위해 100억 달러 투자 계획",
+     "facts": [
+      "SK하이닉스가 AI 확장을 위해 100억 달러 규모의 투자를 계획 중임",
+      "해당 투자가 단기적인 메모리 가격 상승보다는 장기적인 생산 능력 확대에 초점이 맞춰져 있음"
+     ],
+     "interpretation": "AI 수요 대응을 위한 공격적인 설비 투자는 장기적 경쟁력 확보에는 긍정적이나, 단기적으로는 공급 과잉 우려나 감가상각 부담으로 작용할 수 있습니다.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "향후 3~5년간의 메모리 시장 수급 상황 및 AI 서버 수요의 지속성.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a1955b3eb0df6dca"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "빅테크의 AI 관련 규제 리스크가 유럽과 미국에서 동시에 부각되며 기업들의 사업 전략에 제동이 걸리고 있습니다.",
+   "stories": [
+    {
+     "headline": "네덜란드 법원, 메타 스마트 안경 판매 금지 명령",
+     "facts": [
+      "네덜란드 암스테르담 지방법원이 사생활 침해 우려를 이유로 메타의 스마트 안경 판매 중단을 명령함",
+      "메타의 네덜란드 거주자 영상 처리 및 AI 모델 훈련 활용도 금지됨"
+     ],
+     "interpretation": "개인정보 보호 및 사생활 침해 이슈가 하드웨어 제품 판매에 직접적인 타격을 주고 있으며, 이는 향후 유럽 내 AI 기기 사업 확장에 규제 리스크로 작용할 것입니다.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "메타의 항소 여부 및 타 유럽 국가로의 규제 확산 가능성.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "03765cc2d1bf5e74",
+      "8fa4452dc6a51218",
+      "16fbe5f5adf7ba0e",
+      "657be0654206be16",
+      "90b09e5994dabf8c"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "아마존 CEO, 오픈AI 비판 영화 배급 포기 지시",
+     "facts": [
+      "앤디 재시 아마존 CEO가 오픈AI를 비판적으로 묘사한 영화 '아티피셜'의 배급 포기를 직접 지시함"
+     ],
+     "interpretation": "빅테크 경영진이 AI 산업 내 경쟁사와의 관계나 기업 이미지 관리를 위해 콘텐츠 배급에 직접 개입하는 사례로, AI 생태계 내의 복잡한 이해관계를 보여줍니다.",
+     "affected_company_ids": [
+      "amazon"
+     ],
+     "event_type": "other",
+     "impact": "unclear",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "해당 영화의 타 플랫폼 배급 여부 및 아마존의 AI 관련 콘텐츠 전략 변화.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "08a922384f01836d"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "508a51f7c1479b00",
+   "title": "트럼프, AI 칩 중국 수출 규제법 서명키로...보복 경고에도 강행",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218855",
+   "source": "AI타임스"
+  },
+  {
+   "id": "2e35551a21326b1b",
+   "title": "주미 中대사관, 트럼프 '칩 통제법' 서명 방침에 즉각 반발",
+   "url": "https://www.etnews.com/20261225000009",
+   "source": "전자신문"
+  },
+  {
+   "id": "1abf747a9b39be69",
+   "title": "트럼프, 대중 반도체 수출통제법 “거부권 행사 않고 서명할 것”",
+   "url": "https://www.etnews.com/20261225000008",
+   "source": "전자신문"
+  },
+  {
+   "id": "a1955b3eb0df6dca",
+   "title": "South Korean memory giant SK Hynix earmarks $10B for AI expansion",
+   "url": "https://www.theregister.com/systems/2026/12/24/south-korean-memory-giant-sk-hynix-earmarks-10b-for-ai-expansion/5318424",
+   "source": "The Register"
+  },
+  {
+   "id": "03765cc2d1bf5e74",
+   "title": "네덜란드 법원 “메타 스마트안경 팔지 마라”…사생활 침해 판단",
+   "url": "https://www.etnews.com/20261225000028",
+   "source": "전자신문"
+  },
+  {
+   "id": "08a922384f01836d",
+   "title": "“아마존 CEO, 오픈AI 비판 영화 '아티피셜' 배급포기 지시”",
+   "url": "https://www.etnews.com/20261225000026",
+   "source": "전자신문"
+  },
+  {
+   "id": "8fa4452dc6a51218",
+   "title": "네덜란드 법원, 메타 AI안경 판매 중단 명령…“사생활 침해 우려”",
+   "url": "https://www.etnews.com/20261225000022",
+   "source": "전자신문"
+  },
+  {
+   "id": "16fbe5f5adf7ba0e",
+   "title": "메타, 네덜란드서 스마트 안경 판매 금지...사생활 침해 이유",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218856",
+   "source": "AI타임스"
+  },
+  {
+   "id": "657be0654206be16",
+   "title": "\"몰카 촬영 너무 쉽다”…네덜란드, 메타 AI글래스 판매금지",
+   "url": "https://zdnet.co.kr/view/?no=20261225072141",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "90b09e5994dabf8c",
+   "title": "Dutch court bans Meta 'pervert glasses'",
+   "url": "https://www.theregister.com/personal-tech/2026/12/24/dutch-court-bans-meta-pervert-glasses/5318437",
+   "source": "The Register"
+  }
+ ]
+}

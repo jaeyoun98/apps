@@ -1,0 +1,195 @@
+{
+ "generated_at": "2026-12-28T22:02:50Z",
+ "date": "2026-12-29",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "미국의 대중국 반도체 수출 통제 강화와 지정학적 리스크(쿠바 공습)가 겹치며 반도체 섹터 전반의 투자 심리가 위축됨. 다만 CXMT의 군사기업 명단 제외 등 규제 세부 내용에 따른 시장 영향은 혼재된 양상임.",
+   "stories": [
+    {
+     "headline": "미국 대중국 반도체 수출 통제 강화 및 지정학적 리스크 부각",
+     "facts": [
+      "미국의 대중국 반도체 수출 통제 강화 조치와 쿠바 공습 소식으로 뉴욕증시 주요 지수 하락",
+      "반도체 관련주 전반이 투자 심리 악화로 동반 약세를 보임"
+     ],
+     "interpretation": "지정학적 긴장감과 무역 규제는 반도체 공급망 불확실성을 높여 단기적인 변동성을 확대하는 요인임. 특히 대중국 매출 비중이 높은 기업들에 대한 투자 심리 위축이 지속될 가능성이 있음.",
+     "affected_company_ids": [
+      "nvidia",
+      "tsmc",
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "미국의 추가 대중국 제재 세부 지침 및 지정학적 리스크 완화 여부 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "95e6bc30f3c72c36",
+      "639ef17a865dd6c9",
+      "f04c31c0c829bdb6",
+      "2ae00f1cea144a3a",
+      "a68520ca4d379174",
+      "3c2ec68697e42654"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "美 국방부, 중국 CXMT 군사기업 명단 제외",
+     "facts": [
+      "미국 국방부가 중국 메모리 반도체 기업 CXMT를 군사기업 명단에서 제외함",
+      "해당 조치가 삼성전자와 SK하이닉스의 중국 내 사업 환경에 미칠 영향에 대해 시장의 해석이 엇갈림"
+     ],
+     "interpretation": "CXMT의 명단 제외는 대중국 규제 기조 속에서도 특정 기업에 대한 제재 강도가 조정될 수 있음을 시사함. 이는 메모리 시장 내 경쟁 구도 변화 가능성을 내포하고 있어 향후 점유율 추이를 주시해야 함.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "CXMT의 실제 생산 능력 확대 및 글로벌 메모리 시장 점유율 변화 데이터.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5258a052c2495fd2",
+      "23dc3f226f392b67",
+      "4b44abda87298920",
+      "8999a3351b56e408"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "NVIDIA 관련 불법 서버 이전 혐의로 Megaspeed 형사 기소",
+     "facts": [
+      "싱가포르 기업 Megaspeed가 약 1억 6,200만 달러 규모의 NVIDIA 칩 포함 서버 불법 이전 혐의로 기소됨",
+      "해당 사건은 미국 정부의 공식 수출 조사와는 별개로 진행됨"
+     ],
+     "interpretation": "NVIDIA의 수출 통제 준수 및 공급망 관리 리스크가 지속적으로 부각되고 있음. 규제 우회 시도에 대한 사법적 처벌이 강화되면서 기업의 컴플라이언스 비용 증가와 평판 리스크가 발생할 수 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "유사한 수출 규제 위반 사례의 추가 적발 여부 및 NVIDIA의 대응책.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "98b32f61bdd4a145"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 모델의 안전성 논란과 인프라 투자 확대가 공존하는 가운데, 주요 AI 기업들의 시장 확장 전략이 구체화되고 있음.",
+   "stories": [
+    {
+     "headline": "AI 모델 안전성 및 내부 갈등 노출",
+     "facts": [
+      "OpenAI와 Anthropic 내부에서 AI 안전성을 둘러싼 내부 갈등이 법원 문서를 통해 공개됨",
+      "Anthropic의 인프라 구축 프로젝트인 Monarch 사이트가 건설 문제로 차질을 빚음"
+     ],
+     "interpretation": "AI 선도 기업들의 기술 개발 속도와 안전성 확보 사이의 내부적 마찰은 모델 출시 일정 및 기업 가치 평가에 영향을 줄 수 있는 리스크 요인임. 인프라 구축 지연은 단기적인 서비스 확장성에 제약이 될 수 있음.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "AI 안전성 관련 내부 정책 변화 및 인프라 구축 프로젝트의 정상화 시점.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b8c95f1762df7e6d",
+      "b9b47a64bbf4064c"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "95e6bc30f3c72c36",
+   "title": "[뉴욕증시] 쿠바 공습, 산타랠리 제동···빅테크 부진·반도체 혼조·희토류 급등",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBzeHRkYmZKRkxUZkdnU2ViRGQzTURYZWM4aUNqYlZVcDkyOGxDeUVmTlF3V001dUd4ZG9qYVV2NmptZlBkZUVtbkhwbFlsY3VTRjVPRVlOcDkySWFQZ05rN0dyU3JHS0t5R2c?oc=5",
+   "source": "서울파이낸스"
+  },
+  {
+   "id": "5258a052c2495fd2",
+   "title": "美국방부, 중국 CXMT '군사기업' 명단에서 제외...삼성전자 SK하이닉스에 영향 줄 듯",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1TVDlpcUhiOEZlcUxTTTdNQ0FyQWNkUU5YS3FodzV3R2NGMEFIZkJyejBnalkzbENKRXNPZF9HOVhmNWtUXy1KYjRES21CdWFIbmp4b3dLSTJndXlZbk9ieGdNMVRTMUNFaFE2RmotNnc0WmtLQTQ5Y1JLXzM?oc=5",
+   "source": "비욘드포스트"
+  },
+  {
+   "id": "639ef17a865dd6c9",
+   "title": "中 반도체 규제·쿠바 공습에 뉴욕증시 하락…AI 투자 불안 확산[월스트리트in]",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOWHlHU3dEMVh1ZmRmcXpJa1RDMUZNUmNSQncyOVVObl9lV29acWdET3RLWWNOcnZhazNvckNCRWswUFRqVjhQN0xhMWNLNHJKMzc5WUVadkpmNl9lRERyS2hNU3o4QUNXZlVzUXAzQ3FvWGZoOHVJX2hmTUtVTUV3aQ?oc=5",
+   "source": "이데일리"
+  },
+  {
+   "id": "f04c31c0c829bdb6",
+   "title": "미 쿠바 공습·반도체 수출 규제에 3대 지수 하락 [뉴욕마감]",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFB3enFXRnR4ekdIalBwYlIta1duZ08zYkNGcTFFTTZpRWFPTkpWM2xBUEVibUt5czJQOUw4Zmh0dFdGTUNiUVNXU3NQMnpEREhZWUttRUN1OXo4N3M0T2cw?oc=5",
+   "source": "MTN 머니투데이방송"
+  },
+  {
+   "id": "2ae00f1cea144a3a",
+   "title": "뉴욕증시, 美쿠바 공습-반도체 규제 여파에 일제히 하락",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9zWHVSb1VyLTVvMkhvSDd4NnN4R2FqWmxQUXdINlVkTnZORk1mTGVocnp2WXdSQlE3SHl0enRERVRFajBYOFJqWTFsODlnUWVMOG1hVEk1a0xvYmZQTVpXRTJzQThUMXBsaHczRFdCdldZcGvSAWZBVV95cUxQRjlKWkd4TUxIWjdNdl9Wd0NnalJDQk9zUXluWlRVRXNGVFlucmpQemVRVFJ6SV9LQlJHbjBHSUZGQWNjVXBHbkZISmRrVk1FZ1FqYTM3XzdmUmc3ZG93WFpReU1VVnc?oc=5",
+   "source": "동아일보"
+  },
+  {
+   "id": "a68520ca4d379174",
+   "title": "뉴욕증시, 美 반도체 수출통제 강화·쿠바 공격 여파에 하락 마감",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQSjZlSktYYmM3WUNJSDQwdG5sUGRBTEpjczZhbGFWZWFFUFZMVV9OTlVSRXVNR1BnVFlWT1ZNTTRiVzdjdE1qTTRoZi1XNkFRQ196RHAwN2R6N0EyNUI1QlhVaE1nVVN6Q1VPZERlSmVlS28xWTdXb3duYzFLamJkdmtlcjlibHl6aGhlWnVXYkhyTjR0QzhmZ3ozcnVVd9IBsgFBVV95cUxPU1Nfazd5akN1b0o0bGRxTTgyWFlHU0JqYnlia3NGQjg0a0h3V1ZSelRaVldSQnhRTTdjaEpQdmMzcFpLYlRnaHUwSDc3V1loUzJ4bVRSS1c4ZGdOQzh0NEJ1d1R3a0M4NWVOYlpMXzdtazlkVkpMTjhHby1zOWs2ZG5GLTdYUkdXZVpTZW85TThoZG5sVmtha29tUXlEUkY5MmtZSU1mRHZsLWFpNmNES2x3?oc=5",
+   "source": "Chosunbiz"
+  },
+  {
+   "id": "23dc3f226f392b67",
+   "title": "코스피에 뉴욕증시도 휘청.. 삼성전자·SK하이닉스 겹악재 > 뉴스",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA1WHBUSHM4WUJOWGluWHEyVmtzay1lTW9DSGlicmM0Mlh4U0tGVWhNbVFQaUU0bTVxQ0V4eWljOV9oNTNMRzZzUjZoc2FfOEdNZUxOVEZlSU5aVlpRRENWRjNUUFZDNGlrb3hSZw?oc=5",
+   "source": "지데일리"
+  },
+  {
+   "id": "3c2ec68697e42654",
+   "title": "뉴욕증시 반도체 수출통제·쿠바 공습에 하락",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOZ1E4M1hFdkl3azVUVTFrVEk3QWhROXlfRWR3SmhRYUR4V3UyV1ZzSmhUcmhVcUM2TF9JZG0waG1oRkJERmNEeVA5MFNrV1lXbFVHbm1sZkZITXFMNFQ5RDRMS0c5NzBPaWtHel80cTA2YVZDV3dlaEJkc3VOVUhHN2Rn?oc=5",
+   "source": "네이버 프리미엄콘텐츠"
+  },
+  {
+   "id": "4b44abda87298920",
+   "title": "CXMT 규제 명단서 빠졌다…메모리 반도체 시장 판도 흔들리나",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5TS0ZiQWdadnpIdnBfOGJaVWU2U3Vac09zSF9DTlRjUC04dDYtWHZ3VTBPNEVXVVdIc1B3WTAxa29na1J5UUZmNjB1VFhHbkxMUzhJLWdjUkFVdWtybE1CUzlqNkJJR0d4cW5IcWNoRk1tdnM?oc=5",
+   "source": "핀포인트뉴스"
+  },
+  {
+   "id": "8999a3351b56e408",
+   "title": "美 반도체지수 0.84% 상승에도 메모리주 하락…中 CXMT 군사기업 명단 제외",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9RM2xvRXVobDNlQnJpM0F1RkttY2h6cmgtY2FrSG9MeDJuUHlfQXZ5V3FCc0x2UFRiVDdWV2xmYk5OakxYTnRmY0ZLTThmdzhPR09VSVhnRUxmbDkwWWwwSmVMbWZlN0E?oc=5",
+   "source": "뉴스1"
+  },
+  {
+   "id": "98b32f61bdd4a145",
+   "title": "Megaspeed now faces criminal charges in Singapore",
+   "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "b8c95f1762df7e6d",
+   "title": "Court Filings Expose Internal Clashes Over AI Safety at OpenAI and Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVmttVU14VGpLdWtwdmlIcEpDNlJLTmZvTFZyemdEYmtwd0ZnM1RVZEpLSjlqOWQ1UUVXaW93S0VPd3hTMkNUdHhnZVVxazJZN3ZDT0ZBeThSSTBMR2tGMmJ6UXZuS1pDeno3U3M4ZkpTV3BfR0p4cS1YS2xJbko3ZFhJVHZoMTVWaDhPdHVBd2x2dEFuSW82bGh3Nmp5R043b1VXUlR4V19QMW5kTmN0UUFOdmR1aFdFeDdfamtWUVpRdHFQUUozY3RiSG5NT0U?oc=5",
+   "source": "PYMNTS.com"
+  },
+  {
+   "id": "b9b47a64bbf4064c",
+   "title": "Steel collapse hits Nscale's $45B Monarch site for Anthropic",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWUNoSUxOWTVFUlNXb0JIWkw5SVM1RlI2bmQybnZEU21TcnlMd1QxM1dJNTFvN3Vud3c2ZElyeUd5Ujc4RWFfa3pZZ256V3M4dnZ6eEhnM1k5WGM1NmQySm95QmQ5VXhMdzlYbkhKUmN0RFFicGcxWXFrWDBUcjlHdU9CZ2ZlWFVRenFpdHd3?oc=5",
+   "source": "AI Weekly"
+  }
+ ]
+}

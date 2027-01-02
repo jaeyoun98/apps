@@ -1,0 +1,137 @@
+{
+ "generated_at": "2026-12-24T18:23:44Z",
+ "date": "2026-12-25",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 섹터는 미국 정부의 대중국 수출 통제 강화와 지정학적 리스크가 주요 변수로 작용하고 있으며, AI 인프라 확장에 따른 기술적 병목 현상과 시스템 아키텍처 변화가 핵심 이슈로 부상하고 있습니다.",
+   "stories": [
+    {
+     "headline": "미국 반도체 수출 통제 패키지 및 대중국 규제 리스크 지속",
+     "facts": [
+      "미국 하원이 반도체 수출 통제 패키지를 만장일치로 통과시켰으며 트럼프 대통령의 서명만 남은 상태임",
+      "NVIDIA CEO 젠슨 황의 사생활 이슈 및 특정 기업(Megaspeed)을 통한 대중국 칩 불법 유출 의혹이 제기됨"
+     ],
+     "interpretation": "미국의 대중국 규제 강도가 최고조에 달하며 공급망 불확실성이 심화되고 있음. 특히 주요 기업 경영진의 리스크가 지정학적 갈등과 맞물려 주가 변동성을 확대할 수 있는 요인으로 작용함.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "트럼프 대통령의 최종 서명 여부 및 NVIDIA 관련 의혹에 대한 공식 조사 결과 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d2ecc3d7702e77f6",
+      "176ca04222ffc0ea"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AI 컴퓨팅의 확장성과 시스템 레벨 아키텍처로의 전환",
+     "facts": [
+      "AI 컴퓨팅이 단일 칩을 넘어 랙 및 데이터센터 단위의 시스템 아키텍처로 진화 중임",
+      "고속 인터커넥트(High-speed interconnects)가 AI 스케일링의 핵심 병목 현상으로 지목됨"
+     ],
+     "interpretation": "단순 칩 성능 경쟁에서 데이터센터 전체의 효율성을 최적화하는 시스템 설계 역량으로 경쟁의 축이 이동하고 있음. 인터커넥트 기술을 보유한 기업의 중요성이 증대될 전망임.",
+     "affected_company_ids": [
+      "nvidia",
+      "amd",
+      "broadcom"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "데이터센터 인터커넥트 관련 표준화 동향 및 주요 칩 제조사의 시스템 레벨 솔루션 출시",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "cf654ebd67a4f48c"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 및 AI 서비스 분야는 보안 위협의 고도화와 AI 에이전트의 실무 적용 확대가 주요 흐름이며, 기업들의 보안 투자 수요가 증가하고 있습니다.",
+   "stories": [
+    {
+     "headline": "AI 기반 공격 고도화에 따른 사이버 보안 수요 급증",
+     "facts": [
+      "AI를 활용한 사이버 공격이 메테오릭하게 증가하고 있음",
+      "사이버 보안이 2027년 핵심 투자 테마로 부상하고 있음"
+     ],
+     "interpretation": "AI가 공격 도구로 무기화됨에 따라 기업들의 방어적 보안 솔루션 도입이 필수적인 비용으로 자리 잡고 있음. 보안 소프트웨어 기업들의 매출 성장이 가속화될 것으로 예상됨.",
+     "affected_company_ids": [],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "주요 보안 기업들의 2027년 가이던스 및 AI 보안 관련 신규 수주 규모",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "cb44314ef247f186"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "Windows SMB 취약점 공개 및 보안 주의",
+     "facts": [
+      "Windows SMB 관련 패치되지 않은 취약점이 공개됨",
+      "현재까지 알려진 악용 사례는 없으나 즉각적인 완화 조치가 권고됨"
+     ],
+     "interpretation": "운영체제 취약점은 기업 인프라 전반의 보안 리스크를 높임. 패치 적용 전까지 관련 기업 및 기관의 보안 운영 비용 증가가 예상됨.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "Microsoft의 공식 보안 패치 배포 시점 및 취약점 악용 시도 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "67d19eb85db44d68"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "d2ecc3d7702e77f6",
+   "title": "산타랠리 기대감…트럼프 \"법안 서명\" 발언에 반도체株 발목[월가 업&다운]",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA2cEYtSzhNT0tnM3Y0Uy02WTJTbEF1YXBjcHg2WnNRaWE5bTQyWEx6alpETlFRZnI3eHFQM1dmckxPdVJDWHkyVUlZZml0QXJiYkV1bllWcmpGUQ?oc=5",
+   "source": "한국경제"
+  },
+  {
+   "id": "cf654ebd67a4f48c",
+   "title": "Interview: Faster chip iterations squeeze validation cycles; Keysight's David Lo says data transmission is AI's scaling bottleneck",
+   "url": "https://www.digitimes.com/news/a20261218PD225/data-keysight-chips-design-market.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "67d19eb85db44d68",
+   "title": "Apply mitigations now for this unpatched Windows SMB bug",
+   "url": "https://www.theregister.com/security/2026/12/24/apply-mitigations-now-for-this-unpatched-windows-smb-bug/5318418",
+   "source": "The Register"
+  },
+  {
+   "id": "cb44314ef247f186",
+   "title": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
+   "url": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "176ca04222ffc0ea",
+   "title": "Why tech made us feel insane this year",
+   "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
+   "source": "TechCrunch"
+  }
+ ]
+}

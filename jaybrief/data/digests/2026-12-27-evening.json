@@ -1,0 +1,232 @@
+{
+ "generated_at": "2026-12-27T10:36:19Z",
+ "date": "2026-12-27",
+ "edition": "evening",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "SK하이닉스의 HBM4E 조기 양산 선언으로 AI 메모리 시장의 기술 경쟁이 격화되고 있으며, 엔비디아 의존도를 낮추려는 고객사의 요구와 맞물려 삼성전자와의 점유율 경쟁이 본격화되는 양상입니다.",
+   "stories": [
+    {
+     "headline": "SK하이닉스, 7세대 HBM4E 8단 제품 세계 최초 양산 돌입",
+     "facts": [
+      "SK하이닉스가 32Gb D램 칩 8개를 적층한 32GB 용량의 HBM4E 양산을 시작함",
+      "기존 대비 전력 효율 20% 개선 및 핀당 16Gbps 이상의 속도 구현",
+      "글로벌 고객사별 최적화 작업을 통해 대규모 공급 준비 완료"
+     ],
+     "interpretation": "HBM4E 조기 양산은 삼성전자의 추격에 대응하고 AI 메모리 시장 주도권을 선점하기 위한 전략적 행보입니다. 특히 12단보다 8단 제품을 우선 양산함으로써 고객사의 다양한 수요에 선제적으로 대응하려는 의도로 풀이됩니다.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics",
+      "nvidia"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "삼성전자의 HBM4E 양산 시점 및 엔비디아 등 주요 고객사의 채택 비중 변화를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "3c7ed1ababf2a45c",
+      "dba6efcfa2967b41",
+      "adda1310acb0bb9a",
+      "e7dab8004f9aacfb",
+      "75f694398be295b7",
+      "ac75af2f7c558d9e"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AI 반도체 공급망 내 엔비디아 비중 변화와 맞춤형 HBM 수요 증가",
+     "facts": [
+      "엔비디아의 HBM 수요 비중이 내년 50% 미만으로 하락할 것이라는 전망 제기",
+      "빅테크 기업들의 자체 AI 칩 개발 가속화로 맞춤형 HBM 수요 확대",
+      "삼성전자와 SK하이닉스 모두 고객 다변화 및 맞춤형 제품 대응 강화"
+     ],
+     "interpretation": "엔비디아 독주 체제에서 빅테크 기업들의 자체 칩 개발로 시장 구조가 변화하고 있습니다. 이는 메모리 제조사들에게 특정 고객사 의존도를 낮추고 수익성을 다변화할 수 있는 기회이자, 기술적 맞춤화 역량이 핵심 경쟁력이 됨을 시사합니다.",
+     "affected_company_ids": [
+      "nvidia",
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "주요 빅테크의 자체 AI 칩 양산 성공 여부와 이에 따른 HBM 공급 계약 구조 변화를 주시해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d94aa0847556b6a8",
+      "4b357a8fe1af4e3b",
+      "9ab240878b8ee0e3",
+      "19ae9ac50f00746e"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트의 보안 취약점과 데이터 유출 사고가 잇따르며 기업 및 공공 부문의 AI 거버넌스 강화가 시급한 과제로 떠오르고 있습니다.",
+   "stories": [
+    {
+     "headline": "네이버클라우드 해킹으로 공공기관 200여 곳 정보 유출",
+     "facts": [
+      "네이버클라우드 관리자 계정 침해로 공공기관 200여 곳의 정보 유출 확인",
+      "네이버클라우드는 공격자에 대한 형사고소 추진 중",
+      "정부 및 공공 부문의 클라우드 보안 관리 체계 강화 요구 증대"
+     ],
+     "interpretation": "공공 부문의 클라우드 전환이 가속화되는 가운데 발생한 이번 사고는 클라우드 서비스 제공업체(CSP)의 보안 관리 책임과 사후 대응 체계의 중요성을 재확인시켰습니다. 향후 공공 클라우드 사업 수주 및 운영에 있어 보안 신뢰성이 핵심 변수로 작용할 것입니다.",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "정부의 공공 클라우드 보안 가이드라인 강화 조치와 네이버클라우드의 재발 방지 대책을 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4e614994607e0350",
+      "82662ae33cb9f836",
+      "daa3a809f4af720e",
+      "1fa8883a389e1d34",
+      "a39aee6e0a134552",
+      "0831805e1fcfe30b"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AI 해킹 에이전트 급증 및 보안 위협 현실화",
+     "facts": [
+      "최근 일주일간 전 세계적으로 8000개에 육박하는 AI 해킹 에이전트 활동 포착",
+      "AI를 활용한 사이버 공격이 정교화되고 가파르게 증가하는 추세",
+      "기업 업무 시스템 내 AI 도입 시 보안 및 통제 기술 요구 증대"
+     ],
+     "interpretation": "AI 기술이 공격자들에게도 강력한 도구로 활용되면서 사이버 보안 환경이 악화되고 있습니다. AI 거버넌스 솔루션과 보안 감시 엔진을 내재화한 기업이 향후 AI 인프라 경쟁에서 우위를 점할 것으로 보입니다.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "AI 보안 솔루션 시장의 성장세와 주요 기업들의 보안 투자 규모 확대를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "3c18942d645f37f7",
+      "d99cfd747b8da2f3"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "3c7ed1ababf2a45c",
+   "title": "SK하이닉스, 7세대 HBM4E 8단 조기 양산...삼성 추격에 대응",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218902",
+   "source": "AI타임스"
+  },
+  {
+   "id": "dba6efcfa2967b41",
+   "title": "SK하이닉스, HBM4E 조기 양산…삼성전자와 AI 메모리 패권 경쟁 본격화",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vazV5cXJFY3piQ1luQl9zWU5VSDZVYzZ2TUs3dVYxUklKVHZ5RlJOanhMdXZSbzFXVk9QTkxiRWgwVlJMT1Y1OHJUSi1BaDBiRWVPaFZFTU13bVFYSjVwbXRHZmhrTUNHaWp6ZQ?oc=5",
+   "source": "폴리타임즈"
+  },
+  {
+   "id": "adda1310acb0bb9a",
+   "title": "SK하이닉스, 차세대 AI 메모리 ‘HBM4E’ 조기 양산…핀당 16Gbps 이상 구현",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ydlVXa2VPV0xjb1AteDRHWnVnbHBtRVJzV1hrNVhTeFB3cnROOVZ1aTR6emNPYzFxcDRIWWdaQm9zdmxHcThXQk1oZ1p0QldQU2NRZ1hnRkQ3bEhrLTJlcU12aDNWaGM?oc=5",
+   "source": "인공지능신문"
+  },
+  {
+   "id": "e7dab8004f9aacfb",
+   "title": "SK hynix Lifts HBM Output Up to 50% With Early 8-Layer HBM4E",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQYVlRUmppRWV2d1VnbWJUck5hRk9RazBCNE1NSGVyQ0FtUVZwTGtOd2V3Tk9XeVVRUFQzWUJ5aXMzRlIzbUNtVkV2b0JqZE1nckZMdExVXzh2Q0VWOVZuSURHcHFDbUc5U0wzN05JS1VOYm5FU1l4UVNKdmN2aXp1ZDcwbzlBRGpVSTB2dFRiX3pCdmo0Y1RrMHhmMXZqWG8?oc=5",
+   "source": "Seoul Economic Daily"
+  },
+  {
+   "id": "75f694398be295b7",
+   "title": "SK하이닉스, 7세대 고대역폭메모리 ‘HBM4E’ 세계 첫 양산",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5zVGJkZTNoZmlyanJjU1RSOFlNVVpSejFZM3JFZVNaczJqQzVPVi1la0JvVUZzR3prSVV6cm5iSDJyTXdzYm9STmhPTzNjRWR4YzNiU1FSaGp1MERNeTZ2T0VDZUJkaGRybEdMaDRaWE14TDh5?oc=5",
+   "source": "부산일보"
+  },
+  {
+   "id": "9ab240878b8ee0e3",
+   "title": "엔비디아 독주 흔들리자…삼성전자, HBM 왕좌 되찾나",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1kcmEwLVZNdnhab3dEcjRlWGUxTmNaLUYyNjZpWlpKOGxXYUVnd2tLTDNOTUduSnhwTG5idmZIcFV5Q3lSZmJNUXRVX3hGYTNPUW9WLQ?oc=5",
+   "source": "이투데이"
+  },
+  {
+   "id": "d94aa0847556b6a8",
+   "title": "Major HBM Buyer Nvidia's Share of HBM Demand to Fall Below Half ... Customization to Be Key for Next-Generation HBM",
+   "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFB0SzMwX1k4QTJCRlpYMXdDd016anhMSUxYNVo2R3NuX0hJR1NES3JYZUt1UC1KWDhtZWdfdXMybkVCbmFCWUFtVERQb3habFJvWEFr?oc=5",
+   "source": "매일경제"
+  },
+  {
+   "id": "4b357a8fe1af4e3b",
+   "title": "HBM ‘엔비디아 과반’ 깨진다…SK하이닉스 조기 양산·삼성 고객 다변화",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15S2ZUbzhvRDlUQXNWd0g1RDFmTmdZRjYwSlVuaGd0Qk5DUnVWNDdnWWhjeDFXZ0RZOU5qeExlQzhkNzJTcFZETGFIUUNoQWJzYlptQnZfS0Z1RlExRnZsME5XWWJHSjB0N2JRcUlyblpxWXM?oc=5",
+   "source": "대한경제"
+  },
+  {
+   "id": "ac75af2f7c558d9e",
+   "title": "SK하이닉스 \"8단 HBM4E 조기 양산\"…삼성 대비 성능 우위 강조",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67410",
+   "source": "디일렉"
+  },
+  {
+   "id": "19ae9ac50f00746e",
+   "title": "HBM 큰손 엔비디아 몫 내년 43%…삼성전자 고객 넓힌다",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1DeGxqbG5xZ3dmN3JsWVpYUEU3RnlPSnJ1dWpmNnQ3S24wckNpUnhMS2oyOEtENlRXQ29sUzJzSDNGLU5GTFl2SlFmXzRqMmt2TVZFampzRGY5U0JwcDg1YklVNFdUZjQy?oc=5",
+   "source": "자본시장뉴스"
+  },
+  {
+   "id": "4e614994607e0350",
+   "title": "네이버클라우드 해킹…공공 200여곳 영향",
+   "url": "https://www.hankyung.com/article/2026122741081",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "82662ae33cb9f836",
+   "title": "네이버클라우드, 해킹 공격자 형사 고소…200여개 기관 '영향권'",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9LZkN2c1RfTTFmSE4zZmx0U0JoazBzLU5lSnNnRXZLc1lKRUJwdDlDRFlZcjRFT3F4dm5yWUhKRWY1anYycWZBZG5kVXpuZHhnX19rV1dzbWR3RHZBMGdwUnhQRUE5TEnSAWxBVV95cUxPaU5BTVh5NTNyazZid2VUcHBzUDFVVFZoN2FETWE2clB6dnBCV0I1b1oxQkxqQ3Q0ZGRWeTUwMjBJV2xoYVR1N2UxajdtS0FDUk1VWGFYcjNIQkRrdDhnOExRd0p4dkJObnQ1RVI?oc=5",
+   "source": "머니투데이"
+  },
+  {
+   "id": "3c18942d645f37f7",
+   "title": "전 세계 AI 해킹 에이전트 '8000개' 육박…한국 내 IP는 7번째로 많아",
+   "url": "https://www.etnews.com/20261227000054",
+   "source": "전자신문"
+  },
+  {
+   "id": "daa3a809f4af720e",
+   "title": "네이버클라우드 해킹에 고객사 정보 유출… 공공기관용 서비스 200여곳 영향권",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQUlB0WnJfTDhETzNsdGxxdEtIeVdpS1pnZUZ1aW1RSnVhWXlSMkRKRU9FM28zZXNvcm1SekdDaEVVUmFXRFVFanVwWUo2VkJpSkRfV0NJNmRjVFN1TW1uRC1SMzg3aEoxSFVHUkQzazJZSXpKeGNiUFI4TTJiTUNyamRLOA?oc=5",
+   "source": "조선일보"
+  },
+  {
+   "id": "1fa8883a389e1d34",
+   "title": "네이버클라우드, 공공 클라우드서 침해사고…고객사 200여곳 계정 영향",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFAwSXNLRG1TLUVVeTNOWUJYY0xqUUY4bmhZVjZWT2xqWmJ5eFVYMVllbzBxTjl5Yl9LaUNpNjJkTTJMMUIyWFl2dFZDemljbTJIa1p3Zlpuc0VrWUNtaWZ4ZDI2UzZndXJf0gFsQVVfeXFMTTRybENqYWp3MGRSZE1xQjNMcnhheXZ5NFJpa2lRZmZIdjZUcGV5N0ZCY01HS1B0c24zM2dEa1QtVHJXVTlNRy1hTkJIQUZCNU85M2FSdVlEU2ZOc1RGUkE0ZTRJS2ZOTHhXRlg1?oc=5",
+   "source": "블로터"
+  },
+  {
+   "id": "d99cfd747b8da2f3",
+   "title": "[인사이트] 이준혁 KPST 대표 “AI 거버넌스 추론 엔진에 내장…보안·성능·기억 영속성 확보”",
+   "url": "https://www.etnews.com/20261227000063",
+   "source": "전자신문"
+  },
+  {
+   "id": "a39aee6e0a134552",
+   "title": "네이버클라우드 공공 서비스 뚫렸다: 200여 곳 영향권, 관리자 정보 유출",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE84Y2RodGNMaWdKN3NiazFuT1h0WUFSM0ZPNlNQdkkySVZlMHkxTGtmWjMyc3hpMEdjcGNxQjZYVy14R1FuX0dCS3dqaU1xX3VWRGJjNTRoWQ?oc=5",
+   "source": "허프포스트코리아"
+  },
+  {
+   "id": "0831805e1fcfe30b",
+   "title": "네이버클라우드 해킹에 공공 200여곳 영향…해커 고소 추진",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBQanZ3S3owWmR1WlhvU2VKaV9NdTlyT01KZk9uMTB0aDZyWC11bUJyTDE5OWhtVjMxZGhnQld6Um5fR0EwWURjNWNrRW5qaTU5a2VHZU9FMlRFMVBDeDN0TQ?oc=5",
+   "source": "아시아경제"
+  }
+ ]
+}

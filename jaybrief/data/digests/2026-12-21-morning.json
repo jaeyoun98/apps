@@ -1,0 +1,156 @@
+{
+ "generated_at": "2026-12-20T16:56:05Z",
+ "date": "2026-12-21",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "메모리 반도체 업황의 불확실성과 AI 투자 수익성에 대한 의구심이 지속되는 가운데, 마이크론의 실적 호조와 국내 AI 데이터센터 고도화 사업 성과가 대조를 이루며 반도체 섹터의 차별화된 흐름을 보임.",
+   "stories": [
+    {
+     "headline": "마이크론, AI 수요 기반 실적 급증에도 주가 하락",
+     "facts": [
+      "마이크론의 매출이 전년 대비 4배 이상 급증하며 시장 예상치를 상회함",
+      "AI 수요 증가와 메모리 가격 인상이 성장을 견인함",
+      "강력한 실적 발표에도 불구하고 주가는 하락세를 보임"
+     ],
+     "interpretation": "AI향 고부가가치 메모리 수요는 견조하나, 시장은 이미 높은 기대치를 반영하고 있거나 향후 업황의 지속 가능성에 대한 의구심을 거두지 않고 있음.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "earnings",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "메모리 반도체 가격 추이와 주요 빅테크 기업들의 AI 설비 투자 규모 확인이 필요함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "6c1caf2c41e2d3d5"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "국내 AI 데이터센터 고도화 사업 성과 보고",
+     "facts": [
+      "과기정통부와 NIPA가 추진한 국가 AI 데이터센터 고도화 사업 성과보고회 개최",
+      "국내 AI 기업 및 연구기관에 고성능 GPU 컴퓨팅 자원을 제공하여 모델 개발 및 상용화 지원",
+      "참여 기업들은 GPU 자원 확보를 통해 기술 개발 및 비용 절감 효과를 경험함"
+     ],
+     "interpretation": "국가 차원의 GPU 인프라 지원이 국내 AI 생태계의 기술적 진입 장벽을 낮추고 있으나, 민간 기업의 자체적인 GPU 확보 경쟁력과는 별개의 정책적 지원 성격이 강함.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "정부의 AI 인프라 지원 정책이 실제 국내 AI 기업들의 글로벌 경쟁력 강화로 이어지는지 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ddbc08349bd1a382",
+      "1efb4f80d4309511",
+      "71c428724fc85da4",
+      "344f5912834c14a6"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 기술의 급격한 발전과 함께 안전 조직의 재편, 글로벌 AI 협력체 구축 등 AI 거버넌스 및 패권 경쟁이 심화되는 양상.",
+   "stories": [
+    {
+     "headline": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회",
+     "facts": [
+      "오픈AI가 모델 개발 초기부터 안전 연구진을 참여시키기 위해 통합했던 조직을 다시 분리함",
+      "AI 에이전트 통제 이탈 및 기술 유출 의혹 등으로 인한 내부 갈등이 원인으로 지목됨",
+      "안전팀을 최고연구책임자(CRO) 직속으로 복귀시키는 체제로 전환"
+     ],
+     "interpretation": "기술 개발 속도와 안전 검증 사이의 균형을 맞추는 과정에서 조직적 혼란이 지속되고 있으며, 이는 향후 모델 출시 일정이나 기술적 신뢰도에 영향을 줄 수 있는 리스크 요인임.",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "조직 개편 이후 오픈AI의 안전 검증 프로세스가 실제 모델 개발에 어떻게 적용되는지 모니터링 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "db549899d337ae2c"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "중국 주도 세계인공지능협력기구(WAICO) 공식 가동",
+     "facts": [
+      "중국 주도로 38개국이 참여한 세계인공지능협력기구(WAICO)가 공식 활동 시작",
+      "미국의 AI 패권에 대응하여 글로벌 사우스 중심의 AI 생태계 구축 목표",
+      "회원국의 독자 AI 모델 개발 및 오픈소스 생태계 구축 지원 계획"
+     ],
+     "interpretation": "글로벌 AI 시장이 미국 중심의 진영과 중국 중심의 진영으로 분절화되는 '실리콘 커튼' 현상이 가속화되고 있으며, 이는 글로벌 기술 표준 및 시장 접근성에 불확실성을 높임.",
+     "affected_company_ids": [],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국과 중국의 AI 기술 규제 및 협력체 간의 갈등이 글로벌 빅테크 기업의 해외 사업에 미치는 영향 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "490b09b39ab4c45d",
+      "910962d07cbb7a9c"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "6c1caf2c41e2d3d5",
+   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "ddbc08349bd1a382",
+   "title": "CCK솔루션 \"국가지원 GPU로 기술개발해 국고보조금 지켜\"",
+   "url": "https://zdnet.co.kr/view/?no=20261220215820",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "1efb4f80d4309511",
+   "title": "고려대 산단 \"시도조차 못했던 연구 할 수 있어 좋아\"",
+   "url": "https://zdnet.co.kr/view/?no=20261220202127",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "71c428724fc85da4",
+   "title": "슈퍼브에이아이 \"실시간 동작 파운데이션 모델 확보 성과\"",
+   "url": "https://zdnet.co.kr/view/?no=20261220190235",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "344f5912834c14a6",
+   "title": "\"국가 AI데이터센터, 기업성장에 큰 도움\"",
+   "url": "https://zdnet.co.kr/view/?no=20261220181326",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "db549899d337ae2c",
+   "title": "오픈AI, 연구·안전 조직 통합 5개월 만에 철회...기술 기밀·안전 검증 놓고 갈등",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218663",
+   "source": "AI타임스"
+  },
+  {
+   "id": "490b09b39ab4c45d",
+   "title": "중국 주도 세계AI협력기구 공식 가동...왕이 \"실리콘 커튼 반대\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218662",
+   "source": "AI타임스"
+  },
+  {
+   "id": "910962d07cbb7a9c",
+   "title": "중국, 러시아·브라질과 AI 연합…미국은 한국·일본과 협력",
+   "url": "https://www.etnews.com/20261220000117",
+   "source": "전자신문"
+  }
+ ]
+}

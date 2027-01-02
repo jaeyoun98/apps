@@ -1,0 +1,362 @@
+{
+ "generated_at": "2026-12-28T02:14:49Z",
+ "date": "2026-12-28",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "SK하이닉스의 HBM4E 조기 양산 선언으로 AI 메모리 시장의 기술 주도권 경쟁이 격화되는 가운데, 미국 대중 반도체 수출통제법 발효에 따른 불확실성이 시장 전반의 투자 심리를 위축시키고 있습니다.",
+   "stories": [
+    {
+     "headline": "SK하이닉스, HBM4E 8단 조기 양산 돌입…AI 메모리 주도권 경쟁 가속",
+     "facts": [
+      "SK하이닉스가 세계 최초로 7세대 HBM인 HBM4E 8단 제품의 조기 양산에 돌입함",
+      "삼성전자 역시 12단 제품 등 차세대 HBM 시장 대응을 위한 고객 검증 및 양산 준비를 병행 중임",
+      "SK하이닉스는 이번 양산을 통해 전력 효율을 20% 이상 개선했다고 밝힘"
+     ],
+     "interpretation": "HBM 시장의 세대 교체가 빨라지면서 후공정 기술력과 수율 확보가 수익성 차별화의 핵심이 됨. SK하이닉스의 선제적 양산은 시장 점유율 방어 및 프리미엄 확보 전략으로 해석됨.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "삼성전자의 HBM4E 양산 시점 및 주요 고객사 공급 계약 체결 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b17a9a3711d5bf6e",
+      "25bb5b9157595363",
+      "d66158a4d21a3bbb",
+      "212a99b76a6bd66d",
+      "130fbed426f965ae",
+      "50ccab69d8f6a7bd",
+      "38fd86b15f502190",
+      "eca7e7fb7fcb3bb4",
+      "470ae5c6cd6e96ba",
+      "378f979de0032596",
+      "47581d30b00eb661"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "미국 대중 반도체 수출통제법 발효 임박에 따른 시장 변동성 확대",
+     "facts": [
+      "트럼프 대통령이 서명 거부 의사를 밝혔으나, 거부권 행사 없이 법률이 자동 성립될 예정임",
+      "해당 법안은 AI 반도체 및 반도체 장비의 대중 수출 통제를 강화하는 내용을 담고 있음",
+      "수출 규제 리스크로 인해 국내 반도체 관련주가 동반 약세를 보임"
+     ],
+     "interpretation": "법안 발효에 따른 중국 매출 비중이 높은 기업들의 공급망 타격 우려가 시장 심리를 억누르고 있음. 다만 장기적으로는 중국의 국산화 가속화 및 글로벌 공급망 재편이 불가피함.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "법안 발효 이후 실제 적용되는 규제 범위와 기업별 대응책 발표",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "8f641f888f2b6f19",
+      "75e26dfc0c90111a",
+      "6e70a961f0d4dfd6",
+      "01999ff83957b5d0",
+      "17b056df0d971ac5",
+      "3880a54757c813b5",
+      "0b7f6fd56236a934",
+      "b6f11d972ba87194",
+      "adca56e5002d0507",
+      "2c8f138a79921cc2",
+      "b81213059958ef57",
+      "a190e57c8f674bf8",
+      "bb0d04afcdc89c27",
+      "f11ab6ef502ba130"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트를 악용한 사이버 공격의 효율성이 입증되면서 보안 위협이 고조되고 있으며, 빅테크 기업들의 AI 데이터센터 투자에 대한 금융 시장의 경계감이 커지고 있습니다.",
+   "stories": [
+    {
+     "headline": "AI 에이전트 악용한 사이버 공격 확산…금융기관 표적 공격 비용 급락",
+     "facts": [
+      "마이크로소프트 분석 결과, AI 에이전트를 활용해 5일간 금융기관 25곳을 표적 공격하는 데 30달러의 비용만 소요됨",
+      "공격자가 AI 에이전트에 의사결정을 위임하는 방식으로 공격 속도와 규모가 비약적으로 상승함"
+     ],
+     "interpretation": "AI 기술이 공격자에게도 강력한 도구가 되면서 기업의 보안 방어 체계 역시 AI 기반의 자동화된 대응 시스템으로 전환이 시급해짐. 보안 솔루션 시장의 수요 증가가 예상됨.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "기업 및 금융권의 AI 보안 솔루션 도입 속도 및 관련 보안 사고 발생 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "65337ae6ed10a3e2",
+      "7477ed9e5316a52b",
+      "f39c58477dc6801a",
+      "e32b061629eee0c9",
+      "5377121741aa553e",
+      "f6e420204047e01d",
+      "6a6877e2221c1ac0",
+      "53e41da030fa5d7a"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "빅테크 AI 데이터센터 투자 확대에 따른 금융 시장 경고등",
+     "facts": [
+      "글로벌 빅테크들이 AI 인프라 확충을 위해 대규모 자금 조달을 지속함",
+      "기업들의 채무불이행 위험에 대비한 신용부도스왑(CDS) 프리미엄이 역대 최고 수준으로 상승함"
+     ],
+     "interpretation": "AI 인프라 투자가 수익으로 연결되기까지의 시차(Time-lag)가 길어지면서 재무 부담이 가중되고 있음. 향후 AI 수익성 모델이 입증되지 않을 경우 투자 속도 조절 압박이 커질 수 있음.",
+     "affected_company_ids": [
+      "nvidia",
+      "broadcom",
+      "amazon",
+      "meta",
+      "oracle"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "빅테크 기업들의 차기 실적 발표에서 AI 관련 자본지출(CAPEX) 대비 수익성 지표",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "289f899a01bec401",
+      "82d4c96d75b314fc",
+      "9493b672159c8792"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "b17a9a3711d5bf6e",
+   "title": "삼성 추격 속 SK하이닉스, '조기양산' 승부수…내년 HBM 시장 요동친다",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1EUTVzWkR1SVZmbHprRHlES1lLbkRTSTJCbDFKWUhaUU9RT2RBcXgxdHN6Z0JQSjlKRGFKaVQ5REQ1aTN0RWxCaW9pOXB3UzB0aG85X05tTnphbS1pU0FtVtIBeEFVX3lxTFBSODhJUHVFOXdoVVZMcDlzS3R4X0tmMEdvYWVwb1lKbGJjbkh5NEtRYWZUS1UyNEw0aWdCa3dYTWpGRlVIUnlzMlBMYzNwa0VUU2ZXVFlwa0h0alJ3RUt5eWZRZjRWQ2ZhaUZPUDJfeUR1MFJ1UmpFQQ?oc=5",
+   "source": "뉴시스"
+  },
+  {
+   "id": "25bb5b9157595363",
+   "title": "SK하이닉스, HBM4E 8단 조기 양산…12단보다 먼저 꺼낸 까닭은",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9QdlQ4LUtUazllaEZOdjg2WlJjS0VqUkRDbE8yMmJMZkxsaUNWRG9yR3VOT3pVbHhYR0ZReXh4SUtXTHBkUjlsRU40VnQ0TllOWUFoQUo0aGFxOFpqTDE4eWJ3?oc=5",
+   "source": "에너지경제신문"
+  },
+  {
+   "id": "d66158a4d21a3bbb",
+   "title": "SK하이닉스, 'HBM4E 조기 양산' 초강수…삼성전자 맹추격 저지할까",
+   "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9aWjhScVl1RmVGb3c1d0NaaXJMZzVLVkVmU3huMjR0VEtaZ0FfbEVtb1YtNk9EaFE3dWttLTR5MEw5MVNKekd1QURSWnlsb3JjZEptcG9oUm95YmlLbTJyN0dSNTZTSnBiWEhuYjZiMWFodw?oc=5",
+   "source": "오피니언뉴스"
+  },
+  {
+   "id": "8f641f888f2b6f19",
+   "title": "트럼프, AI 반도체 수출통제 강화법 서명 방침 철회…거부권 없이 법률 성립 허용",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE83NnNRa1Y2bVRHMVRHRF9sekg3eWJvNVFBSHRuVkxVYU1pUGlGZ3hMZ1o4YllYV2Z6VTNuZV92Wld5S0YwSlc1ZVBtQlE0Rmw4dzBweEdQZEpmSDhzQU12dXlUejhicUk?oc=5",
+   "source": "인공지능신문"
+  },
+  {
+   "id": "75e26dfc0c90111a",
+   "title": "한국 반도체와 소·부·장 '미국 수출통제법' 즉시 타격 아냐",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBHUlgwSU9iUzJWMXdxMllqMUVGdURVN1A2cnNmZmxSTU41NDVJb1FZdVpVTGJlUlFnNHBaVnA5Q2kzYzZrT09UN292NVA1aTJ0ei1wME13OEJCeGVqWWtIUDRySkk1ZF84djNhWFhnSng?oc=5",
+   "source": "코리아리포트"
+  },
+  {
+   "id": "6e70a961f0d4dfd6",
+   "title": "SK하이닉스 주가 장중 2%대 내려, 미국 '대중 반도체 수출통제법' 발효 임박에 반도체주 약세",
+   "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sdnV0SXY3RjVkSjBmbUh5R2QzbzdLbmtPUENBemh6THNoOVVlcXdWZVQ3MGlXZDZNZGkycHk4OWpEejk1QXVkOHExZkxaNjJINWZxeXBDR3JBWlJBaWlIM2RuaXJ5VzlWcG1kUVZYdFQyUk0?oc=5",
+   "source": "비즈니스포스트"
+  },
+  {
+   "id": "212a99b76a6bd66d",
+   "title": "SK하이닉스 HBM4E 조기 양산에 삼성전자도 맞불…내년 AI 메모리 시장 '격돌'",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sUEVqbGZDWWYwQWd1OTFMbmNFejlyTkpvMG1idkpvdElCZlhwMmp5T2prRnF6aFRDT1hxT1hnZXdReFdUaXdpaXR4dXdMWV9uN0FrMy1Xamo1Y2g4TFJsMl8xTGxhTnFW?oc=5",
+   "source": "Queen 이코노미퀸"
+  },
+  {
+   "id": "01999ff83957b5d0",
+   "title": "트럼프, 대중 수출규제법 서명 안 한다는데…반도체株 왜 하락? [칩칩폭폭]",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5BY1ZGME9GanB6VlphTlZ3aTYzUW1Da1Ezd2U5T3BsYzNOMXU2MVh2dFg4VWZjZktNemh4b25QempKMWhKNmptTVh6WVpmN2NNeGhfcjdrSmVmQjNlZXNfNEpQRDJPLTk5Y29BN213cHZwVmpG?oc=5",
+   "source": "조세일보"
+  },
+  {
+   "id": "130fbed426f965ae",
+   "title": "이제는 7세대 HBM 경쟁…SK하닉 조기 양산에 삼성은 고객 검증",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQMFRSUHA1ZTlZZTNzSWFIemhrRThTOEVodGNjTGx5S2lRcmIwXzcwQW8tbXY2UE5tR2JWU0JYU1RNLWtWamZvVGQ4NGh2Vkt6cy0zaExjd2NaeHVnLV9yU3p4eGRQZEwxaFAtcHJpUFpvWTltS2l6VnFuLVZSNDlpQlJTa0E?oc=5",
+   "source": "글로벌이코노믹"
+  },
+  {
+   "id": "50ccab69d8f6a7bd",
+   "title": "SK하이닉스, 세계 최초 HBM4E 양산…루빈 울트라 공급 선점",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tcDdLb2tlSGFrN0pJejVuN3RHMVByVGhXdHY0LTFPUFRHUDJORV94Y0MtV0RjbjFhVGR2N1lvdmkzRXV6aG9JU21MZEFCdDhBdmfSAVNBVV95cUxOYzlQNGdURHViZ0Y4emstVll0Zk5zcm9xbDVDVUZXYWVDZ1ducVE3REw4NDhLUXdWd2tWVnlEMVBSWWpiUGpFaW9ZYmlqamcyRnZENA?oc=5",
+   "source": "서울경제"
+  },
+  {
+   "id": "38fd86b15f502190",
+   "title": "SK하이닉스 세계 첫 HBM4E 양산…삼성도 12단 돌입",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9NN0phRUwwbE85Qk1JYUlsWjFVY3Y0bjVQbHdtWG9oYklwX0RHMi05VEZZNy1qbGE1MWlhQW5wRHplSWdCdS1TdmVTQnZSQlhfTmfSAVNBVV95cUxQN29UNS1pWlFVVDVEajljMHlIWkw5OTdnaTh4dFphZWd0b3NGUzdreHo4SW05aG5WVjF3WkFvSmpxOWJ0RV9zQVNkdjJRRV9ha1V4RQ?oc=5",
+   "source": "서울경제"
+  },
+  {
+   "id": "289f899a01bec401",
+   "title": "[AI 고속도로] 빚으로 짓는 AI 데이터센터…빅테크 투자에 '경고등'",
+   "url": "https://zdnet.co.kr/view/?no=20261228082928",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "17b056df0d971ac5",
+   "title": "Trump drops pledge to sign chip export bill but lets it become law",
+   "url": "https://www.digitimes.com/news/a20261228VL201/sales-chips-president-donald-trump.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "3880a54757c813b5",
+   "title": "South Korea's KOSPI Opens Down 1.4% as Semiconductor Export-Rule Uncertainty and Year-End Supply-Demand Standoff Compound",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ZQVAyQVlCQ3ZWT1ZBRUpkSElkcms0d2UxcEFxd3lBbUV4N01VOXRQTUhDQzZMZ185bHJFSGk5MWNPYWxtanoya2p3VGVoZFF4aGFZbWZqVURseHl0QWIzMFp1US04amtLTGR2ckNvYnotbHJMNlE?oc=5",
+   "source": "BigGo Finance"
+  },
+  {
+   "id": "0b7f6fd56236a934",
+   "title": "코스피 1% 하락해 5180선⋯'배당 막차' 앞두고 반도체株 약세",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFB1UDgwVWRmamQtY3dFYWpJcW5BTzRlbHZyTWVuWjNGLVlsd2R0aFE4VThaZVZNLXRLS3Q3bVJWNW5rQzQ0NlNMRVh1VQ?oc=5",
+   "source": "아이뉴스24"
+  },
+  {
+   "id": "eca7e7fb7fcb3bb4",
+   "title": "SK하이닉스, 세계 최초 HBM4E 8단 양산…AI 메모리 주도권 굳히기",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9tYTMteGdmMXZVeGhGVjE0ZWZjd3NLejNNRUxlRWVHZ3YxWm10X2JRbDRScHF3d3ZGN01hcURaeTNDUkFLdFhlcVJ5cFY3cmpadmN5dXFQX1NiUTltcVYzUFkwdkR4cG9TS1prU2s2ONIBb0FVX3lxTE9tYTMteGdmMXZVeGhGVjE0ZWZjd3NLejNNRUxlRWVHZ3YxWm10X2JRbDRScHF3d3ZGN01hcURaeTNDUkFLdFhlcVJ5cFY3cmpadmN5dXFQX1NiUTltcVYzUFkwdkR4cG9TS1prU2s2OA?oc=5",
+   "source": "한국아이닷컴"
+  },
+  {
+   "id": "470ae5c6cd6e96ba",
+   "title": "HBM4E 8단 조기 양산…SK하이닉스, 12단과 병행하는 AI 메모리 승부",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB6WVBtNXFranNUT0xaaE5yUExURXZfaTBmSnVJdFVLcmpYUFUzaXBnUTZyNUJNdkxPaklpWUxpR2h2dTJzS0VZdEpBZS1ZOEFmZW5XakpxODFIOUdPV2ZjS2tFR2VQd3Iz?oc=5",
+   "source": "시사프리즘"
+  },
+  {
+   "id": "b6f11d972ba87194",
+   "title": "코스피 美 반도체 수출 규제 현실화 우려에 1%대 하락 출발",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5LWjhJeDFCRzNFNnRTLV9xVjhMZFNNZ2NpNFJEWklvdmFqeE0xRU9HV3phVlVaWGg3WVd5eUxZdEdCZXZVZnRSTFg5ekU2WnV1b0hTd09DWkZuS2ZSLWhmb1dtUzM?oc=5",
+   "source": "서울경제TV"
+  },
+  {
+   "id": "378f979de0032596",
+   "title": "SK하이닉스, 차세대 'HBM4E 8단' 조기 양산 돌입…\"전력 효율 20% 이상 개선\"",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE8yczZyaml1YU9uU1pSSjd0aTVVS29Bdlp3N012dlFLRzR5M1V3akoxZS0xamh4WGx3UVFScVhmVHhuVW9EY1BiN2k2LXJkNzlRN2lqSlpfUjdadFU4RFduaW5DajRXUW03WkV5TVZ4a00?oc=5",
+   "source": "위키리크스한국"
+  },
+  {
+   "id": "adca56e5002d0507",
+   "title": "[특징주] 삼성전자·SK하이닉스, 美 대중 수출통제 우려.. 동반 '하락'",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOLWtpc19uSzgwa05vRkdjTjJzNW9TekozMDdNbm5yeUxyQmR5OVNUV0tnb3V3RXlqWnJCcFhyc3BOVU4tbGFySzlLS1R5MVBnbUpJNDhKdzNIUG1LZDRONU4ydlpWbVllbWstbmJCREZNblVaZE5JWE5iS2EtYVZqa1hlR2M?oc=5",
+   "source": "글로벌이코노믹"
+  },
+  {
+   "id": "f11ab6ef502ba130",
+   "title": "코스피, 美 대중 반도체 규제 부담에 장 초반 약세",
+   "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE50Q2JhaHAwMXF0WEFZVzhpYU5ScFVkYlZJamZVQ2hhV0Fpa283RmlQT0p6OXRBeWhNbzctLWhfODJWVEhJeVFwdHBUTGxZMDJFWmp2TGdKYlFsS0o0UHhCU3pKT1dBeFZJT3JET1BSRFI?oc=5",
+   "source": "연합인포맥스"
+  },
+  {
+   "id": "2c8f138a79921cc2",
+   "title": "[특징주] 美 대중 반도체 수출통제 강화 우려에 삼성전자·SK하이닉스 동반 하락",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5peFRFbTU5VGlyeEd6RVpWeDcyRnhVQTliNzd0Rnh6U3Y1TC1rMmtGUG1SZ1hlX3RSWHhxejdWbjBld191Y2R5Zl9odzRjUGxsRm9qTFRobVcwODQw?oc=5",
+   "source": "뉴스핌"
+  },
+  {
+   "id": "47581d30b00eb661",
+   "title": "SK하이닉스, 7세대 HBM4E 8단 양산 돌입…세계 최초",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01MEZadUNkQ3JCelNHdzZlYmlJUzNvR2tWeDFrbVFtNlBmMHlLX2F5U2NQR2xlM05JaGNyS0pxcjNtRF9FYkVyMzVCdU5GRnAzbnRYYmMyWHJLRzhpU3FJeTdQSTkyU2ozeHc?oc=5",
+   "source": "nbn 시사경제"
+  },
+  {
+   "id": "b81213059958ef57",
+   "title": "[특징주] 삼전·하이닉스, 美 반도체 수출 규제 우려에 동반 약세",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA5b3hLX2xDMi1SaDJaQWdkRGlBODhmWDV0V1VKbndJOExyQnFsaVJiT3NQODRWUlVwWENrbW1ZY2E0NVdpelhpMEhpVWFhSldLWGJ1UlhUS2FEZG9xMlVlbQ?oc=5",
+   "source": "메트로신문"
+  },
+  {
+   "id": "a190e57c8f674bf8",
+   "title": "코스피, 1%대 하락 출발‥삼성전자·SK하이닉스 동반 약세",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9CTUlnZWczcWtPaWNEUDdEaG9Kc0ZCNFNjOU5nQkNIOU9pVFg2alMtZ0tESXdaOUFhWkFQcGhjWnNxVl9QMFZYU2NJbk55MExyVERpaVozd2ZHOFBSaS1GYURMVVFyR29Qd0hKVGtUc1pvUHFyb2fSAXZBVV95cUxQbGFBbFVaWDN6Z3l3d1dEWnR0Umd2Qjg5YWlqTWc3UW1UV3VjcTN4N05zVGJ5RjhzSUZoTGZWdHZUWWdYRlJtUTFIeVE3dEF3V2c2X3NOeEh1ZHllM1VKUHpteGZSbk9CNEFhRVlTVG55LW9jSV9R?oc=5",
+   "source": "MBC 뉴스"
+  },
+  {
+   "id": "bb0d04afcdc89c27",
+   "title": "[특징주] 삼전·닉스, 미중 반도체 전운에 장초반 1%대 약세",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE85M2dzNXJ0Wmp4T1lRTlVJM0JGZkZiMnEtS2M0SWlCOEYxX3dRYXZ6enVrN3NIN2NzVkFNWk05NFE5bldEY2Q4UjhsZ2VFVkJQM0JtcGZTaGRHY0nSAWBBVV95cUxOSUpMZDM4VTA3eHh0TDBCa3F5Q0FBcUhDUUlWS1BaN0o2RXVzM3hvNEx6UHlPZzFvTEtWdEZRbmpKbHdFVDdKSloxVXdEMk9aaDZBU0RLbHkzSng5TWpleUs?oc=5",
+   "source": "연합뉴스"
+  },
+  {
+   "id": "82d4c96d75b314fc",
+   "title": "Wall Street Is Paying Record Prices to Insure Nvidia and Oracle Debt",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPaFdmbnBGc0QwUjhfZ3hVTVZDX2hwM2ZFQUxHZTFHSC1BMzhaaUp2NnRpQk93enpydFliSTM5aEhZei1JcHVzamh2d0haX1RNLUlQVTllR0hUeEROaVdGYzYydlVTNENwemR0T2NaOVExR0swMFk1bUJkZkhHX1BjM21vc0xBUnlUNTF1U1I4MWRJNEpSY3YyWmo5WTI?oc=5",
+   "source": "Coinpaper"
+  },
+  {
+   "id": "9493b672159c8792",
+   "title": "Oracle, Meta, Nvidia CDS Hit Records as AI Hedging Jumps Sixfold",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNU0dxMzhkdllGVTYyRnZUZktSME9wdlhQZjRSZkVicjBzbWttZ0dna2lTZzRjT0h4cFJzeWJlU2FjamdmV25jLVVENFhrNGt6MVR3ZHdIYy1wTHhxVzhNZWg3dmdEZ2RrNDZzVVhmOUk4ODFUVGNhc0JGYmx0Sm4wcmk5eTc4TDhMWWNfbTBibV9QcE0?oc=5",
+   "source": "AI Weekly"
+  },
+  {
+   "id": "65337ae6ed10a3e2",
+   "title": "마이크로소프트, AI 공격 분석…추론 비용 30달러로 금융기관 25곳 표적",
+   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9ZMGJhRnN2NnJlU0pKNGktNDFqT0VrTFRjamgxTmNlYjE5S0VEeVU3VkxHMjdHRng1M2t0aVlqTndZeWNkNXo1UDhIWXN3bFNBZXIzSW5hbmk3NnM5ODlxNFJMRDZPTXhMVjdFbldfdDlWeVhDUnNId19R?oc=5",
+   "source": "로이슈"
+  },
+  {
+   "id": "e32b061629eee0c9",
+   "title": "AI 비서로 금융권 25곳 표적… MS “AI로 방어 속도·규모 높여야”",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE43WVpxaEQ2OFk1REdVdU12b2U2Rl9jUi1hS1FzQThSU0RCT1FNa0FMbGJUaGp1RkdUa3pwNTMzaklxRWxqNnN0dl9aeEJabldPX2c1YUZMZlJYR1ZLd2RnclpWTS0yR2FXdHc?oc=5",
+   "source": "천지일보"
+  },
+  {
+   "id": "7477ed9e5316a52b",
+   "title": "\"30달러면 금융기관 25곳 표적\"…AI 에이전트 악용한 사이버 공격 확산",
+   "url": "https://zdnet.co.kr/view/?no=20261228100808",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "f39c58477dc6801a",
+   "title": "마이크로소프트 “AI로 공격 비용 급락” 금융 호스트 25곳 표적 확인",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE10Q2FjaGJkRGpra2FuT183MUpFajlodk01WGxQbUxUVnJRb3lPVlRxZFl4c2p3eWRCQlRsV2xNU2VLYmZEUkRhZzRLN19fMHEyNEVOTkwzR3VLUDJJTkNF?oc=5",
+   "source": "헬로티"
+  },
+  {
+   "id": "5377121741aa553e",
+   "title": "AI 추론비 30달러로 금융기관 서버 25곳 겨냥…MS가 공개한 해킹의 실체",
+   "url": "https://news.google.com/rss/articles/CBMitwJBVV95cUxOZllZNUw2c2c0YzI2UVBOWWlJT2NsZ0JmNjRNbFRLUkdGR2g2SjBkblVSYmNheGx3eDVxcDkxUkIxSm1FNkRwLUV3d3dUNU9xLXFxRG5ORWtOODZsdVlyT0hUc0dtTi1HSlVobGxzWjZkR2R6cmx4R01fZGVMU1ZIaF9QS0Z1VW85cXhlUktEM2RTWEU5QllscmgtbFVlSi1RYjZpT3RwUXJ5b2piSG5EQ3FLZnN0dEJpazJ3UEpvUHptQ0daRUtjbU83T010TTNnUGxHM01yU3doMGxxQjJQVzZ0Vk1aMEJfYTljaVRIQWNzbXUzZFFicDVtQ0o5V1JWNGh1SDFKTDlfZ0VGbjJLWUs5emFRUGpjS1Z6OVp1YjVHZU80VHJNWGdobnVZQzJiN2RLUFJSTQ?oc=5",
+   "source": "테크42"
+  },
+  {
+   "id": "f6e420204047e01d",
+   "title": "마이크로소프트, “AI 에이전트에 사이버 공격 위임 추세… 30달러로 금융기관 25곳 표적”",
+   "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOUXFydHh3eGFLX0RMOF81SnJtUG1GbTZLUXVKSDZKQUU4ZDBwVUxYOUpETG1kUmsxRnNiSk1jeW5UdHRFWGFKYVpaamd6QVVtS1pIdng3RERJRkxIRUt4OWhzRVJ2bUZjblNrMGpidFBoSnJZNXROVzhBWW42SlAzXzdzbktwUlV2aEpRUG5B?oc=5",
+   "source": "캐드앤그래픽스"
+  },
+  {
+   "id": "6a6877e2221c1ac0",
+   "title": "AI에 의사결정 맡기는 사이버 공격자…MS, 공격 기록 분석하고 에이전틱 방어 제시",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5iU1dzWEROaWJ3akdrR0ZkM3RJeDlMWUM1NVViTXhTWVpVMUpRQkFZT01nYWlwdTJNQ2Z6SERvY1VnUFYyLUtjYmpGU0xTcGN3bEIzWE05V2RWNW11emYwcXJ5S0hKQkJBSjJqbA?oc=5",
+   "source": "뉴스탭"
+  },
+  {
+   "id": "53e41da030fa5d7a",
+   "title": "해커도 'AI 비서' 쓴다…30달러 비용으로 금융기관 25곳 표적",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5qVDJZcUE1aHVOU3J0MDlUZEZ5UXZlVWVxOFRYazRrdmdobFF1YURJMHlBWGdqM3ZSQ0RxNWxFLUl2X052cVRfRlJOczV0R09YS1F0d0lnMlFfZDTSAWBBVV95cUxQTEZBdEhqa2pObXVWZkdmOWxRX081SDdvWnJ6Vk11RHNKVE9IVFc5NXJmMk1hcENtdFM3NEJQNjBGVmt2LW5hYURGVmM2bFdFTk5HUzdPZXR5TURxR1N2aV8?oc=5",
+   "source": "연합뉴스"
+  }
+ ]
+}

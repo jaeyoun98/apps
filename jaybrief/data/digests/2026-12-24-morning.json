@@ -1,0 +1,100 @@
+{
+ "generated_at": "2026-12-23T18:44:30Z",
+ "date": "2026-12-24",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 장비 수출 규제 관련 지정학적 리스크와 AI 기술을 활용한 제조 효율화 및 신제품 개발 동향이 주요 이슈임.",
+   "stories": [
+    {
+     "headline": "ASML, 대중국 AI 칩 장비 수출 규제 법안에 반발하며 로비 강화",
+     "facts": [
+      "ASML이 미국 정부의 대중국 AI 칩 관련 장비 수출 및 서비스 제한 법안에 대응해 로비 활동을 계획 중임.",
+      "해당 법안은 NVIDIA 등 주요 AI 칩 기업의 중국 시장 접근을 제한하는 내용을 포함하고 있음."
+     ],
+     "interpretation": "미국의 대중국 반도체 제재가 장비 제조사까지 확대되면서 ASML의 매출 불확실성이 커지고 있음. 규제 강도에 따라 글로벌 반도체 공급망의 재편과 장비사들의 실적 변동성이 확대될 전망임.",
+     "affected_company_ids": [
+      "nvidia",
+      "asml"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국 정부의 대중국 반도체 수출 규제 법안의 최종 확정 내용 및 ASML의 로비 성과를 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "45b4fdb3a3cf813e"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트의 산업 현장 적용 확대와 생성형 AI의 법률·보안 분야 활용이 가속화되는 가운데, 관련 규제 및 보안 우려가 병행되고 있음.",
+   "stories": [
+    {
+     "headline": "포스코DX, 피지컬 AI 및 에이전틱 AI 전담 조직 신설",
+     "facts": [
+      "포스코DX가 사장 직속으로 AX사업센터와 피지컬AI사업추진센터를 신설함.",
+      "제철소 설비 자동 제어 등 피지컬 AI 솔루션을 내년부터 비철금속 및 조선업으로 확대 공급할 계획임."
+     ],
+     "interpretation": "산업 현장에서 AI가 단순 소프트웨어 업무를 넘어 물리적 설비를 제어하는 '피지컬 AI'로 진화하고 있음. 이는 제조 공정의 효율화와 원가 절감을 통해 관련 기업의 수익성 개선에 기여할 것으로 보임.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "피지컬 AI 솔루션의 타 산업군 공급 확대에 따른 실제 매출 기여도를 모니터링할 필요가 있음.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "187055d2125e08db"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "로앤컴퍼니, 앤트로픽 '클로드'와 연동한 법률 AI 서비스 출시",
+     "facts": [
+      "로앤컴퍼니가 앤트로픽의 생성형 AI '클로드'와 법률 AI '슈퍼로이어'를 연동하는 커넥터를 출시함.",
+      "국내 판례 552만 건을 기반으로 법률 쟁점 분석 및 검토 의견서 작성이 가능해짐."
+     ],
+     "interpretation": "생성형 AI 모델이 특정 산업 도메인 데이터와 결합하여 전문적인 의사결정을 지원하는 형태로 발전하고 있음. 법률 서비스의 생산성 향상과 함께 AI 모델의 신뢰성 확보가 시장 확대의 핵심이 될 것임.",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "법률 AI 서비스의 실제 업무 적용 사례 증가와 이에 따른 법적 책임 소재 논의를 지켜봐야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fbb9d8518a09d1ef"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "45b4fdb3a3cf813e",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "fbb9d8518a09d1ef",
+   "title": "클로드서 국내 판례 기반 답변…로앤컴퍼니 '슈퍼로이어' 연동",
+   "url": "https://www.etnews.com/20261223000497",
+   "source": "전자신문"
+  },
+  {
+   "id": "187055d2125e08db",
+   "title": "포스코DX, 피지컬 AI 전담조직 만든다",
+   "url": "https://www.hankyung.com/article/2026122387501",
+   "source": "한국경제 IT"
+  }
+ ]
+}

@@ -1,0 +1,142 @@
+{
+ "generated_at": "2026-12-21T01:24:09Z",
+ "date": "2026-12-21",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "미국 상원의 대중국 반도체 수출통제 강화 법안 통과로 인해 엔비디아를 비롯한 주요 반도체 기업 및 공급망 전반의 불확실성이 확대되었습니다.",
+   "stories": [
+    {
+     "headline": "美 상원, 대중 AI 반도체 수출통제 강화 법안 통과",
+     "facts": [
+      "미국 상원이 AI 반도체 수출에 직접 개입하고 칩 이동 경로를 추적하는 '수출통제 현대화법'을 만장일치로 통과시킴",
+      "ASML의 DUV 장비 및 HBM용 TC본더까지 통제 대상에 명시",
+      "중국 내 생산시설을 운영하는 삼성전자와 SK하이닉스에도 잠재적 영향 발생"
+     ],
+     "interpretation": "미 의회의 초당적 입법은 AI 반도체의 대중국 우회 수출을 원천 차단하려는 의도로, 엔비디아의 대중국 매출 타격 및 글로벌 반도체 공급망의 규제 준수 비용 증가가 예상됩니다.",
+     "affected_company_ids": [
+      "nvidia",
+      "asml",
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국 하원의 법안 처리 여부와 구체적인 시행 세칙 및 동맹국 대상 적용 범위 확인이 필요합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a51c66f8cfca35be",
+      "3fb4a95802dc768e",
+      "5cdbb2c02a96ecac",
+      "ebf8b09433268ba5",
+      "ec3d823e9c218aa7",
+      "f35096146dad3e1a"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 기술의 산업 현장 적용이 가속화되는 가운데, 보안 및 윤리적 책임에 대한 기업들의 대응과 전략적 협력이 강조되고 있습니다.",
+   "stories": [
+    {
+     "headline": "마이크로소프트 CEO, AI 보안 체계 재설계 강조",
+     "facts": [
+      "사티아 나델라 MS CEO가 AI 발전으로 인한 보안 균형 붕괴를 경고",
+      "기존 보안체계를 근본적으로 재설계하고 방어자가 구조적 우위를 확보해야 한다고 주장"
+     ],
+     "interpretation": "AI 기반 사이버 공격의 고도화로 인해 기업들의 보안 비용 증가가 불가피하며, 이는 보안 소프트웨어 및 인프라 설계 방식의 근본적인 변화를 요구하는 신호입니다.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "마이크로소프트의 향후 보안 솔루션 업데이트 및 AI 방어체계 관련 구체적인 기술 로드맵 확인이 필요합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f9f57d7cf758ab03"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "KT-연세의료원, 의료 AI 에이전트 시범 도입",
+     "facts": [
+      "KT와 연세의료원이 의료 데이터 표준화 및 'AI 레디 플랫폼' 구축",
+      "내년 상반기 의료 AI 에이전트 시범 도입 예정"
+     ],
+     "interpretation": "의료 데이터의 표준화는 AI 서비스의 신뢰성을 높이는 필수 과정으로, 통신사(KT)가 B2B AI 시장에서 의료 분야를 핵심 타겟으로 삼고 있음을 보여줍니다.",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "시범 도입 이후 실제 의료 현장에서의 데이터 처리 효율성 및 보안 안정성 성과를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "332c79b64c4002d8"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "a51c66f8cfca35be",
+   "title": "美상원, 中반도체 장비 수출통제 강화…HBM용 TC본더까지 명시",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67109",
+   "source": "디일렉"
+  },
+  {
+   "id": "3fb4a95802dc768e",
+   "title": "US Senate passes chip export control package, putting Nvidia's foreign sales and allied toolmakers in the frame",
+   "url": "https://www.digitimes.com/news/a20261221VL202/nvidia-sales-chips-equipment.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "5cdbb2c02a96ecac",
+   "title": "美 상원, NDAA 부결 속 '반도체 수출통제 패키지' 만장일치 단독 통과",
+   "url": "https://www.etnews.com/20261221000003",
+   "source": "전자신문"
+  },
+  {
+   "id": "ebf8b09433268ba5",
+   "title": "美 상원, 대중 AI 반도체 수출통제 강화…韓도 영향권",
+   "url": "https://www.etnews.com/20261221000002",
+   "source": "전자신문"
+  },
+  {
+   "id": "ec3d823e9c218aa7",
+   "title": "Senate approves AI chip export control bills amid Nvidia scandal, sends to House",
+   "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "332c79b64c4002d8",
+   "title": "KT, 연세의료원과 내년 상반기 의료 AI 에이전트 시범 도입",
+   "url": "https://zdnet.co.kr/view/?no=20261221094706",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "f9f57d7cf758ab03",
+   "title": "사티아 나델라 MS CEO \"AI 발전에 보안 균형 붕괴…방어체계 근본부터 바꿔야\"",
+   "url": "https://zdnet.co.kr/view/?no=20261221085323",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "f35096146dad3e1a",
+   "title": "US Senate passes new chip export controls",
+   "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+   "source": "TechCrunch"
+  }
+ ]
+}

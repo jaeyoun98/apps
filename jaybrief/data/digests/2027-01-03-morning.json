@@ -1,0 +1,236 @@
+{
+ "generated_at": "2027-01-02T17:57:48Z",
+ "date": "2027-01-03",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "메모리 반도체 업계는 2027년 신년을 맞아 기술 경쟁 심화에 따른 위기감을 공유하며, HBM 등 차세대 제품 주도권 확보와 공급망 안정화에 집중하고 있습니다. 지정학적 리스크와 수출 규제 강화가 지속되는 가운데, 국내 주요 기업들은 자사주 매입 등 주주 가치 제고와 생산 인프라 확충을 병행하고 있습니다.",
+   "stories": [
+    {
+     "headline": "SK하이닉스·삼성전자, HBM4E 등 차세대 메모리 주도권 경쟁 가속화",
+     "facts": [
+      "SK하이닉스 곽노정 대표는 신년사에서 기술 경쟁 심화에 따른 위기 대응과 본원적 경쟁력 강화를 주문함",
+      "SK하이닉스는 HBM4E 조기 양산을 목표로 삼성전자와 주도권 경쟁을 벌이고 있음",
+      "삼성전자와 SK하이닉스는 대규모 자사주 매입을 통해 주가 방어 및 기업 가치 제고를 시도함"
+     ],
+     "interpretation": "메모리 시장의 기술 격차가 좁혀짐에 따라 HBM 등 고부가가치 제품의 양산 시점이 기업의 실적과 시장 점유율을 결정하는 핵심 변수가 됨. 자사주 매입은 외국인 매도세에 대응하는 강력한 수급 방어 기제로 작용하고 있음.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "HBM4E 양산 일정 및 주요 고객사 공급 계약 체결 여부 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d1a571271c0c938b",
+      "1586311fb99c4dff",
+      "b3ebd575261eb353",
+      "7b6c71ae4a7de2af",
+      "b06d031b4a71e1d9"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "미국 대중국 AI 반도체 수출 규제 강화 및 영향",
+     "facts": [
+      "미국의 대중국 고성능 AI 반도체 수출 제한 조치가 공식 발효됨",
+      "엔비디아의 수출 전략이 시험대에 올랐으며, 일부 데이터센터 GPU 매물 증가 현상이 보고됨",
+      "중동 정세 불안과 맞물려 글로벌 공급망 및 기술 수출 통제에 대한 불확실성이 증대됨"
+     ],
+     "interpretation": "수출 규제는 엔비디아의 중국 매출 비중과 직결된 리스크이며, 규제 강화는 글로벌 AI 인프라 투자 속도에 영향을 줄 수 있음. 다만, 규제 회피를 위한 우회 경로 차단이 강화되면서 기업들의 대응 비용이 증가할 전망.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "엔비디아의 중국향 대체 제품 전략 및 규제 준수 관련 추가 가이드라인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "41ddf684a07e20a2",
+      "c8b7b1197cae83e4",
+      "5fbf5cfe541c5556",
+      "893d0353dc4f2dae",
+      "62de5d5c1ecd9c8a"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 모델의 데이터 프라이버시 이슈와 보안 사고가 잇따르며 기업들의 AI 도입 및 운영에 대한 신뢰성 검증이 중요해지고 있습니다. 또한, AI 모델 간의 경쟁과 규제 환경 변화가 소프트웨어 기업들의 시장 지위와 법적 리스크에 직접적인 영향을 미치고 있습니다.",
+   "stories": [
+    {
+     "headline": "Anthropic, 사용자 데이터 외부 유출 논란 및 법적 리스크 직면",
+     "facts": [
+      "Anthropic이 Claude 사용자 대화 제목 및 데이터를 외부 업체에 2년 이상 무단 공유한 사실이 드러남",
+      "해당 사건으로 인해 Anthropic은 다수의 소송에 직면하며 법적·평판 리스크가 확대됨",
+      "뉴욕주 AI 법 등 규제 당국의 감시가 강화되는 추세임"
+     ],
+     "interpretation": "데이터 프라이버시 위반은 AI 기업의 신뢰도에 치명적이며, 이는 기업 고객 확보 및 향후 상장/투자 유치 과정에서 부정적인 변수로 작용할 것임. 특히 보안을 중시하는 기업 시장 진입에 걸림돌이 될 수 있음.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "추가적인 법적 제재 여부 및 Anthropic의 보안 강화 조치 발표",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f3e98ea3c2ca7bf1",
+      "57d0f3b756d033a3",
+      "2b71e0be374ed58e",
+      "07f114e70b454ad9",
+      "d5d54aede00429b3"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "중동 정세 불안에 따른 사이버 보안 위협 고조",
+     "facts": [
+      "미국과 이스라엘의 이란 군사작전 재개로 국가 핵심 인프라 대상 사이버 공격 우려 증대",
+      "이스라엘 국가사이버국은 AI를 활용한 고도화된 해킹 공격 가능성을 경고함",
+      "국내에서도 대학 및 공공기관의 개인정보 유출 사고가 잇따르며 보안 강화 필요성 대두"
+     ],
+     "interpretation": "지정학적 갈등이 사이버전으로 확산됨에 따라 보안 소프트웨어 및 인프라 보호 솔루션에 대한 수요가 증가할 것으로 예상됨. 다만, 공공 및 교육기관의 보안 취약성은 사회적 비용을 증가시키는 요인임.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "immediate",
+     "confidence": "medium",
+     "watch_next": "주요 인프라 대상 실제 사이버 공격 발생 여부 및 정부의 보안 예산 증액 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "202ff2990cf482e8",
+      "5994301c3a8d3fb3",
+      "95d21e32dcdd126c",
+      "ad2a56ebc1b562de"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "d1a571271c0c938b",
+   "title": "곽노정 SK하이닉스 대표 \"현실 직시하고 긴장의 끈 조여야\"",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67658",
+   "source": "디일렉"
+  },
+  {
+   "id": "c8b7b1197cae83e4",
+   "title": "Southeast Asian data centers being sold at up to 50% discount due to uncertainty of AI chip supply — analyst claims unusually large sell-off of Nvidia GPUs, including B300-class chips",
+   "url": "https://news.google.com/rss/articles/CBMi4AJBVV95cUxNdDFRUHBab1JFeTRYNDJQTDdOU3A3c3R1ZkREbDJZaUdtcFY5Z0FpM2pxU0UwNFMxS0h4ZTdLSWZuLUNHZXhDYW5uRXZyOHNMbktQMGZuZ1FIUDhCdzBkN3NnbkFzZ2twMkFBajlfeC1LTUdnaExocFhubzB4YzREMURUNFhWLW1WdjZOTTRGY0ItSG54V1pYREU4WEQtYkxhTDRmV0NxaUN5WjZKV281SWdKaTRjNkhrVXFmQ2xCY0FJMlVIQ2lNZ3Bab0VGZHFjX3dBMmpsYlBFRzRpUG5oejhtT2llRnJrWGxob0ZBSUJZQ1hNV0xQVUNWZHI4TzkzS3NrdGNUcktZSUgtU2pHWVF6RzNGVjhoeFE1RHhrdXBaQW1DVEQ4cFluNWE4UU90emZGY254LWhLajFaQWxhVXJaUTU1TjhhejZJaE9ZX3I1Zm1fMk1YQXM3QWRtZk5p?oc=5",
+   "source": "Tom's Hardware"
+  },
+  {
+   "id": "5fbf5cfe541c5556",
+   "title": "US law restricting hi-tech chip exports goes into effect",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOYUFFblgzajJWREUwTWJHVVRnV1VyN212RXotRUFNUDY5bGFJV1NrZ2IyR3c0VGIzZjAtbG9YTXRKOGZsaV9aR09BbG83cEpvcV96U0l4N1F2TjhLdDBrT0VwWjIwT1J2aksxeTBJVlVaQTMySWV1VlFZWjFLQXFVNjhEZjVRUndVWlV1cXBMSklsaE0yRjFTdHF4X1RSdmRFblpNa29tWTkxM2ZKTjg3U3JNYXQ3UFpTUEN3ZXpYMmQzSE9lOXVxWkpGZkpWYmU5LVd2MjN30gHbAUFVX3lxTE8yWUpTVnZaQUFGOGhfbUx2eXZjR0I4TzdjT3cxa3Jxb2tyeE0xTzYwbHd6Q2xqaHpCMWt0Z042UlNDQVduZXZwTTZBbmRJbm5LdmlCSVlaYUE1Y19mU3VMYUNFbHBiMFAta0pWZExieWRTTlMwcVlKRTEtR0Q1YWloUFBveUdzQ2JPY1VTc19qcVo0akhlOXdJbGVWdXVRMTY5bjJQSWZqaTJTV1h1X3JZME12RnZIWklQSlBfeV9BZ1RJNlNlOUcwcDNWTThLaERObHBQUTM1VHZpSQ?oc=5",
+   "source": "The Economic Times"
+  },
+  {
+   "id": "1586311fb99c4dff",
+   "title": "[비즈토크] SK하이닉스, HBM4E 조기 양산 승부수…삼성전자와 주도권 경쟁 - 경제 | 기사",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4tZXh5Q2o4WmhINzRvaXp2TXBvN0VJekVjdzVoX1NxYnNLUnRwYUV0YlhaaXdxWGJBVHhBM3E5SWtHS3VVbzk2b3hsQ1hJcTUzZnFvckd0b201dw?oc=5",
+   "source": "더팩트"
+  },
+  {
+   "id": "41ddf684a07e20a2",
+   "title": "美, 중국 AI 반도체 봉쇄 강화…엔비디아 수출 전략 시험대",
+   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA4S3pGNURTcXozMXV5ZDh4RWVMMmFsdlFXTGY5bGE1RUhuU1VfRElPZzBadC1zWXVRQ1VyVUo5TWF2NXlFbTJ1d0g5MzNaMFJjb3JBd193dGxDSGFfaHhVLUFSajRBbkE?oc=5",
+   "source": "제민일보"
+  },
+  {
+   "id": "62de5d5c1ecd9c8a",
+   "title": "Is Now a Good Time to Buy Nvidia Stock? NVDA Slides to $134.85 as Iran Strikes and China Chip Ban Hit 2027",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1yeWREc01waDhidTVoTmlrYU10LWNhX2xjREZTdjN5YlZYbDlpYS1XS0ZkOFY5UFNyb2lsXzltN2ZFSnpraWgzamRrMmlCcTBtNzRXMEJPTzFkRnhWbU9UbXhXRjZtd3lrNzJpQTJmc1ZGcDMxMVZFbm5EMUp6b1k?oc=5",
+   "source": "International Business Times Australia"
+  },
+  {
+   "id": "7b6c71ae4a7de2af",
+   "title": "[2027 신년사] 곽노정 SK하이닉스 사장 “거안사위·초신불망 정신으로 AI보다 빠르게 변해야”",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1XVDRtQXBNSUZINnl2a0h0bHRLX2txWDRHbUlOd2NuLTZnRzhWcTZWRzNEY0IyQk02bmh3M01weWV1bXVPNmdpN005ZWtfOVZiRl82U3dMVFdTM0hVak4xZGcxcHJhRVFueGlQUlBR?oc=5",
+   "source": "S저널"
+  },
+  {
+   "id": "893d0353dc4f2dae",
+   "title": "AI Chip Curbs on China Become Law, Starting 60-Day Clock on Cloud Access",
+   "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQR3ZhY1hzTzYxN2dVYUlROWVxZ3ZsT2poNHIySHR2d0FEYU9RajZ0Z0h0MGFfVlhjU19yMDllalJrOHJVc2hGWUtFWWVqMU90YU52R1duOW1mQkhRVHR2T2lzeUtyVGpXQkczQUdNRWd0X3RsV1NTVnRQcjVFM0xnb1Mwdk5tMVNMZEVjM1ZRNktwVDF0TjI5ZkwwYjhRWUgyTUc3ZWNOb21Qa2s4Z3RZ?oc=5",
+   "source": "The Defense Post"
+  },
+  {
+   "id": "b3ebd575261eb353",
+   "title": "외국인 '232조' 매도 폭탄 버티다 무너진 코스피…새해 증시 버팀목 될 큰손은?",
+   "url": "https://www.etnews.com/20270102000041",
+   "source": "전자신문"
+  },
+  {
+   "id": "b06d031b4a71e1d9",
+   "title": "[신년사]곽노정 SK하이닉스 사장 \"고객 맞춤형 통합 AI 메모리 역량 강화\"",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE41NHVaN0dnelRLRDhWZy1hWUpMVFhOR18zYktZTGZwYVltUUpRTi1aOWRTZzJCWUdfX2c4al9YTVY5YmxoN2owdWJ4Zi03WFMxNFYxV2R1UmFiVF9ZZ0tZWXB2bjFTaGVa?oc=5",
+   "source": "현대경제신문"
+  },
+  {
+   "id": "f3e98ea3c2ca7bf1",
+   "title": "Anthropic Admits Sharing Claude Users' Chat Titles With an Outside Company for Over Two Years",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQ3c3aUFUOEZhNW5DazN6NGpQMjJhVk4yM1VsLU5EcTRYZ2g0cGxIdnZPTUw0MDdWWi1JeVBPVHpVVllIVllpMF9DZHp0Y1ZwX0t5d2V0X1Z4elpaMXU1TTFlckRsNUhsRXZCUXQwdFhWUFNkZkVHcHdtbkRpZFd4eS1n?oc=5",
+   "source": "www.techtimes.co.uk"
+  },
+  {
+   "id": "57d0f3b756d033a3",
+   "title": "Anthropic says it ‘unintentionally’ sent some Claude user data to a fraud detection vendor",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNRW45X3F3YXRmbDJCYnU5LWgtdXkyUkRrRU5lNmZEdzZqR0tFSVdsdURyenhuMS1tdngta3dnZ0Q1c0VoNHYzVkNUNGNLa2p6YVZvREQwcXFjUmd1LUZHY1Y5c3E5SFgtcjRucFU1dWxCNlpmUER2SkN2T25LZEV2TlByVEh0dGh6RGxuclNsdzVzMG9nRGVFWnJaV3FkeUtYd1VJUTNWUkdaMksz?oc=5",
+   "source": "eGamers.io"
+  },
+  {
+   "id": "2b71e0be374ed58e",
+   "title": "Anthropic issues apology after Claude chat and location leak to outsider: ‘Shouldn’t have sent it’",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQTHlROW8tajA4Y1h6WU02bWtjMHJ2UDNpNmhXbjMwNEY1clNqR0k2dE03YXc2T1YxM1U5OTU5STJpaHl3dHkxM3VDTFRrQ285U2QxTVRQNTVDM0pSdzFqNFF5WkVJVi03Tl95V2JYcjN2bnJ6V29qUVp5Qk85UmlRWjlvQndBOWJyYl9ETGNUcm1ab1E2dXRqR3FhWUV2dkRMMS1SeEh1ZWZoTjF0V2RZZGVHQTJ1bDBZUjhHbHVTN2RYbFUtRzVnOEZrY0ktT0s5OTZFcHl4RzhtVHlJd1lPb1V0VHI2VjhkLWRv0gHwAUFVX3lxTE5qVHAtb2VFNXMxelBXVHQ3YnEyS0I2WERJS2NOdXZkRkc5WWFYbTVtQUV4cTdCSjFVV1ZDYXMyZ0hzb2JfemR2NmV5bENObkRDSHFqV0thc0lHX2s0VDJWTVlJNXRWV2pST2lIWVBfYzlDVUJuNmR3b014WXN4N2ZyN2hMcWJGc2szdnVIZGRuQ190Sm5WUUxwd1dhUlkyYjg1UzZOZFNTSTczazItM1NGS0Jqcl8xbllHUERtVmp3OG9jUWN4cGhQamp6RFlsRVF6a3FzMU9yaXByT2ZoX1ptamxGN2FtRUJNd2J0aUlsZA?oc=5",
+   "source": "Livemint"
+  },
+  {
+   "id": "07f114e70b454ad9",
+   "title": "Claude chat titles sent to Sift for over 2 years",
+   "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE05ZldfcFZHeEJpR3dXTlFNRHJuem4wQ3BLNGpBYTM5WUcwQTJoRTJQcC1mLVJLRXFLZGxMSl9wMVFERFV6azhWN3FzTE1aRmoxNV8xYXpJNVhtU0JFdlYxS1c1YnRKeGVtNlE?oc=5",
+   "source": "DNE Africa"
+  },
+  {
+   "id": "202ff2990cf482e8",
+   "title": "美-이란 전쟁에 사이버 긴장 고조…핵심 인프라 비상경계",
+   "url": "https://www.etnews.com/20270102000045",
+   "source": "전자신문"
+  },
+  {
+   "id": "95d21e32dcdd126c",
+   "title": "[단독] 랩지노믹스 뚫렸다…환자 주민번호·검사정보 줄줄이 유출",
+   "url": "https://www.hankyung.com/article/202701026162i",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "5994301c3a8d3fb3",
+   "title": "'정보보호 명문' 고려대마저…해킹에 주민번호·계좌번호 유출",
+   "url": "https://zdnet.co.kr/view/?no=20270102224419",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "ad2a56ebc1b562de",
+   "title": "국가안보실, 중동 상황 관련 '긴급 NSC 실무조정회의' 개최",
+   "url": "https://www.etnews.com/20270102000043",
+   "source": "전자신문"
+  },
+  {
+   "id": "d5d54aede00429b3",
+   "title": "2 lawsuits in 1 week: Anthropic sued over Claude data sent to third party for 2.5 yrs",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPdElQS2JsQVEzcDd3a1E5OVc3TURBUHowQWRLVERUNDBtMXJOMWZ4WDZycEw0RW1xUnZybUE2UkxIV2lwMC1VX1BDcnpPX2Vrd0JaUVY0WTZuSzhBdElMcUJScW1YUzl2VGQwZHR1bjJ6OXBjM2xCbFV3LXByMHJsMDg1eGdWNnJRX2pOWk1jaHJiVE0ydHZtc2pwbGltUE1pUzFpTEJjWEE2VHdKbGRBRGM0N2pTZE9qekhKclh4VHRTT2N5U2VfWmVrNVV5WmtEZHRYcGJkQ2p1NW5UUGtZcjBiLWPSAeoBQVVfeXFMTUY5Z3RGQ1hhUmpqdWE2dmQ5TEctakM5NnVaSklNaHpTbkk1eWowVjVrNVdWVVFDX3o0SGNud3JmaEdHWHpoSXU5bWJxUHhtM1FvLUlTOTk2dS03TmNVNzlXdFhFNzRLVHludHFDLVZWcTc1dXZybG5LdU53eS1uNU9yN0ZLOVhFMVFGNE83TnFpRHBRNGZNNURsbWpiQllXcHJnX3BiemU5SFlVTVg5bERxa0J2U2plUlNPSTdXRE42X3FjMTdqSEZ1aE1QdXRjaGdueDZvS1VFdkktaG4tS2Y0aWphNVZsVnZn?oc=5",
+   "source": "India Today"
+  }
+ ]
+}

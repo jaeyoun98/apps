@@ -1,0 +1,174 @@
+{
+ "generated_at": "2026-12-16T09:54:31Z",
+ "date": "2026-12-16",
+ "edition": "evening",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 서버향 메모리 수요의 질적 변화와 미중 정상회담 이후의 반도체 공급망 불확실성, 그리고 주요 파운드리 업체의 미국 투자 확대가 핵심 이슈입니다.",
+   "stories": [
+    {
+     "headline": "삼성전자, LPDDR6 서버용 메모리 전환 가속화",
+     "facts": [
+      "삼성전자는 모바일 기기보다 AI 서버 시장에서 LPDDR6 전환이 더 빠를 것으로 전망함",
+      "모바일 제조사들의 LPDDR6 채택 부담이 상대적으로 높은 상황임"
+     ],
+     "interpretation": "AI 서버의 고성능 요구사항이 모바일보다 앞서며, 고대역폭·저전력 메모리 시장의 주도권 확보를 위한 기술적 차별화가 중요해짐",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "서버용 LPDDR6의 실제 채택률 및 주요 고객사 공급 계약 규모 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "17812c2388348bf6"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "옴디아, 2028년 D램 가격 하락 전환 전망",
+     "facts": [
+      "옴디아는 2028년부터 범용 D램 공급이 수요를 추월할 것으로 분석함",
+      "AI 인프라 투자 증가세 둔화와 메모리 생산량 증가가 원인"
+     ],
+     "interpretation": "현재의 메모리 공급 부족 현상이 장기화될 것이라는 삼성전자·SK하이닉스의 기존 전망과 시장조사기관 간 시각차가 존재함",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "AI 데이터센터 투자 지속 여부 및 메모리 업체의 설비투자(CAPEX) 조정 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "85eb62e5e6a04e2e"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "TSMC, 텍사스에 30.5조원 규모 신규 공장 건설",
+     "facts": [
+      "TSMC가 미국 텍사스주 브래저스 카운티에 226억 달러(약 30조 5천억원) 규모의 신규 공장 건설 계획을 발표함"
+     ],
+     "interpretation": "미국 내 생산 거점 확대를 통해 지정학적 리스크를 완화하고 북미 고객사와의 밀착 대응을 강화하려는 전략",
+     "affected_company_ids": [
+      "tsmc"
+     ],
+     "event_type": "supply_chain",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국 정부의 보조금 지원 규모 및 현지 인력 수급 상황",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "972e55ddd4aed2f0",
+      "4486c7b0ad33ee6f"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "개인용 AI 에이전트 시장이 PC 조작 기능 중심으로 급격히 확장되고 있으며, 빅테크 간의 주도권 경쟁이 치열합니다.",
+   "stories": [
+    {
+     "headline": "빅테크, PC 직접 조작하는 AI 에이전트 경쟁 격화",
+     "facts": [
+      "구글은 맥용 제미나이 '컴퓨터 유즈' 기능을 한국 등 4개국에 무료 제공함",
+      "메타는 윈도우용 AI 에이전트 '뮤즈' 앱을 출시함"
+     ],
+     "interpretation": "AI가 단순 텍스트 생성을 넘어 사용자 대신 소프트웨어를 직접 제어하는 '에이전틱 AI'로 진화하며 플랫폼 생태계 장악력을 높이고 있음",
+     "affected_company_ids": [
+      "alphabet",
+      "microsoft",
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "사용자들의 실제 업무 생산성 향상 데이터 및 보안 우려에 대한 대응책",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1b2d4af72eb91236",
+      "8b06a675c7132741"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "오픈AI, 스타게이트 1호 데이터센터 조기 완공",
+     "facts": [
+      "오픈AI와 오라클 등이 추진하는 '스타게이트' 프로젝트의 첫 데이터센터가 조기 완공됨",
+      "해당 시설에 엔비디아 GPU 45만 5천개가 설치됨"
+     ],
+     "interpretation": "AI 인프라 구축 속도가 예상보다 빠르며, 이는 엔비디아 GPU 수요의 강력한 지지선 역할을 할 것으로 보임",
+     "affected_company_ids": [
+      "nvidia",
+      "oracle"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "향후 스타게이트 프로젝트의 추가 데이터센터 구축 일정 및 투자 규모",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "7335c293d5b5c75a"
+     ],
+     "importance": 3
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "17812c2388348bf6",
+   "title": "삼성 차세대 저전력 D램, 스마트폰보다 AI 서버서 전환 빠를 듯",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66933",
+   "source": "디일렉"
+  },
+  {
+   "id": "85eb62e5e6a04e2e",
+   "title": "옴디아 \"D램 가격 2028년부터 하락...공급이 수요 추월\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218518",
+   "source": "AI타임스"
+  },
+  {
+   "id": "972e55ddd4aed2f0",
+   "title": "TSMC, 텍사스에 공장 건설…30.5조원 투자",
+   "url": "https://www.etnews.com/20261216000420",
+   "source": "전자신문"
+  },
+  {
+   "id": "4486c7b0ad33ee6f",
+   "title": "TSMC expands US investment; minister says sub-1.6nm chips to stay in Taiwan through 2030",
+   "url": "https://www.digitimes.com/news/a20261216PD237/tsmc-texas-investment-taiwan-chips.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "7335c293d5b5c75a",
+   "title": "오픈AI '스타게이트' 1호 데이터센터 조기 완공...GPU 45만개 규모",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218512",
+   "source": "AI타임스"
+  },
+  {
+   "id": "1b2d4af72eb91236",
+   "title": "구글, 맥용 제미나이 '컴퓨터 유즈' 무료 제공...한국도 포함",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218505",
+   "source": "AI타임스"
+  },
+  {
+   "id": "8b06a675c7132741",
+   "title": "메타, 개인용 AI 에이전트 '뮤즈' 윈도우 앱 출시...PC 직접 조작",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218506",
+   "source": "AI타임스"
+  }
+ ]
+}

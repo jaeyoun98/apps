@@ -1,0 +1,165 @@
+{
+ "generated_at": "2027-01-01T02:57:20Z",
+ "date": "2027-01-01",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 인프라 확장에 따른 반도체 수요가 지속되는 가운데, 클라우드 중심에서 피지컬 AI 및 엣지 컴퓨팅으로의 기술 패권 경쟁이 심화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "엔비디아 AI 칩 연산량 점유율 63%…구글 TPU 25%로 추격",
+     "facts": [
+      "에포크 AI(Epoch AI) 자료에 따르면 엔비디아의 신규 AI 칩 연산 능력 공급 점유율은 63%를 기록함",
+      "구글은 자체 개발한 텐서처리장치(TPU)를 앞세워 25%의 점유율로 엔비디아를 추격 중임"
+     ],
+     "interpretation": "엔비디아가 AI 반도체 시장을 압도하고 있으나, 구글 등 빅테크의 자체 칩(ASIC) 개발이 엔비디아의 시장 지배력을 점진적으로 위협하는 구조적 경쟁이 심화되고 있음",
+     "affected_company_ids": [
+      "nvidia",
+      "amd",
+      "alphabet",
+      "amazon"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "구글 및 아마존의 자체 AI 칩 도입 확대가 엔비디아의 데이터센터 매출 성장률에 미치는 영향 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "afa637716d5a2b50"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "SK하이닉스, 용인반도체클러스터 공업용수 공급 개시",
+     "facts": [
+      "용인반도체클러스터 1·2기 생산시설(팹)을 위한 공업용수 공급 시설이 본격 가동됨",
+      "하루 최대 26만 5000톤의 공업용수가 공급될 예정임"
+     ],
+     "interpretation": "대규모 생산 시설 가동을 위한 인프라 구축이 차질 없이 진행되고 있음을 의미하며, 향후 메모리 반도체 생산 능력 확대를 위한 핵심 기반이 마련됨",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "용인 클러스터 내 팹 건설 공정률 및 장비 반입 시점",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "00391d1aa5f7deba"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "미 FCC, 엔비디아 투자 스타클라우드 우주 데이터센터 승인",
+     "facts": [
+      "미국 연방통신위원회(FCC)가 스타클라우드의 위성 8만 8000개 배치 및 운영 계획을 승인함",
+      "엔비디아가 스타클라우드에 투자한 바 있음"
+     ],
+     "interpretation": "우주 공간을 활용한 데이터센터 구축은 차세대 AI 인프라의 확장 가능성을 보여주며, 엔비디아의 AI 하드웨어 생태계가 우주 산업으로까지 확장될 수 있는 전략적 투자 사례임",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "우주 데이터센터의 실제 구축 속도 및 관련 기술 표준화 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "939866594cbd909e"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트의 확산과 함께 보안 취약성 및 데이터 통제권 문제가 핵심 리스크로 부상하고 있으며, 기업들은 AI 거버넌스 체계 마련에 집중하고 있습니다.",
+   "stories": [
+    {
+     "headline": "MS AI CEO, 2027년 국가 핵심 기반시설 해킹 및 AI 통제 상실 경고",
+     "facts": [
+      "무스타파 술레이만 MS AI CEO가 올해 대규모 사이버 공격 및 AI 통제력 상실 사고 발생 가능성을 언급함",
+      "AI로 인한 공격 비용 하락과 기술 확산이 기존 방어체계의 한계를 초래할 것으로 전망함"
+     ],
+     "interpretation": "AI 기술의 고도화가 보안 위협의 지능화와 대규모화를 가속화하고 있으며, 이는 기업 및 국가 차원의 AI 거버넌스 및 보안 투자 확대로 이어질 것임",
+     "affected_company_ids": [
+      "microsoft"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "주요 기업들의 AI 보안 관련 예산 증액 및 보안 솔루션 도입 추이",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "15603d685f3c5b8b"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AI 에이전트 보안 강화 위한 금융권 데이터 표준화 착수",
+     "facts": [
+      "한국신용정보원이 AI 에이전트의 금융거래 판단 근거를 기록하고 검증하기 위한 데이터 표준화에 착수함",
+      "금융위원회는 일반 AI 에이전트와 금융 에이전트를 분리하는 결제 표준을 가동함"
+     ],
+     "interpretation": "AI 에이전트의 금융 서비스 도입에 따른 책임 소재 규명과 소비자 보호를 위해 금융권이 선제적인 보안 가이드라인을 수립하고 있으며, 이는 AI 금융 서비스의 신뢰성 확보를 위한 필수 과정임",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "금융권 AI 에이전트 보안 표준안의 실제 적용 효과 및 업계 준수 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "eeace0687a6ba444",
+      "ec44dbd50275bb46"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "939866594cbd909e",
+   "title": "미 FCC, 스타클라우드의 우주 데이터센터 위성 8만8000개 승인",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219092",
+   "source": "AI타임스"
+  },
+  {
+   "id": "afa637716d5a2b50",
+   "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+   "source": "AI타임스"
+  },
+  {
+   "id": "00391d1aa5f7deba",
+   "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+   "url": "https://www.etnews.com/20270101000055",
+   "source": "전자신문"
+  },
+  {
+   "id": "eeace0687a6ba444",
+   "title": "AI 에이전트 '블랙박스' 연다…신정원, 판단 근거 데이터 표준화 착수",
+   "url": "https://zdnet.co.kr/view/?no=20270101080344",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "15603d685f3c5b8b",
+   "title": "MS AI CEO “올해 국가 핵심 기반시설 해킹·AI 통제 상실 사고 발생할 것”",
+   "url": "https://www.etnews.com/20270101000036",
+   "source": "전자신문"
+  },
+  {
+   "id": "ec44dbd50275bb46",
+   "title": "챗GPT에 카드번호 못 넘긴다…일반·금융에이전트 분리한 결제 표준 가동",
+   "url": "https://zdnet.co.kr/view/?no=20270101073504",
+   "source": "ZDNet Korea"
+  }
+ ]
+}

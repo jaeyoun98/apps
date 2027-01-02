@@ -1,0 +1,257 @@
+{
+ "generated_at": "2026-12-18T01:35:59Z",
+ "date": "2026-12-18",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 인프라 수요와 메모리 시장의 가격 강세가 지속되는 가운데, 미국 정부의 대중국 반도체 수출 통제 강화와 엔비디아 관련 규제 리스크가 주요 변수로 부상하고 있습니다.",
+   "stories": [
+    {
+     "headline": "마이크론, AI 수요 기반 실적 호조에도 소비자 수요 둔화 경고",
+     "facts": [
+      "마이크론의 회계연도 1분기 매출이 전년 대비 4배 이상 증가함",
+      "AI 수요에 따른 메모리 가격 상승이 실적을 견인했으나 소비자 수요 및 NAND 주문은 약화됨",
+      "마이크론은 미국 뉴욕주에 250억 달러 규모의 HBM 패키징 시설 투자를 발표함"
+     ],
+     "interpretation": "AI향 고부가가치 제품은 견조하나 범용 메모리 시장의 수요 회복 지연이 확인됨. HBM 패키징 역량 강화는 장기적 공급 경쟁력 확보에 긍정적이나, 단기적으로는 소비자 시장의 부진이 주가 변동성을 높일 수 있음.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "earnings",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "소비자용 메모리 재고 조정 속도와 HBM 시장 점유율 변화를 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "fcbfe9591fde84cb",
+      "ec0892b1e7ad6402",
+      "6c1caf2c41e2d3d5",
+      "f4371844e97f2583"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "미 상무부, 대중국 반도체 수출 통제 및 '킬 스위치' 도입 검토",
+     "facts": [
+      "하워드 러트닉 상무장관이 대중국 수출 반도체에 대한 소프트웨어 기반 '킬 스위치' 도입을 시사함",
+      "미 의회는 엔비디아의 대중국 반도체 밀수 의혹과 관련해 경영진의 공개 증언을 요구함",
+      "미 상무부는 최첨단 칩 설계 소프트웨어에 대한 수출 통제를 강화함"
+     ],
+     "interpretation": "미 정부의 대중국 기술 봉쇄 강도가 높아지고 있음. 엔비디아의 중국 매출 비중과 규제 준수 리스크가 부각되며 지정학적 불확실성이 기업 가치에 부정적 영향을 줄 수 있음.",
+     "affected_company_ids": [
+      "nvidia",
+      "tsmc"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미 의회의 엔비디아 관련 청문회 결과와 실제 수출 통제 세부 지침을 주시해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "98a0fafb6b00a678",
+      "9333293725904d23",
+      "156d4384f33b2433",
+      "3bea1f1abb439fab",
+      "2543d9b73fb220dd",
+      "c2189227fb173c74",
+      "783eaad3fbe7e999"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "삼성전자-엔비디아, 클라우드 게임 서비스 협력 강화",
+     "facts": [
+      "삼성전자가 엔비디아의 '지포스 나우(GeForce NOW)'에 HDR10+ 게이밍 기술을 적용함",
+      "내년 상반기부터 삼성 TV를 통해 별도 PC 없이 고화질 클라우드 게임 환경을 지원할 예정임"
+     ],
+     "interpretation": "삼성전자의 디스플레이 기술이 엔비디아의 클라우드 인프라와 결합하여 사용자 경험을 확장함. 직접적인 실적 기여보다는 양사 간의 파트너십 강화 및 생태계 확장에 의미가 있음.",
+     "affected_company_ids": [
+      "nvidia",
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "클라우드 게임 서비스의 가입자 증가율과 삼성 TV 판매량에 미치는 영향을 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "34e678b6ef1594c2",
+      "10bd12da00fbe6fb",
+      "ca889d41847de832"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "생성형 AI의 음성 인터페이스 경쟁이 격화되고 있으며, 기업들의 AI 전환(AX) 전략이 인프라 효율화와 인적 자원 관리 중심으로 재편되고 있습니다.",
+   "stories": [
+    {
+     "headline": "앤트로픽, 범용 AI 음성 입력 도구 '퀵 라이트' 출시",
+     "facts": [
+      "앤트로픽이 PC 환경에서 음성으로 글을 작성·편집하는 '퀵 라이트(Quick Write)' 기능을 클로드 데스크톱 앱에 추가함",
+      "오픈AI, 구글과 함께 음성 기반 AI 인터페이스 시장 경쟁이 본격화됨"
+     ],
+     "interpretation": "AI 모델의 성능 경쟁을 넘어 사용자 편의성을 극대화하는 인터페이스 경쟁으로 시장이 진화 중임. 음성 입력 도구의 확산은 AI 서비스의 일상적 활용도를 높여 플랫폼 점유율 확대에 기여할 것임.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "주요 AI 모델 간의 음성 인터페이스 기능 차별화 및 사용자 채택률을 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "645938270d03c3df",
+      "3a5e3cfcf147ca2d",
+      "9f36bb21709f58f6"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "엔씨소프트, 김택진 단독대표 체제 전환으로 경영 효율화 추진",
+     "facts": [
+      "엔씨소프트가 박병무 공동대표 퇴임과 함께 김택진 단독대표 체제로 전환함",
+      "급변하는 게임 산업 환경에 대응하기 위한 신속한 의사결정과 실행력 강화가 목적임"
+     ],
+     "interpretation": "최근 구조조정을 마친 엔씨소프트가 경영 지휘 체계를 단순화하여 의사결정 속도를 높이려는 전략임. 게임 산업의 불확실성 속에서 단독 리더십을 통해 사업 재편 및 신작 성과 창출에 집중할 것으로 보임.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "단독대표 체제 하에서의 신작 게임 성과와 조직 효율화 결과가 주가에 미칠 영향을 주시해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f4ad826d7782cf2f",
+      "ff85ec9cade7dd17"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "34e678b6ef1594c2",
+   "title": "어둠 속 디테일까지 살린다…삼성 ‘HDR10+ 게이밍’, 엔비디아 클라우드 게임에 첫 적용",
+   "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80a2pfV01BY05FUnlCMm1tbTJjSFNtckVNYTNjMnVZM0ZBTTUxV1pZVXZrV0xyZFV1QU1xd2c4X05vbDNoWnpWX0drTzk2NW5xcDhISzlFaGdTM0RXQ09TdlN3?oc=5",
+   "source": "에너지경제신문"
+  },
+  {
+   "id": "fcbfe9591fde84cb",
+   "title": "Micron names demand headwinds as sequential growth slows from early-2026 pace",
+   "url": "https://www.digitimes.com/news/a20261218VL205/micron-demand-growth-nand-2026.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "10bd12da00fbe6fb",
+   "title": "삼성전자, 엔비디아 지포스 나우에 HDR10+ 게이밍 적용",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67026",
+   "source": "디일렉"
+  },
+  {
+   "id": "ec0892b1e7ad6402",
+   "title": "Micron's record quarter rides on memory prices as consumer demand softens",
+   "url": "https://www.digitimes.com/news/a20261218VL200/micron-demand-nand-dram-shipments.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "98a0fafb6b00a678",
+   "title": "Lutnick says AI chips will need a China kill switch as Megaspeed indictments loom",
+   "url": "https://www.digitimes.com/news/a20261218VL201.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "ca889d41847de832",
+   "title": "삼성전자, 엔비디아 '지포스 나우'에 HDR10+ 적용…클라우드 게임 첫 지원",
+   "url": "https://www.etnews.com/20261218000091",
+   "source": "전자신문"
+  },
+  {
+   "id": "6c1caf2c41e2d3d5",
+   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "url": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "f4371844e97f2583",
+   "title": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
+   "url": "https://zdnet.co.kr/view/?no=20261218074044",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "9333293725904d23",
+   "title": "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+   "url": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-congress-nvidia.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "156d4384f33b2433",
+   "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "3bea1f1abb439fab",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "2543d9b73fb220dd",
+   "title": "California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M",
+   "url": "https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/",
+   "source": "Ars Technica"
+  },
+  {
+   "id": "783eaad3fbe7e999",
+   "title": "How Washington's new rule on backside power puts TSMC's next leading-edge node behind a licence wall",
+   "url": "https://www.digitimes.com/news/a20261217VL215/tsmc-software-design-chips-taiwan.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "f4ad826d7782cf2f",
+   "title": "엔씨, 김택진 단독대표 체제 전환",
+   "url": "https://www.etnews.com/20261218000185",
+   "source": "전자신문"
+  },
+  {
+   "id": "ff85ec9cade7dd17",
+   "title": "구조조정 마친 엔씨…3년 만에 '김택진 원톱' 체제로",
+   "url": "https://www.hankyung.com/article/202612188279i",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "645938270d03c3df",
+   "title": "클로드, PC 전반서 음성으로 글 작성·편집...범용 AI 음성 입력 도구로",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218582",
+   "source": "AI타임스"
+  },
+  {
+   "id": "c2189227fb173c74",
+   "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "3a5e3cfcf147ca2d",
+   "title": "Anthropic announces new voice features, days after OpenAI's buzzy Skydive launch",
+   "url": "https://www.cnbc.com/2026/12/17/anthropic-claude-quick-write-voice-mode.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "9f36bb21709f58f6",
+   "title": "Claude will now let you trigger tasks and write emails by voice",
+   "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+   "source": "TechCrunch"
+  }
+ ]
+}

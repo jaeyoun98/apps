@@ -1,0 +1,199 @@
+{
+ "generated_at": "2026-12-30T02:51:26Z",
+ "date": "2026-12-30",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 데이터센터 수요 지속에 따른 메모리 반도체 수출 전망이 밝은 가운데, 엔비디아의 독점적 지위에 대한 시장의 견제와 기술적 도전이 가시화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "엔비디아, 고객사 이탈 조짐 및 쿠다(CUDA) 생태계 약화 직면",
+     "facts": [
+      "주요 고객사들이 엔비디아 의존도를 낮추고 경쟁사 AI 칩 도입을 추진 중임",
+      "AI 코딩 에이전트의 발전으로 엔비디아의 소프트웨어 장벽인 '쿠다(CUDA)' 의존도가 낮아지고 있음"
+     ],
+     "interpretation": "엔비디아의 하드웨어 독점력이 소프트웨어 생태계의 약화와 고객사의 칩 다변화 전략으로 인해 장기적으로 희석될 가능성이 제기됨",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "주요 빅테크 기업들의 자체 AI 칩 도입 비중 변화 및 엔비디아 GPU 매출 성장률 추이 확인 필요",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ab4202660918406f",
+      "daaefa96a578efa8",
+      "ef6acc03623e8cb1"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "한국 반도체 수출, 2027년 AI 붐 타고 30% 성장 전망",
+     "facts": [
+      "2027년 한국 반도체 수출액이 AI 데이터센터 투자 확대에 따른 HBM 및 서버 메모리 수요로 전년 대비 약 30% 증가할 것으로 전망됨"
+     ],
+     "interpretation": "AI 인프라 투자가 메모리 반도체 시장의 강력한 수요 견인차 역할을 지속하며 국내 주요 메모리 제조사의 실적 개선을 뒷받침할 것임",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics",
+      "micron"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "글로벌 AI 데이터센터 투자 규모 및 메모리 가격 추이",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "814eb86eca78332d",
+      "b93c075db2012b09"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 모델의 보안 취약점이 핵심 자산 유출로 이어지는 사례가 발생하며 기업들의 보안 대응이 시급해졌으며, AI 에이전트 서비스의 상용화가 가속화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "구글 '제미나이 4' 코드 유출 사고 발생",
+     "facts": [
+      "구글의 AI 모델 '제미나이 4 카본'과 '하이드로젠'을 호스팅하는 클라우드 테스트 환경이 해킹됨",
+      "AI 모델의 핵심 기술 자산인 코드 일부가 유출되었으며 FBI가 수사 중임"
+     ],
+     "interpretation": "최첨단 AI 모델의 보안 사고는 기술 유출에 따른 경쟁력 약화 및 기업 신뢰도 하락을 초래할 수 있는 중대한 리스크임",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "모델 가중치(weights) 유출 여부 확인 및 구글의 보안 강화 대책 발표",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d184adab26dde83b",
+      "c84792028bbd55ee",
+      "d41b9120512ca9be",
+      "77a250dc46293dba",
+      "cae2eee8642f4bb4",
+      "4ddb292387eac100"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "AI 에이전트 서비스 확산 및 보안 표준화 움직임",
+     "facts": [
+      "카카오, 채널코퍼레이션 등 기업들이 AI 에이전트 서비스 도입 및 파트너십 확대 중",
+      "한국정보통신기술협회(TTA)가 AI 에이전트 보안 표준 개발 강화 발표"
+     ],
+     "interpretation": "AI 에이전트가 개인정보에 접근하는 비중이 커짐에 따라, 서비스 확산과 동시에 보안 표준 마련이 산업의 신뢰도를 결정하는 핵심 요소가 될 것임",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "AI 에이전트 관련 보안 사고 발생 여부 및 표준화 진행 속도",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "eeace41d51946d31",
+      "23c107801901115f",
+      "5a108a2ff36bcbba"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "d184adab26dde83b",
+   "title": "구글 제미나이 코드 털렸다…AI 핵심 기술도 해커 표적",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67595",
+   "source": "디일렉"
+  },
+  {
+   "id": "eeace41d51946d31",
+   "title": "카카오, AI비서 '하츠'에 AI 전화 기능 도입한다",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67592",
+   "source": "디일렉"
+  },
+  {
+   "id": "ab4202660918406f",
+   "title": "엔비디아 독주 흔들리나...고객사 이탈 조짐·쿠다 장벽 약화",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218995",
+   "source": "AI타임스"
+  },
+  {
+   "id": "daaefa96a578efa8",
+   "title": "빅테크 '칩 독립' 속도…엔비디아 독주 흔들리나",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9NTHRPRHFaNFM4SlNmOW1YMlRvNkJpSGQ4MWJTYU5hMmJKLWtuRXVBOF80Vl9zTFFpc2xOc1h6aEdCOTJuclZkdVM5Yw?oc=5",
+   "source": "아이뉴스24"
+  },
+  {
+   "id": "814eb86eca78332d",
+   "title": "South Korea's chip exports seen rising 30% in 2027 on AI boom",
+   "url": "https://www.digitimes.com/news/a20261229PD210/exports-2027-market-investment-2026.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "ef6acc03623e8cb1",
+   "title": "2026 review: Custom AI chips could outship Nvidia GPUs in 2027, but outearning them is harder",
+   "url": "https://www.digitimes.com/news/a20261222VL218/nvidia-2027-chips-2026-revenue.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "b93c075db2012b09",
+   "title": "2026 review: AI boom drives multiyear memory deals for Samsung, SK Hynix and Micron",
+   "url": "https://www.digitimes.com/news/a20261222VL219/samsung-micron-sk-hynix-2026-dram.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "5a108a2ff36bcbba",
+   "title": "TTA, AI 에이전트 시대 핵심 보안 표준 개발",
+   "url": "https://www.etnews.com/20261230000183",
+   "source": "전자신문"
+  },
+  {
+   "id": "23c107801901115f",
+   "title": "채널코퍼레이션 개인용 AI 에이전트 '모모', 9개 기업과 파트너십",
+   "url": "https://zdnet.co.kr/view/?no=20261230101618",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "c84792028bbd55ee",
+   "title": "구글 해킹으로 제미나이 4 모델 2종 코드 유출",
+   "url": "https://byline.network/2026/12/30-645/",
+   "source": "바이라인네트워크"
+  },
+  {
+   "id": "cae2eee8642f4bb4",
+   "title": "구글, 성탄절 해킹에 '제미나이 4' 코드 털렸다",
+   "url": "https://www.hankyung.com/article/202612300056i",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "4ddb292387eac100",
+   "title": "Google cries thief as attacker steals code from two AI models",
+   "url": "https://www.theregister.com/cyber-crime/2026/12/29/google-cries-thief-as-attacker-steals-code-from-two-ai-models/5318581",
+   "source": "The Register"
+  },
+  {
+   "id": "d41b9120512ca9be",
+   "title": "구글, 해킹으로 제미나이 2종 코드 유출...'가중치' 탈취 여부 미공개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218989",
+   "source": "AI타임스"
+  },
+  {
+   "id": "77a250dc46293dba",
+   "title": "구글도 뚫렸다…해킹에 '제미나이 4' 2종 코드 털려",
+   "url": "https://www.etnews.com/20261230000041",
+   "source": "전자신문"
+  }
+ ]
+}

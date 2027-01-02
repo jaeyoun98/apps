@@ -1,0 +1,74 @@
+{
+ "generated_at": "2026-12-31T19:35:29Z",
+ "date": "2027-01-01",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 산업은 AI 추론 효율화를 위한 메모리 기술 고도화와 지정학적 리스크에 따른 공급망 다변화가 핵심 과제로 부상하고 있습니다.",
+   "stories": [
+    {
+     "headline": "SK Hynix, AI 추론 효율성 극대화를 위한 차세대 메모리 전략 추진",
+     "facts": [
+      "SK Hynix는 AI 추론 시장 확대에 대응하여 단순 대역폭 향상을 넘어 에너지 효율성을 개선하는 기술 개발에 집중하고 있음",
+      "반도체 개발 방향이 디자인-기술 공동 최적화(DTCO)를 넘어선 새로운 단계로 진입하고 있음"
+     ],
+     "interpretation": "AI 모델의 규모가 커짐에 따라 메모리 성능뿐만 아니라 전력 효율성이 AI 인프라의 핵심 경쟁력으로 자리 잡고 있으며, SK Hynix는 이를 통해 고부가가치 시장에서의 지배력을 강화하려는 전략으로 판단됨",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "SK Hynix의 차세대 메모리 아키텍처 관련 구체적인 기술 로드맵 공개 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b3a2c0ec7ce5728e"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 기술의 급격한 발전이 수학적 난제 해결과 같은 혁신을 이끄는 동시에, 보안 및 데이터 프라이버시 이슈가 주요 리스크로 부각되고 있습니다.",
+   "stories": [
+    {
+     "headline": "AI 모델의 수학적 난제 해결 및 새로운 알고리즘 발견",
+     "facts": [
+      "OpenAI의 AI 에이전트가 '텐서 기하학' 기법을 활용하여 리만 가설 등 주요 수학적 난제를 해결함",
+      "수학계 전문가들은 AI가 제시한 새로운 접근 방식이 기존의 틀을 벗어난 생소한 방식이라고 평가함"
+     ],
+     "interpretation": "AI가 단순한 데이터 학습을 넘어 새로운 이론을 구축하는 단계에 진입함에 따라, 향후 과학적 발견의 속도가 비약적으로 빨라질 가능성이 있으며 이는 기술 기업들의 R&D 효율성에 직접적인 영향을 미칠 것임",
+     "affected_company_ids": [],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "AI가 생성한 수학적 증명 및 알고리즘의 학계 검증 결과 및 실질적 산업 적용 사례",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "03adeac163759c37"
+     ],
+     "importance": 3
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "b3a2c0ec7ce5728e",
+   "title": "SK Hynix looks beyond bandwidth to improve AI inference efficiency",
+   "url": "https://www.digitimes.com/news/a20261228PD212/ai-inference-efficiency-sk-hynix-bandwidth-market.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "03adeac163759c37",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "source": "TechCrunch"
+  }
+ ]
+}

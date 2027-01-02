@@ -1,0 +1,156 @@
+{
+ "generated_at": "2026-12-27T17:51:01Z",
+ "date": "2026-12-28",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "AI 반도체 시장 내 파운드리 독점 심화와 HBM 시장의 경쟁 구도 변화가 핵심 이슈임. TSMC의 파운드리 시장 지배력이 더욱 공고해지는 가운데, HBM 시장에서는 삼성전자가 고객사 다변화를 통해 SK하이닉스와의 격차를 좁히며 점유율 선두를 노리고 있음.",
+   "stories": [
+    {
+     "headline": "TSMC, 글로벌 파운드리 시장 독주 체제 강화",
+     "facts": [
+      "2026년 3분기 TSMC의 순수 파운드리 매출 점유율은 75%를 기록함.",
+      "4분기 글로벌 파운드리 매출 증가분의 약 90%가 TSMC에 집중될 것으로 전망됨."
+     ],
+     "interpretation": "AI 반도체 수요 증가가 TSMC의 첨단 공정 매출로 직결되는 구조가 고착화됨. 파운드리 시장의 승자 독식 현상이 심화되며 경쟁사들의 추격이 더욱 어려워질 것으로 보임.",
+     "affected_company_ids": [
+      "tsmc"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "TSMC의 첨단 패키징 생산 능력 확대 및 외부 후공정 업체 의존도 변화 확인.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4b0dba2985716bed"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "HBM 시장 경쟁 격화: 삼성전자 점유율 확대 및 SK하이닉스 추격",
+     "facts": [
+      "삼성전자의 HBM 점유율이 올해 31%에서 내년 40%로 상승하며 SK하이닉스를 제칠 것으로 전망됨.",
+      "SK하이닉스는 7세대 HBM4E 양산을 시작하며 기술 격차 유지를 시도함.",
+      "엔비디아의 HBM 수요 비중이 내년 43%로 낮아지고 구글, AMD 등 고객사 다변화가 진행 중임."
+     ],
+     "interpretation": "삼성전자가 AMD, 구글 등 고객사 다변화에 성공하며 SK하이닉스의 독주 체제에 제동을 걸고 있음. HBM4 공급가 협상력과 고객사 확보 능력이 향후 실적의 핵심 변수가 될 것임.",
+     "affected_company_ids": [
+      "sk-hynix",
+      "samsung-electronics",
+      "nvidia",
+      "amd",
+      "alphabet"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "내년 HBM 매출 점유율 실제 수치 및 주요 고객사별 공급 비중 변화.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "0b173f401b1c2ee2",
+      "e6587aca8e4b85d3",
+      "a1858bab8647ef15",
+      "c62e564d702d9102",
+      "45179f41ba468dc2",
+      "156771e55b7ffb70",
+      "22a448fc7e59eb32"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "아시아-태평양 지역을 중심으로 AI를 활용한 사이버 공격이 급증하며 보안 위협이 고조되고 있음. 기업들은 보안 강화와 데이터 보호에 집중하고 있으며, AI 에이전트의 확산과 관련한 기술적·윤리적 논의가 지속됨.",
+   "stories": [
+    {
+     "headline": "아시아-태평양 지역 AI 활용 사이버 공격 급증",
+     "facts": [
+      "중국 내 50개 이상의 결제 기업이 AI 기반 사이버 공격을 받았음.",
+      "한국 관세청, 연세대 등 국내 기관 및 일본, 싱가포르 등 아태 지역 전반에서 데이터 유출 사고 발생.",
+      "보도에 따르면 AI가 사이버 공격의 효율성과 정교함을 높이는 도구로 활용되고 있음."
+     ],
+     "interpretation": "AI 기술이 공격자들에게도 보급되면서 기업 보안 시스템의 취약점이 빠르게 노출되고 있음. 보안 관련 비용 증가와 기업의 데이터 관리 책임 강화가 불가피함.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "주요 기업들의 보안 예산 증액 및 AI 기반 보안 솔루션 도입 속도.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ee149326a2c6102c",
+      "7cdc8ab2ecb84b6c"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "0b173f401b1c2ee2",
+   "title": "삼성 추격에 ‘맞불’… 하이닉스, 7세대 HBM4E 양산 시작",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOM0YwWjNGOXZ0Yl95VWNhNlpTS0p4OWVPXzdBRVB1c1NHTmR4d0cxaUxJWElqWGhsRk5QR0RhcmVzbzl5RGF0V1FCZy1UZEwtZExmd0t5SlZLcWlUTHBpY3FJTWE5Qkp1SEVCY1I5OHRWQ2VjLWZaSnJFMEp1WG9lT1F4SQ?oc=5",
+   "source": "조선일보"
+  },
+  {
+   "id": "e6587aca8e4b85d3",
+   "title": "SK하이닉스, AI 메모리 시장에 승부수... 세계 첫 HBM4E 8단 생산",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9KYVBqMWVtMFczUGFnNFBQZVQxSEZUYldXUmtkUlpWRWlyUmFOWHY2N25RaFR2dUozVzRtRGFadG9zczNVdmN5ZGVFV0xfRlFEZl9XenZ2bEprZHBtYlFFV0tQZkRGR09iMWcxYtIBcEFVX3lxTE1Pb3g1UV9lcEVfRVR4OXhwMWVnSDdTM282cVJ0TjBJWTVvcnJqRng1cGc5Q2ZVazZrTXFCTnRVUWk0aTVGVHMwVWdsbENWeklWMU5Xa0s2QzduQmt0QWNSa3lmWmVXbEtOSDFkUXp5c3M?oc=5",
+   "source": "중앙뉴스"
+  },
+  {
+   "id": "a1858bab8647ef15",
+   "title": "'HBM 속도전' 하이닉스, 삼성과 격차 벌린다",
+   "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMOG1Sa3pMUlQ3bkFZb3ZwRzZ2d1VBWGdOelFHZVYzUG9oUXd1M3FKdE9sMWt0ZFFKUnVVdFpON09fLTE1SDRYeU1ya2p3R2Rn?oc=5",
+   "source": "블루밍비트"
+  },
+  {
+   "id": "45179f41ba468dc2",
+   "title": "SK Hynix launches next-gen chip mass production",
+   "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE94Xzlia3Z4Wi1IMWZCdEtEUm9UQkpQLUVfbjhNU24xWDlBYmtqZng0ZXRZNDJ1SlNKallJWm1oOFY5dElaSmZZMmxGQU5GNldLSzN2aFFrNTlpTkhUYXl6dkxEd240dnBlUTJKNHZDWXJ5a3BXNWc?oc=5",
+   "source": "Taipei Times"
+  },
+  {
+   "id": "c62e564d702d9102",
+   "title": "[경제 헤드라인] 삼성전자 내년 HBM 1위 탈환 전망 나왔는데…SK하이닉스가 꺼낸 반격 카드",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFAzQ0NUcU85bWVsSG93dE4xalpNVnlTbll2TWxvRUpUWUtMM1QyckR1Z19BZnNYMWVwcTRGQm1KUzFWWW53bEVXalp3X3BZdTNILUI4ZHBxMUVKR1RPRk5ZWVdjUDhlWkV1ZGNSc0ln?oc=5",
+   "source": "데일리25"
+  },
+  {
+   "id": "156771e55b7ffb70",
+   "title": "하이닉스, 차세대 ‘HBM4E’ 업계 첫 양산",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9RUk1rUkVsN1lBYU5sOFVDYk5LNnhIZEd5TVBwdnhwaFc0enMyNjNCMnhKbFV0UTAtSnR0UG9IVURhV0VnUmZEaFlPdFpwSy1TYzEzU0NNcUdUZGYxMUo00gFfQVVfeXFMT1FSTWtSRWw3WUFhTmw4VUNiTks2eEhkR3lNUHB2eHBoVzR6czI2M0IyeEpsVXRRMC1KdHRQb0hVRGFXRWdSZkRoWU90WnBLLVNjMTNTQ01xR1RkZjExSjQ?oc=5",
+   "source": "경향신문"
+  },
+  {
+   "id": "22a448fc7e59eb32",
+   "title": "삼성, HBM 공급 다각화…\"내년 시장 점유율 선두\"",
+   "url": "https://www.hankyung.com/article/2026122741071",
+   "source": "한국경제 IT"
+  },
+  {
+   "id": "4b0dba2985716bed",
+   "title": "TSMC, 4분기 파운드리 성장 독식",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67398",
+   "source": "디일렉"
+  },
+  {
+   "id": "ee149326a2c6102c",
+   "title": "Asia-Pacific ends 2026 on high cyber alert",
+   "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "7cdc8ab2ecb84b6c",
+   "title": "네이버클라우드 해킹에 고객사 200여곳 영향…외부 공격자 형사고소 추진",
+   "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9Yb3k1SWNiSzZvMFZaakRqOWF4cVdHMnhycnVFRFF3czB5d096UDNJWkd2U0szMmQtSk94Y096VHZEbmtzNW1GOTNIOXNLOGwwTEp4cTdaczU2Uzh0VFhzdjVuM1NjdmFU0gFsQVVfeXFMT2lGdXB3bnppdzNPcVRhM1ppN1FzeE9QZDZ1LTNoMkx4cDJna3cwUGZuSzRuaUU0WlFNeEpwdEZDaUZLaHh6VzdyRWhNNmR6Ukl3bHcxSF94bVJmRGpoX0h1WE5wWFJJeEd3YWJC?oc=5",
+   "source": "직썰"
+  }
+ ]
+}

@@ -1,0 +1,218 @@
+{
+ "generated_at": "2026-12-17T02:36:07Z",
+ "date": "2026-12-17",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "미국 내 반도체 생산 거점 확보를 위한 대규모 투자와 파트너십이 가속화되고 있으며, 보안 및 성능 검증을 위한 AI 모델 도입이 활발함.",
+   "stories": [
+    {
+     "headline": "삼성전자, 미국 텍사스 반도체 투자 180조 원으로 대폭 확대",
+     "facts": [
+      "삼성전자가 미국 텍사스주 테일러에 파운드리 팹 3곳을 추가 건설함",
+      "총 투자 규모를 기존 370억 달러에서 최대 1330억 달러(약 180조 원)로 확대",
+      "HBM용 베이스 다이 생산 및 첨단 패키징 시설 구축 포함"
+     ],
+     "interpretation": "미국 내 생산 기지 확대를 통해 지정학적 리스크를 완화하고, AI 반도체 공급망 내 입지를 강화하려는 전략적 결정임.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "policy",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국 정부의 보조금 지원 규모 및 현지 인프라 구축 속도 확인 필요.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "15d5d005a7763d65",
+      "7e993172cd7a6c63",
+      "9d2751c77ddd29f4"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "TSMC, 텍사스 2nm 팹 건설 확정 및 주요 고객사 지지 확보",
+     "facts": [
+      "TSMC가 텍사스 브라조스 카운티에 226억 달러 규모의 2nm 공정 팹 건설 확정",
+      "애플, AMD, Broadcom, 퀄컴 등 주요 미국 고객사가 지지 표명"
+     ],
+     "interpretation": "미국 내 최첨단 공정 생태계를 구축하여 주요 빅테크 고객사와의 결속력을 강화하고, 삼성전자와의 파운드리 경쟁에서 우위를 점하려는 행보임.",
+     "affected_company_ids": [
+      "tsmc",
+      "amd",
+      "broadcom"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "2nm 공정의 수율 안정화 및 미국 내 전력 공급 인프라 확보 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "2e3c632f74adc474",
+      "0fc66747500dd2f5",
+      "c6f8c129df81010e"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "애플, 마이크론 버지니아 공장에 11.5조 원 투자",
+     "facts": [
+      "애플이 마이크론의 버지니아 매너서스 공장에 85억 달러(약 11.5조 원) 투자",
+      "애플 자체 개발 5G 모뎀용 LPDDR5X 메모리 공급망 구축 목적"
+     ],
+     "interpretation": "핵심 부품의 미국 내 공급망을 확보하여 공급 안정성을 높이고, 특정 공급사에 대한 의존도를 전략적으로 관리하려는 의도임.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "마이크론의 실적 개선 여부 및 타 고객사로의 공급 확대 가능성.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "8eb65aca6c65143a",
+      "50565db9d0f70dc3"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 모델의 보안성 강화와 규제 리스크가 공존하며, 빅테크 기업들의 AI 안전성 협약 참여가 이어지고 있음.",
+   "stories": [
+    {
+     "headline": "구글, 사이버 보안 특화 AI 모델 '제미나이 티타늄' 공개",
+     "facts": [
+      "구글이 취약점 발굴 및 보안 패치 자동화가 가능한 '제미나이 티타늄' 발표",
+      "기존 모델 대비 5배 많은 취약점 발견 성능 입증",
+      "검증된 파트너에게만 제한적으로 제공"
+     ],
+     "interpretation": "보안 시장 내 AI 활용도를 높여 구글 클라우드 및 보안 서비스의 경쟁력을 강화하려는 전략임.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "실제 보안 시장에서의 점유율 확대 및 경쟁 모델과의 성능 격차 유지 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5e153eda1dc74cf7",
+      "c0f32e31fb329650",
+      "9da4d79ec9f4d178",
+      "690cba8fcb1b0e5e"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "미국 주요 빅테크 기업, 백악관 AI 안전 협약 참여",
+     "facts": [
+      "마이크로소프트와 아마존이 백악관의 자발적 AI 안전 협약에 동참",
+      "내부 안전 팀 구성, 독립적 감사, 이사회 감독 강화 포함"
+     ],
+     "interpretation": "정부의 규제 압박에 선제적으로 대응하여 기업의 신뢰도를 높이고, AI 개발 환경의 표준을 주도하려는 움직임임.",
+     "affected_company_ids": [
+      "microsoft",
+      "amazon"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "협약의 실효성 확보 여부 및 추가적인 강제 규제 도입 가능성.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "48153f2bbdf2d455"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "5e153eda1dc74cf7",
+   "title": "구글, 고성능 사이버 보안 모델 '제미나이 티타늄' 발표",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66970",
+   "source": "디일렉"
+  },
+  {
+   "id": "15d5d005a7763d65",
+   "title": "삼성전자, 美 테일러 투자 확대…파운드리 팹 총 4개에 첨단패키징까지",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=66964",
+   "source": "디일렉"
+  },
+  {
+   "id": "8eb65aca6c65143a",
+   "title": "Apple commits US$8.5 billion to Micron's Virginia fab for first US-made LPDDR5X",
+   "url": "https://www.digitimes.com/news/a20261217VL201/apple-micron-fab-production-dram.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "c6f8c129df81010e",
+   "title": "TSMC's Texas bet shows electricity now shapes where leading-edge chips get made",
+   "url": "https://www.digitimes.com/news/a20261217PD209/tsmc-texas-electricity-taiwan-chips.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "2e3c632f74adc474",
+   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
+   "url": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "0fc66747500dd2f5",
+   "title": "Apple, AMD, Broadcom and Qualcomm cheer TSMC's 2nm Texas fab. Nvidia is missing",
+   "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "7e993172cd7a6c63",
+   "title": "삼성전자, 텍사스 공장 3곳 추가 건설…투자 181조원으로 확대",
+   "url": "https://www.etnews.com/20261217000019",
+   "source": "전자신문"
+  },
+  {
+   "id": "50565db9d0f70dc3",
+   "title": "애플, 마이크론에 11.5조원 투입…美 메모리 공급망 구축",
+   "url": "https://www.etnews.com/20261217000015",
+   "source": "전자신문"
+  },
+  {
+   "id": "9d2751c77ddd29f4",
+   "title": "\"삼성전자, 美텍사스 반도체 투자 50조→180조원 확대\"",
+   "url": "https://zdnet.co.kr/view/?no=20261217022111",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "48153f2bbdf2d455",
+   "title": "Microsoft and Amazon join Trump's voluntary AI safety pact",
+   "url": "https://www.cnbc.com/2026/12/17/trump-amazon-microsoft-ai-pact.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "9da4d79ec9f4d178",
+   "title": "Google launches Titanium, its first dedicated frontier cyber model",
+   "url": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "c0f32e31fb329650",
+   "title": "단백질 많이 먹을수록 좋을까…美 전문가들이 지적한 오해",
+   "url": "https://zdnet.co.kr/view/?no=20261216192457",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "690cba8fcb1b0e5e",
+   "title": "구글, 사이버 보안 모델 '제미나이 티타늄' 출시...미소스도 앞서",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218530",
+   "source": "AI타임스"
+  }
+ ]
+}

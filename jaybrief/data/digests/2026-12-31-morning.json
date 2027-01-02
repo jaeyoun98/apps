@@ -1,0 +1,130 @@
+{
+ "generated_at": "2026-12-30T19:52:25Z",
+ "date": "2026-12-31",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "메모리 반도체 생산 확대를 위한 장비 투자와 차세대 데이터센터 기술 도입이 가속화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "SK하이닉스, ASML DUV 노광장비 9.3조원 규모 도입",
+     "facts": [
+      "SK하이닉스가 ASML로부터 9조 3135억원 규모의 DUV 노광장비를 도입함",
+      "취득 목적은 메모리 반도체 생산 대응을 위한 장비 확보임"
+     ],
+     "interpretation": "메모리 반도체 수요 대응을 위한 선제적 설비 투자로, 향후 생산 능력 확대 및 미세 공정 전환을 가속화할 것으로 전망됨",
+     "affected_company_ids": [
+      "sk-hynix",
+      "asml"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "해당 장비 도입 이후의 D램 및 낸드플래시 생산 수율 변화를 확인해야 함",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "dc39ed7f56c1346a"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "Lambda, NVIDIA의 CPO 스위칭 기술 도입",
+     "facts": [
+      "네오클라우드 기업 Lambda가 NVIDIA의 CPO(Co-Packaged Optics) 스위칭 기술을 도입함",
+      "해당 기술은 전력 소비 감소, 복잡성 완화, 지연 시간 단축 효과가 있음"
+     ],
+     "interpretation": "AI 데이터센터의 효율성을 극대화하려는 기술적 시도로, NVIDIA의 네트워킹 솔루션 경쟁력이 강화될 것으로 보임",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "CPO 기술 도입이 실제 데이터센터 운영 비용 절감으로 이어지는지 확인 필요",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "ebca1522c2f7a5a4"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "주요 빅테크 기업들의 보안 이슈와 규제 리스크가 부각되고 있으며, AI 서비스의 사용자 경험 개선이 요구되고 있습니다.",
+   "stories": [
+    {
+     "headline": "Alphabet, Gemini 모델 관련 해킹 사고 '중대' 공시",
+     "facts": [
+      "Alphabet이 Gemini 모델과 관련된 해킹 사고가 중대(material)하다고 SEC에 공시함",
+      "해킹의 구체적인 원인이나 피해 규모는 밝히지 않음"
+     ],
+     "interpretation": "보안 사고의 중대성을 인정한 만큼 향후 규제 당국의 조사나 보안 비용 증가 가능성이 존재함",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "해킹 사고의 구체적인 영향 범위와 Alphabet의 보안 강화 조치 발표를 주시해야 함",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a316de4b586303e3"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "Google Docs 내 AI 팝업 제거 기능 안내",
+     "facts": [
+      "사용자들이 Google Docs 내 'Write with Gemini' 팝업을 제거하는 방법을 안내함"
+     ],
+     "interpretation": "AI 기능 도입이 사용자 경험에 불편을 초래하고 있음을 시사하며, 향후 AI 서비스의 UI/UX 최적화가 중요한 과제가 될 것임",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "mixed",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "사용자들의 AI 기능 수용도 변화 및 관련 기능 업데이트 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a3be30c263946064"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "ebca1522c2f7a5a4",
+   "title": "Less power, less complexity, less latency: Lambda sings praise for CPO switching",
+   "url": "https://www.theregister.com/networks/2026/12/30/less-power-less-complexity-less-latency-lambda-sings-praise-for-cpo-switching/5318365",
+   "source": "The Register"
+  },
+  {
+   "id": "dc39ed7f56c1346a",
+   "title": "SK하이닉스, ASML서 '9.3조' DUV 노광장비 도입",
+   "url": "https://zdnet.co.kr/view/?no=20261230203239",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "a316de4b586303e3",
+   "title": "Google says the Gemini hack was material. It hasn’t said why",
+   "url": "https://www.cnbc.com/2026/12/30/google-says-the-gemini-hack-was-material-it-hasnt-said-why.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "a3be30c263946064",
+   "title": "How to get the AI pop-ups in your Google Docs to go away",
+   "url": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+   "source": "TechCrunch"
+  }
+ ]
+}

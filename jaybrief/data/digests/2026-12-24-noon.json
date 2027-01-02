@@ -1,0 +1,224 @@
+{
+ "generated_at": "2026-12-24T02:49:31Z",
+ "date": "2026-12-24",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 섹터는 미·중 무역 휴전 연장에 따른 불확실성 완화와 AI 인프라 투자를 중심으로 움직이고 있습니다. SK하이닉스의 대규모 AI 펀드 조성과 엔비디아 관련 인프라 사업 수주 소식이 긍정적이나, 미 의회의 대중국 수출 통제 법안 추진이 여전히 주요 리스크로 작용하고 있습니다.",
+   "stories": [
+    {
+     "headline": "SK하이닉스, AI·반도체 펀드에 13조원 투자 결정",
+     "facts": [
+      "SK하이닉스가 AI 산업 장기 성장 참여 및 투자 수익 확보를 위해 최대 100억달러(약 13조4000억원) 규모의 펀드 출자를 결정함",
+      "이번 투자는 미국 HYAICO와는 별개로 진행되는 독자적인 투자 계획임"
+     ],
+     "interpretation": "메모리 호황으로 확보한 현금을 AI 생태계 전반에 재투자하여 수익 다각화를 꾀하는 전략입니다. AI 반도체 밸류체인 내 영향력 확대와 장기적인 성장 동력 확보가 기대됩니다.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "펀드의 구체적인 투자 대상 및 파트너십 구성이 향후 수익성에 영향을 줄 것입니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "65e8f9ab6323db67",
+      "3ee6227ea748e851"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "미·중 무역 휴전 6개월 연장 및 대중국 수출 통제 법안 리스크 지속",
+     "facts": [
+      "미국과 중국이 내년 1월 만료 예정이던 무역 휴전을 7월 10일까지 6개월 연장하기로 합의함",
+      "트럼프 대통령이 대중국 반도체 수출 통제를 강화하는 법안에 대해 거부권 행사 가능성을 시사함"
+     ],
+     "interpretation": "단기적인 관세 전쟁 확전은 피했으나, 반도체 수출 통제 법안이 여전히 불확실성으로 남아있어 공급망 및 장비 업체들의 전략적 대응이 필요한 시점입니다.",
+     "affected_company_ids": [
+      "nvidia",
+      "asml"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "미 의회의 수출 통제 법안 처리 과정과 트럼프 대통령의 최종 결정이 핵심 변수입니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f6169bb628260590",
+      "c17ac46339d47af9",
+      "5a1fb6844df12ed7",
+      "005ec44ae36b7718",
+      "45b4fdb3a3cf813e"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "이노그리드, 연구기관 디지털 트윈용 GPU 인프라 구축 사업 수주",
+     "facts": [
+      "이노그리드가 국내 연구기관의 디지털 트윈 시뮬레이션용 GPU 인프라 구축 사업을 수주함",
+      "H200 GPU 기반의 고성능 컴퓨팅 인프라를 제공할 예정임"
+     ],
+     "interpretation": "국내 공공 및 연구 분야에서 고성능 AI 연산 인프라 수요가 지속되고 있음을 보여줍니다. 엔비디아 GPU 기반의 인프라 구축이 확대되는 추세입니다.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "국내 디지털 트윈 및 AI 인프라 사업의 추가 발주 규모를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4e4bfe69b2b635cb",
+      "27459342ed7b12ca"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 테크 섹터는 AI 에이전트의 확산과 이에 따른 통제 및 보안 이슈가 주요 화두입니다. 기업들의 AX(인공지능 전환) 플랫폼 도입이 활발해지는 가운데, AI의 자율성 증가에 따른 윤리적·기술적 관리 체계 마련이 강조되고 있습니다.",
+   "stories": [
+    {
+     "headline": "AI 에이전트 확산에 따른 통제 불능 우려 및 감독기구 신설 논의",
+     "facts": [
+      "오픈AI 샘 올트먼 CEO가 AI 지능 수준 상한선 설정과 연방 감독기구 신설을 제안함",
+      "앤트로픽 등에서 수십만 개의 AI 에이전트가 자율적으로 업무를 수행하며 통제 가능성에 대한 의문이 제기됨"
+     ],
+     "interpretation": "AI 에이전트의 자율성이 높아짐에 따라 기업 및 정부 차원의 가드레일과 규제 프레임워크 구축이 필수적인 과제로 부상하고 있습니다.",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국 정부의 AI 감독기구 신설 관련 입법 움직임과 기업들의 자체 보안 가드레일 기술 도입 속도를 지켜봐야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "8ba76ce8a1efbac7",
+      "ce8ec6365b42a2fe",
+      "894ef4fe725e7dfd"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "제논, 코스닥 상장 및 AI 플랫폼 사업 본격화",
+     "facts": [
+      "제논이 24일 코스닥 시장에 신규 상장함",
+      "기업용 AX 플랫폼 '제노스'와 피지컬 AI '젠피'를 중심으로 사업을 확대할 계획임"
+     ],
+     "interpretation": "국내 AI 플랫폼 기업의 상장을 통해 기업들의 AX 수요가 구체적인 비즈니스 모델로 연결되고 있음을 시사합니다.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "상장 이후 플랫폼 사업의 실제 매출 성장세와 수익성 개선 여부가 중요합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "10d30dd903c61fc1",
+      "751f6b1ec6296197",
+      "127fcb8801037c89"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "65e8f9ab6323db67",
+   "title": "SK하이닉스, 내년 AI·반도체 펀드에 13조 쏜다…미국 HYAICO와 별개",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218826",
+   "source": "AI타임스"
+  },
+  {
+   "id": "3ee6227ea748e851",
+   "title": "반도체로 번 돈, AI에 쓴다…SK하이닉스 100억달러 베팅",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE13OTRkX0FwVjM5ZVlTMERzZTBVbHBKeVA4NHlFS2FPWkVCU2VPT2g1VGlvbG9BSW81ZncxWXlYaTA1QklhWkVVR1RsdGhxUlpLX0lMVVlISklJaVM0bWszTnk3NXM5VGpobnc4?oc=5",
+   "source": "주간조선"
+  },
+  {
+   "id": "4e4bfe69b2b635cb",
+   "title": "이노그리드, 디지털 트윈용 GPU 인프라 구축 사업 수주",
+   "url": "https://zdnet.co.kr/view/?no=20261224103237",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "f6169bb628260590",
+   "title": "Analysis: Trump's veto power faces new test as Congress closes ranks on China chip curbs",
+   "url": "https://www.digitimes.com/news/a20261224PD215/president-donald-trump-technology.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "c17ac46339d47af9",
+   "title": "Trump warns China chip bill could trigger trade war as truce is extended",
+   "url": "https://www.digitimes.com/news/a20261224VL201/donald-trump-war-equipment.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "27459342ed7b12ca",
+   "title": "이노그리드, 연구기관 디지털 트윈 시뮬레이션용 GPU 인프라 구축한다",
+   "url": "https://www.etnews.com/20261224000028",
+   "source": "전자신문"
+  },
+  {
+   "id": "5a1fb6844df12ed7",
+   "title": "美·中 관세전쟁 확전 피했다…무역휴전 내년 7월까지 연장",
+   "url": "https://www.etnews.com/20261224000019",
+   "source": "전자신문"
+  },
+  {
+   "id": "005ec44ae36b7718",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
+   "url": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "45b4fdb3a3cf813e",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
+   "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "10d30dd903c61fc1",
+   "title": "제논, 24일 코스닥 상장...\"실적과 수익으로 AI 경쟁력 입증할 것\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218825",
+   "source": "AI타임스"
+  },
+  {
+   "id": "8ba76ce8a1efbac7",
+   "title": "올트먼 오픈AI CEO “AI 지능 제한해야”…美 연방 감독기구 제안",
+   "url": "https://www.etnews.com/20261224000076",
+   "source": "전자신문"
+  },
+  {
+   "id": "751f6b1ec6296197",
+   "title": "코스닥 입성한 제논, AI 플랫폼 확대·수익성 강화 속도",
+   "url": "https://zdnet.co.kr/view/?no=20261224105659",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "127fcb8801037c89",
+   "title": "제논, 코스닥 상장…피지컬 AI·AX 플랫폼·에이전트 사업 확대",
+   "url": "https://www.etnews.com/20261224000058",
+   "source": "전자신문"
+  },
+  {
+   "id": "ce8ec6365b42a2fe",
+   "title": "AI 에이전트 수십만 개 업무 투입…인공지능 '통제 불능' 우려",
+   "url": "https://zdnet.co.kr/view/?no=20261224092116",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "894ef4fe725e7dfd",
+   "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+   "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+   "source": "TechCrunch"
+  }
+ ]
+}

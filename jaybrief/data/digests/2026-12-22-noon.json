@@ -1,0 +1,172 @@
+{
+ "generated_at": "2026-12-22T03:23:34Z",
+ "date": "2026-12-22",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "미국의 대중국 반도체 수출통제 강화와 이에 따른 공급망 재편 압박이 지속되는 가운데, 삼성전자와 SK하이닉스 등 국내 기업의 미국 내 투자 및 기술 보안 이슈가 부각되고 있습니다.",
+   "stories": [
+    {
+     "headline": "미국 하원, 대중국 반도체 수출통제법 가결…트럼프 서명 임박",
+     "facts": [
+      "미국 하원이 '2026년 수출통제현대화법(S.6088)'을 찬성 331표, 반대 0표로 가결함",
+      "해당 법안은 중국의 첨단 AI 반도체 확보 및 자체 생산을 제한하는 내용을 담고 있음",
+      "도널드 트럼프 대통령 서명 시 한국 등 주요 장비 생산국에도 미국 수준의 대중국 수출통제가 요구될 전망"
+     ],
+     "interpretation": "미국의 대중국 기술 봉쇄가 법제화됨에 따라 한국 반도체 기업의 중국 내 생산 시설 운영 및 장비 반입에 대한 불확실성이 커졌으며, 향후 공급망 전략 수정이 불가피할 것으로 보임.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "트럼프 대통령의 법안 서명 여부 및 구체적인 시행 세칙 발표를 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "c57b89138765227c",
+      "4ae470ed2183ba24"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "미국, 삼성전자·SK하이닉스에 DRAM 미국 생산 압박 가능성",
+     "facts": [
+      "미국의 대규모 무역 적자 해소 명분으로 삼성전자와 SK하이닉스에 미국 내 DRAM 팹 건설 압박이 거론됨",
+      "현재 양사의 미국 투자는 파운드리와 첨단 패키징에 집중되어 있음"
+     ],
+     "interpretation": "미국 정부의 자국 내 생산 요구가 메모리 분야로 확대될 경우, 기업의 투자 비용 부담 증가와 글로벌 생산 효율성 저하가 우려됨.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "미국 정부의 공식적인 투자 요구 사항 및 기업들의 대응 전략 발표를 주시해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a122312e50c08a90"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "삼성전자, 반도체 공정 미세 입자 제거 기술 개발",
+     "facts": [
+      "한양대 연구팀과 삼성전자 반도체연구소가 공동으로 초미세 입자 선택적 제거 기술 개발",
+      "탄성체 스탬프를 활용해 회로 구조 손상 없이 수십 나노미터 크기의 입자를 제거 가능"
+     ],
+     "interpretation": "첨단 반도체 공정의 수율 향상에 직접적인 기여가 가능한 기술로, 향후 미세 공정 경쟁력 강화에 긍정적임.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "해당 기술의 실제 양산 라인 적용 시점 및 수율 개선 효과를 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1293c3d3d04bc2ad"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 시장이 급성장하는 가운데, 보안 취약점 대응과 기업용 특화 모델 출시가 활발하며, 국내 기업들은 AI 서비스 연동을 통한 생태계 확장에 주력하고 있습니다.",
+   "stories": [
+    {
+     "headline": "오픈AI, 사이버 보안 특화 모델 'GPT-6.2 사이버' 출시",
+     "facts": [
+      "오픈AI가 소프트웨어 취약점 발견·수정·검증을 자율 수행하는 보안 특화 AI 모델 공개",
+      "소스 코드가 없는 소프트웨어와 펌웨어까지 분석 가능하며 주요 평가에서 경쟁사 모델을 상회함"
+     ],
+     "interpretation": "AI를 활용한 보안 위협이 증가하는 상황에서 방어 기술로서의 AI 모델 경쟁이 본격화됨. 기업들의 보안 비용 절감 및 대응 속도 향상 기대.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "기업들의 해당 보안 모델 도입률 및 실제 보안 사고 예방 실적을 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "16d86d7077c2a22e"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "LG유플러스, AI 에이전트 '피클' 연동 및 인프라 지원 추진",
+     "facts": [
+      "LG유플러스가 AI 에이전트 기업 피클과 업무협약 체결",
+      "자사 AI 통화 서비스 '익시오'에 피클 연동 및 GPU 등 AI 인프라 지원 검토"
+     ],
+     "interpretation": "통신사가 AI 에이전트 스타트업과 협력하여 서비스 고도화 및 인프라 제공을 통해 AI 생태계 내 경쟁력을 확보하려는 전략임.",
+     "affected_company_ids": [],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "연동 서비스의 실제 출시 시점과 고객 반응을 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "0a9d9956400033f6",
+      "3b90e61b4a412048"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "c57b89138765227c",
+   "title": "美하원도 中 반도체 수출통제법 가결…트럼프 서명만 남아",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67199",
+   "source": "디일렉"
+  },
+  {
+   "id": "0a9d9956400033f6",
+   "title": "LGU+, AI 비서 '피클' 연동 및 인프라 지원 추진",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218735",
+   "source": "AI타임스"
+  },
+  {
+   "id": "1293c3d3d04bc2ad",
+   "title": "반도체 불량 유발 초미세 입자, 고무도장 찍듯 골라 제거한다",
+   "url": "https://www.etnews.com/20261222000119",
+   "source": "전자신문"
+  },
+  {
+   "id": "3b90e61b4a412048",
+   "title": "LGU+, AI 통화 서비스 ‘익시오’에 피클 연동 검토",
+   "url": "https://zdnet.co.kr/view/?no=20261222112101",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "4ae470ed2183ba24",
+   "title": "US Congress sends chip export-control package to Trump, putting allied toolmakers on a 150-day clock",
+   "url": "https://www.digitimes.com/news/a20261222VL200/chips-sales-exports-netherlands.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "a122312e50c08a90",
+   "title": "Could a US$90 billion trade deficit backfire? Trump may push Samsung, SK Hynix to build DRAM fabs in the US",
+   "url": "https://www.digitimes.com/news/a20261221PD226/samsung-sk-hynix-dram-trade-deficit-production.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "16d86d7077c2a22e",
+   "title": "오픈AI, 보안 특화 'GPT-6.2 사이버' 출시...구글·앤트로픽 앞서",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218734",
+   "source": "AI타임스"
+  }
+ ]
+}

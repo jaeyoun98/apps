@@ -1,0 +1,163 @@
+{
+ "generated_at": "2026-12-23T10:37:50Z",
+ "date": "2026-12-23",
+ "edition": "evening",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "글로벌 AI 인프라 투자 지속에 따른 메모리 수요 전망과 함께, 미국의 대중국 수출 통제 강화 및 이에 따른 공급망 재편 움직임이 반도체 섹터의 주요 변수로 작용하고 있습니다.",
+   "stories": [
+    {
+     "headline": "서버용 DDR5 메모리 현물가격 고점 대비 40% 하락",
+     "facts": [
+      "서버용 DDR5 메모리 현물가격이 작년 3분기 고점 대비 40% 이상 하락함",
+      "미국의 대중국 AI 반도체 수출통제 강화로 중국 빅테크의 서버용 메모리 수요가 감소함",
+      "중국 기업들이 삼성전자와 SK하이닉스에 기존 구매계약 물량 축소 및 가격 인하를 요구 중"
+     ],
+     "interpretation": "AI 인프라 투자 열풍에도 불구하고 지정학적 리스크와 중국발 수요 둔화가 메모리 가격 조정의 직접적인 원인으로 작용하고 있습니다. 단기적으로 수익성 하방 압력이 커질 수 있습니다.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "중국 빅테크의 추가적인 주문 축소 여부와 메모리 제조사의 대응 전략을 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a2ea6066ab34fa14"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "내년 맞춤형 AI 칩 출하량 GPU 추월 전망",
+     "facts": [
+      "내년 글로벌 클라우드 AI 가속기 시장에서 맞춤형 AI 칩 출하량이 AI GPU를 넘어설 것으로 예상됨",
+      "구글과 아마존 등 대형 클라우드 업체들이 자체 AI 칩 도입을 가속화함",
+      "구글의 AI 가속기 출하량과 HBM 수요가 엔비디아에 근접할 전망"
+     ],
+     "interpretation": "클라우드 기업들의 자체 칩 내재화는 범용 GPU 의존도를 낮추려는 전략으로, 엔비디아의 시장 지배력에 장기적인 도전 요인이 될 수 있습니다.",
+     "affected_company_ids": [
+      "nvidia",
+      "alphabet",
+      "amazon"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "주요 클라우드 업체의 자체 칩 성능 검증 및 실제 데이터센터 도입 비중 변화를 주시해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1c6f0b5a7f49daf8"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "에코프로에이치엔, 마이크론에 허니컴 촉매 첫 공급",
+     "facts": [
+      "에코프로에이치엔이 반도체 공정 온실가스 저감용 허니컴 촉매 양산을 시작함",
+      "미국 마이크론이 첫 해외 고객사로 선정됨"
+     ],
+     "interpretation": "반도체 제조 공정의 친환경 규제 강화에 따라 관련 소재·부품 기업의 해외 진출 기회가 확대되고 있습니다.",
+     "affected_company_ids": [
+      "micron"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "해당 촉매의 추가적인 글로벌 반도체 기업 공급 확대 여부를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "abc34fce97e8aa11"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트 기술의 고도화와 함께 보안 및 통제 이슈가 부각되고 있으며, 기업들의 AI 도입이 실질적인 성과 창출 단계로 진입하고 있습니다.",
+   "stories": [
+    {
+     "headline": "구글, AI 에이전트 감시 기술 개발로 공격 성공률 3분의 1로 축소",
+     "facts": [
+      "구글 딥마인드가 자율형 AI 에이전트의 행동을 실시간 감시하는 기술을 개발함",
+      "프롬프트 인젝션 공격 성공률을 기존 대비 3분의 1 수준으로 낮춤",
+      "코딩 도구 '안티그래비티'와 '제미나이' 앱에 적용 시작"
+     ],
+     "interpretation": "AI 에이전트의 자율성이 높아짐에 따라 보안 취약점도 함께 증가하고 있습니다. 안전한 AI 운영을 위한 방어 기술 확보가 기업의 AI 서비스 경쟁력을 좌우할 것입니다.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "해당 보안 기술의 범용성 및 타 서비스로의 확장 적용 여부를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b34770f285c14f33"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "구글 제미나이 4 출시 이후 유료 구독자 2배 증가",
+     "facts": [
+      "구글이 제미나이 4 모델군 출시 이후 최고급 유료 요금제인 'AI 울트라' 구독 건수가 2배 이상 증가함",
+      "제미나이 앱 사용량도 역대 최고치를 기록함"
+     ],
+     "interpretation": "모델 성능 향상이 직접적인 유료 고객 확보와 매출 증대로 이어지는 선순환 구조가 확인되고 있습니다.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "유료 구독자 증가세가 지속될지 여부와 수익성 개선 지표를 확인해야 합니다.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "edb3e9fcbd7144c7"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "1c6f0b5a7f49daf8",
+   "title": "맞춤형 AI 칩 출하량 내년 GPU 추월...구글 HBM 수요 엔비디아 육박",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218789",
+   "source": "AI타임스"
+  },
+  {
+   "id": "a2ea6066ab34fa14",
+   "title": "서버용 DDR5 메모리 현물가격, 고점 대비 40% 하락",
+   "url": "https://zdnet.co.kr/view/?no=20261223155005",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "abc34fce97e8aa11",
+   "title": "에코프로에이치엔, 마이크론에 허니컴 촉매 첫 공급",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67321",
+   "source": "디일렉"
+  },
+  {
+   "id": "b34770f285c14f33",
+   "title": "구글, AI 에이전트 감시하는 AI 개발...프롬프트 인젝션 성공률 3분의 1로",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218813",
+   "source": "AI타임스"
+  },
+  {
+   "id": "edb3e9fcbd7144c7",
+   "title": "구글 \"제미나이 4 출시 이후 울트라 유료 구독 2배 이상 증가\"",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218812",
+   "source": "AI타임스"
+  }
+ ]
+}

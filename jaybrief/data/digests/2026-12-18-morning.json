@@ -1,0 +1,173 @@
+{
+ "generated_at": "2026-12-17T17:43:18Z",
+ "date": "2026-12-18",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "NVIDIA를 둘러싼 지정학적 리스크와 경영진 관련 불확실성이 고조되는 가운데, 미국 정부의 대중국 수출 통제 강화 및 공급망 보안 문제가 주요 이슈로 부상함.",
+   "stories": [
+    {
+     "headline": "NVIDIA 경영진 리스크 및 대중국 수출 통제 관련 의회 조사 가속화",
+     "facts": [
+      "미 의회는 NVIDIA의 대중국 AI 칩 밀수 연루 의혹에 대해 이사회 공개 증언을 요구함",
+      "NVIDIA CEO 젠슨 황의 사생활 관련 의혹이 정치적 쟁점으로 부상하며 트럼프 당선인과 시진핑 주석 간 대화 주제로 언급됨",
+      "상무부의 대중국 수출 통제 집행 지연과 관련해 하워드 러트닉 상무장관이 의회 청문회에서 질의를 받음"
+     ],
+     "interpretation": "NVIDIA를 둘러싼 정치적 압박이 최고 경영진의 거취 및 대중국 사업 전략에 대한 불확실성을 증폭시키고 있음. 특히 수출 통제 집행에 대한 의회의 강도 높은 조사는 향후 NVIDIA의 중국향 매출 구조에 직접적인 타격을 줄 수 있는 리스크 요인임.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미 의회의 NVIDIA 이사회 증언 내용 및 상무부의 추가적인 대중국 제재 조치 발표 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "3bea1f1abb439fab",
+      "7ec8a4ba082efa41",
+      "9e73416df0ddd21d",
+      "b158d964a9cb8627",
+      "96c6cc6fd7f13a86",
+      "705d88b1d7f17852"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "TSMC 및 NVIDIA의 미국 내 2nm 팹 투자 가시화",
+     "facts": [
+      "TSMC의 미국 텍사스 2nm 공장 건설에 NVIDIA와 Apple 등 주요 고객사가 지원 의사를 밝힘"
+     ],
+     "interpretation": "미국 내 최첨단 공정 생산 시설 확보는 지정학적 공급망 리스크를 완화하고 주요 고객사와의 결속력을 강화하는 전략적 움직임임.",
+     "affected_company_ids": [
+      "nvidia",
+      "tsmc"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "미국 내 팹 가동 시점 및 수율 안정화 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "0f73d3cfdbe5fc20"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "빅테크 기업들의 AI 서비스 관련 규제 리스크와 보안 취약점 문제가 부각되는 가운데, 기업들의 AI 인프라 투자 및 에이전트 도입이 지속되고 있음.",
+   "stories": [
+    {
+     "headline": "Alphabet, 아동 대상 Gemini 서비스 관련 10억 달러 합의금 지급",
+     "facts": [
+      "Alphabet(Google)은 13세 미만 아동 대상 Gemini 서비스 출시 과정에서 부모 동의 절차를 위반하여 FTC와 10억 달러 규모의 합의에 도달함",
+      "합의 조건으로 챗봇이 포함되지 않은 검색 옵션 제공이 포함됨"
+     ],
+     "interpretation": "AI 서비스의 아동 보호 및 개인정보 규제 준수 여부가 빅테크 기업의 재무적 리스크로 현실화됨. 향후 AI 서비스 출시 시 규제 당국의 감시 강도가 더욱 높아질 것으로 예상됨.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "이번 합의가 타 빅테크 기업의 AI 서비스 출시 전략에 미칠 영향.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "4f0c532d055d56f4",
+      "b4475a20af68e42c"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "Oracle, 20년 된 데이터베이스 보안 취약점 패치 발표",
+     "facts": [
+      "Oracle은 2002년부터 존재해 온 데이터베이스 보안 취약점(Oracle24Shell)을 수정함",
+      "해당 취약점은 자격 증명 없이 코드 실행이 가능하여 NHS 등 주요 기관의 주의가 요구됨"
+     ],
+     "interpretation": "장기간 방치된 보안 취약점은 기업용 소프트웨어의 신뢰도에 타격을 줄 수 있으며, 특히 클라우드 및 데이터 인프라 기업에 대한 보안 강화 요구가 거세질 것임.",
+     "affected_company_ids": [
+      "oracle"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "패치 적용 이후 추가적인 보안 사고 발생 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "5d0488d0944f4c30"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "3bea1f1abb439fab",
+   "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+   "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "7ec8a4ba082efa41",
+   "title": "Nvidia’s Huang admitted to affairs with more foreign nationals, sources say",
+   "url": "https://www.cnbc.com/2026/12/15/nvidia-jensen-huang-affairs-foreign-nationals-congress.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "9e73416df0ddd21d",
+   "title": "Trump says he spoke to Xi about allegations against Nvidia CEO Jensen Huang",
+   "url": "https://www.cnbc.com/2026/12/16/trump-xi-nvidia-huang.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "b158d964a9cb8627",
+   "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+   "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "96c6cc6fd7f13a86",
+   "title": "Chip stocks rally ahead of Lutnick's Nvidia grilling",
+   "url": "https://www.cnbc.com/2026/12/17/nvidia-lutnick-testimony-chips-tech-rebound.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "705d88b1d7f17852",
+   "title": "Government involvement in picking CEOs meets overwhelming opposition, CNBC survey finds",
+   "url": "https://www.cnbc.com/2026/12/17/trump-nvidia-ceo-government-intervention-cnbc-survey.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "0f73d3cfdbe5fc20",
+   "title": "TSMC's 2nm Texas fab draws backing from Apple, Nvidia and other top customers",
+   "url": "https://www.digitimes.com/news/a20261217VL200/tsmc-texas-taiwan-fab-qualcomm.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "5d0488d0944f4c30",
+   "title": "Oracle squashes critical database bug that's been lurking since 2002",
+   "url": "https://www.theregister.com/security/2026/12/17/oracle-squashes-critical-database-bug-thats-been-lurking-since-2002/5317373",
+   "source": "The Register"
+  },
+  {
+   "id": "4f0c532d055d56f4",
+   "title": "Google coughs up $1B payout after switching Gemini on for kids",
+   "url": "https://www.theregister.com/legal/2026/12/17/google-coughs-up-1b-payout-after-switching-gemini-on-for-kids/5317278",
+   "source": "The Register"
+  },
+  {
+   "id": "b4475a20af68e42c",
+   "title": "Google agrees $1B payout after switching Gemini on for kids",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/17/google-agrees-1b-payout-after-switching-gemini-on-for-kids/5317278",
+   "source": "The Register"
+  }
+ ]
+}

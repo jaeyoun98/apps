@@ -1,0 +1,142 @@
+{
+ "generated_at": "2026-12-26T17:25:15Z",
+ "date": "2026-12-27",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 섹터는 지정학적 리스크와 공급망 변화, 그리고 주요 기업의 AI 칩 수요 전망이 핵심 이슈로 부상하고 있습니다. 특히 엔비디아(Nvidia)를 둘러싼 대규모 구매 수요와 중국의 규제 대응, 그리고 삼성전자와 SK하이닉스의 저평가 국면 탈출 가능성에 시장의 관심이 집중되고 있습니다.",
+   "stories": [
+    {
+     "headline": "SpaceX, 2027년 엔비디아 칩 2,500억 달러 규모 구매 전망",
+     "facts": [
+      "SpaceX가 2027년 엔비디아 AI 칩 구매에 약 2,500억 달러를 지출할 것으로 보도됨",
+      "해당 보도는 관련 기업 공시 및 보고서를 근거로 함"
+     ],
+     "interpretation": "엔비디아의 매출 구조가 소수 대형 고객사에 집중되어 있음을 시사하며, AI 인프라 확장에 대한 민간 기업의 공격적인 투자가 지속되고 있음을 보여줌. 다만, 단일 고객사에 대한 의존도 심화는 향후 리스크 요인이 될 수 있음",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "SpaceX의 실제 구매 이행 여부 및 엔비디아의 고객사 다변화 추이 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "1104d0a99cea094d",
+      "86814f9fde1e0936",
+      "61ded49f67ade3a5"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "삼성전자·SK하이닉스, 16년 만의 저평가 신호 발생",
+     "facts": [
+      "삼성전자와 SK하이닉스 주가가 16년 만에 역사적 저평가 구간에 진입했다는 분석 제기",
+      "2027년 실적 반등 가능성에 대한 시장의 기대감이 공존"
+     ],
+     "interpretation": "메모리 반도체 사이클의 하단 통과 여부가 주가 반등의 핵심이며, AI 메모리 수요 확대가 실적 개선의 트리거가 될 것으로 전망됨",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "주요 메모리 제조사의 2027년 가이던스 및 분기 실적 추이",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "73943db84465ec39"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 및 AI 테크 섹터는 보안 이슈와 AI 에이전트의 실질적 활용 사례가 주목받고 있습니다. 특히 공공 클라우드 보안 사고와 신규 보안 기업의 고평가 논란이 시장의 주요 화두입니다.",
+   "stories": [
+    {
+     "headline": "엔키화이트햇, 상장 후 시총 1조 돌파…고평가 논란 지속",
+     "facts": [
+      "엔키화이트햇이 상장 9거래일 만에 시가총액 1조 원을 돌파함",
+      "올해 예상 실적 기준 PER이 250배를 상회하며 글로벌 보안 기업 대비 고평가 논란 발생",
+      "오는 28일부터 기관 보호예수 물량 해제 예정"
+     ],
+     "interpretation": "사이버 보안 수요 급증에 따른 기대감이 주가에 선반영되었으나, 실적 대비 밸류에이션 부담이 커 보호예수 해제 시 변동성이 확대될 가능성이 높음",
+     "affected_company_ids": [],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "12월 28일 보호예수 물량 출회에 따른 주가 흐름",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "6da4b25bf1f66f75"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "공공 클라우드 보안 사고 잇따라…보안 체계 허점 노출",
+     "facts": [
+      "NHN, KT에 이어 네이버클라우드까지 공공 클라우드 보안 사고 발생",
+      "클라우드 서비스의 보안 취약점이 공공 부문 전반의 리스크로 확산"
+     ],
+     "interpretation": "클라우드 전환 가속화에 따른 보안 인프라 강화가 시급하며, 이는 보안 솔루션 기업들에 대한 수요 증가로 이어질 수 있으나 해당 클라우드 사업자들의 신뢰도 타격은 불가피함",
+     "affected_company_ids": [],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "정부의 공공 클라우드 보안 가이드라인 강화 및 관련 기업의 대응책",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "a2719eef6c91e537"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "1104d0a99cea094d",
+   "title": "SpaceX Eyes $250B in Nvidia Chips in 2027: What the Filings Reveal",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZkNUUGMzOHpUV0tXZFZOS25RaEVURHJmdzNMRmt4TjdzMS0tcGh6X1Q5X1dKWHl4ZUFTRlZYU0I4NUU4ZkxtRTB0aUNFOGNfVVE1SjBiZWhmZFBoWWVGRFJYSGcwSmhoWlhoY0Y4SG45VFc4dXFRTVZnTnpmRGM2M1ZR?oc=5",
+   "source": "eWeek"
+  },
+  {
+   "id": "86814f9fde1e0936",
+   "title": "SpaceX on Track to Buy About $250 Billion of Nvidia Chips in 2027, Times Reports",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOanR3eURUUFc0NUxNN1kwTFcyTmNQZENtVUxJMnVaZ1J3RXE5bGwzR01HOEZveUxpNmlRckRqamhSeTVOYlRRcG4zV1MxTU5pTmt6NmItT0ZPWk1tcW5xanh1eW1oV0FJUWNLY0VJQmM0RVpHOEo5b3A5Z2pzMjdzVTU2SnlOR2thZW5HaktlN1dWMENLN253?oc=5",
+   "source": "immigration-analytics.com"
+  },
+  {
+   "id": "61ded49f67ade3a5",
+   "title": "Nvidia Could Generate $250 Billion From SpaceX Alone in 2027",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQndnUWFab1Q5NDBhR2Nrc3FzYXZGMm9jNTVXT19nU0ZvYmljSnJneWowY2pwWGhsN3lxNVZ6c0EzZVZHeVAzeGpRRkVZQkJLUHhMa2RZT1YzeHJtdnByeDAtbDhTZjNSRU9xRDZrdnluRkpXVVpSdmdHMThYM2phOFBVSWFMa1BWb1dQYzlld1BGUQ?oc=5",
+   "source": "Coinpaper"
+  },
+  {
+   "id": "73943db84465ec39",
+   "title": "[증시 PICK] 삼성전자·SK하이닉스, 16년간 없었던 저평가 신호…2027년 반전 올까",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1weGg0dWEzcTZIcnYzVGdRYzVzMXNUbUxNRXhZRV9BWFphUDBNdVQ0QjNyTHZQdG9EZHN2bmZ5dG5wRGp6Mmd6V2FHd1ljRERzelJIbzJ1bHN0T0tuTlAtdDZYS3o1Y0lBLTBVRDdB?oc=5",
+   "source": "데일리25"
+  },
+  {
+   "id": "6da4b25bf1f66f75",
+   "title": "엔키화이트햇, 시총 1조 돌파...PER 250배, 美 1등 보안업체도 제쳤다",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67355",
+   "source": "디일렉"
+  },
+  {
+   "id": "a2719eef6c91e537",
+   "title": "[초점] NHN·KT 이어 네이버클라우드까지 뚫렸다…공공 클라우드 보안 허점",
+   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBUanh4TzZhaUY1MXl0UXhRWjBoT3d0MjBsSW1hXy1GOFZ5SGdrcFlWWTJnM0x5dU5KaEZLTTlXb0ViMEFsVTRCQnR0SEFobkZRNU91QXljX2c0LS1IdjIxdkU5N0NGUmFFTEY4UUNB?oc=5",
+   "source": "알파경제"
+  }
+ ]
+}

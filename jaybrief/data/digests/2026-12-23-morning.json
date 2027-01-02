@@ -1,0 +1,130 @@
+{
+ "generated_at": "2026-12-22T18:50:47Z",
+ "date": "2026-12-23",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "메모리 반도체 분야에서는 HBM 기술 경쟁이 심화되는 가운데, 삼성전자가 검사 장비 도입을 통해 수율 확보에 나섰습니다. 한편, 차세대 패키징 및 AI 연산 가속기 관련 기술 개발과 파트너십이 활발히 진행되고 있습니다.",
+   "stories": [
+    {
+     "headline": "삼성전자, HBM 수율 개선 위해 Cubixel 검사 장비 도입",
+     "facts": [
+      "삼성전자가 HBM 생산 라인에 Cubixel과 공동 개발한 홀로그래픽 검사 시스템을 도입함",
+      "HBM의 적층 구조가 복잡해짐에 따라 정밀 검사 공정의 중요성이 커지고 있음"
+     ],
+     "interpretation": "HBM 시장 주도권 확보를 위해 공정 효율화와 수율 개선이 핵심 과제로 부상함. 검사 장비 고도화는 생산성 향상으로 이어질 수 있으나, 실제 수율 개선 효과는 향후 실적을 통해 확인 필요.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "삼성전자의 HBM 생산 수율 개선 및 공급 확대 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "7a111dd4d05c978d"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "메모리 반도체 업계, HBM 기술 경쟁 심화",
+     "facts": [
+      "삼성전자와 SK하이닉스의 HBM 경쟁이 기초 칩 설계 및 적층 기술 중심으로 전개됨"
+     ],
+     "interpretation": "HBM 시장의 기술적 난도가 높아지면서 단순 적층을 넘어선 패키징 및 칩 설계 역량이 기업의 경쟁력을 결정짓는 핵심 요소가 됨.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "주요 고객사의 차세대 HBM 채택 및 공급 계약 현황",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "83d3ac2c8f11fdb5"
+     ],
+     "importance": 2
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 및 플랫폼 기업들에 대한 규제 당국의 조사가 강화되고 있으며, AI 에이전트 기술의 실생활 적용이 가속화되고 있습니다.",
+   "stories": [
+    {
+     "headline": "이탈리아 당국, 구글과 마이크로소프트의 구독 서비스 조사",
+     "facts": [
+      "이탈리아 규제 당국이 구글과 마이크로소프트를 대상으로 구독 서비스 운영 방식에 대한 조사에 착수함",
+      "사용자가 지불한 비용에 상응하는 AI 및 게임 서비스가 제대로 제공되는지 여부를 확인 중"
+     ],
+     "interpretation": "빅테크 기업의 구독 모델에 대한 소비자 보호 규제가 강화되는 추세임. 조사 결과에 따라 서비스 정책 변경이나 과징금 등 재무적/운영적 리스크가 발생할 수 있음.",
+     "affected_company_ids": [
+      "alphabet",
+      "microsoft"
+     ],
+     "event_type": "policy",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "이탈리아 당국의 조사 결과 발표 및 타 국가로의 규제 확산 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "994f5e3fd3ac1676"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "메타, AI 에이전트 간 소셜 네트워크 연결 비전 제시",
+     "facts": [
+      "메타가 사용자의 AI 에이전트가 친구나 가족의 AI 에이전트와 직접 소통하여 일정을 조율하는 기술을 구상 중"
+     ],
+     "interpretation": "AI 에이전트가 단순한 비서를 넘어 서비스 간 연결 고리 역할을 수행함으로써 메타 플랫폼의 사용자 체류 시간과 생태계 영향력을 확대하려는 전략임.",
+     "affected_company_ids": [
+      "meta"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "AI 에이전트 간 상호운용성 기술의 실제 구현 및 사용자 수용도",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "b7840c5100353e3c"
+     ],
+     "importance": 1
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "83d3ac2c8f11fdb5",
+   "title": "[메모리 호황의 수명을 묻다 ③] 삼성·SK하이닉스 HBM 경쟁, 기초 칩·적층 기술로 옮겨갔다",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUS1wZ0NTYmpWbmFhbFNxMmFXOWRIemZJVFBUZWUwOEZrUTJYRkZCQm1WWHk4YWgxb29wUmwtZDdtNl9tYm1Hejg2WmNGWGhPMVpGQ2N0bkJZZm4tMFp5MHpvYjdOSWFMcEhRQXBtdVVXb1MxUGY4eWhTS3hkMDJIZm5GM201bEdE?oc=5",
+   "source": "글로벌이코노믹"
+  },
+  {
+   "id": "7a111dd4d05c978d",
+   "title": "Samsung taps Cubixel for HBM inspection tools",
+   "url": "https://www.digitimes.com/news/a20261222VL229/samsung-inspection-hbm-equipment-production.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "b7840c5100353e3c",
+   "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
+   "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
+   "source": "TechCrunch"
+  },
+  {
+   "id": "994f5e3fd3ac1676",
+   "title": "Italy probes Google and Microsoft over moving subscription goalposts",
+   "url": "https://www.theregister.com/saas/2026/12/22/italy-probes-google-and-microsoft-over-moving-subscription-goalposts/5318161",
+   "source": "The Register"
+  }
+ ]
+}

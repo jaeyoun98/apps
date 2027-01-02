@@ -1,0 +1,184 @@
+{
+ "generated_at": "2027-01-01T11:36:35Z",
+ "date": "2027-01-01",
+ "edition": "night",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "글로벌 AI 인프라 투자 지속에 따른 메모리 수요 및 가격 상승세가 확인되는 가운데, 국내 반도체 기업들은 용인 메가클러스터 구축과 AI 메모리 기술 고도화에 집중하고 있음.",
+   "stories": [
+    {
+     "headline": "애플, 삼성전자 메모리 가격 인상 30% 수용",
+     "facts": [
+      "시장조사업체 Sigmaintell에 따르면 애플이 삼성전자의 메모리 가격 인상 요구를 약 30% 수준에서 수용함",
+      "모바일 DRAM 계약 가격이 2027년 1분기부터 두 자릿수 성장세를 회복할 것으로 전망됨"
+     ],
+     "interpretation": "주요 고객사의 가격 인상 수용은 메모리 제조사의 수익성 개선과 판가 주도권 확보를 시사하며, 특히 모바일 수요 회복이 실적 반등의 핵심 동력이 될 것임.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "earnings",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "medium",
+     "watch_next": "타 고객사들의 가격 인상 수용 여부 및 분기 실적 가이던스 확인",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "13978b2de3062f70"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "용인 반도체 클러스터 공업용수 공급 개시 및 생태계 고도화",
+     "facts": [
+      "SK하이닉스가 조성 중인 용인반도체클러스터 1·2기 생산시설에 대한 공업용수 공급이 1일부터 시작됨",
+      "삼성전자와 SK하이닉스 등 주요 기업이 참여하는 용인 메가클러스터 생태계 고도화 추진"
+     ],
+     "interpretation": "생산 인프라의 적기 구축은 향후 대규모 생산 능력 확충의 필수 조건으로, 장기적인 공급 안정성과 비용 효율성 제고에 기여할 것임.",
+     "affected_company_ids": [
+      "samsung-electronics",
+      "sk-hynix"
+     ],
+     "event_type": "supply_chain",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "팹 건설 공정률 및 실제 양산 시점의 차질 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "11e75d114005806b",
+      "00391d1aa5f7deba"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "AI 칩 시장 경쟁 심화: 엔비디아 점유율 63% vs 구글 25%",
+     "facts": [
+      "에포크 AI 자료에 따르면 엔비디아의 AI 칩 연산 능력 공급 점유율은 63%를 기록함",
+      "구글이 자체 개발한 TPU를 앞세워 25% 점유율로 엔비디아를 추격 중"
+     ],
+     "interpretation": "엔비디아의 지배력은 여전히 강력하나, 빅테크 기업들의 자체 칩 개발 및 내재화 속도가 빨라지면서 장기적으로는 경쟁 구도가 다변화될 가능성이 있음.",
+     "affected_company_ids": [
+      "nvidia",
+      "amd",
+      "alphabet",
+      "amazon"
+     ],
+     "event_type": "market",
+     "impact": "mixed",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "주요 클라우드 사업자의 자체 칩 도입 비중 변화",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "afa637716d5a2b50"
+     ],
+     "importance": 3
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "AI 에이전트의 확산과 함께 보안 취약점 및 개인정보 유출 사고가 빈번해지며, 이에 대응하기 위한 규제와 보안 기술 투자가 강화되는 추세임.",
+   "stories": [
+    {
+     "headline": "서울대 구글 메일 개인정보 유출 및 대학가 사이버 보안 비상",
+     "facts": [
+      "서울대학교의 구글 이메일 서비스 유지보수 업체가 해킹당해 사용자 목록이 유출됨",
+      "연세대, 경희대 등 대학가를 대상으로 한 사이버 공격이 확산 중"
+     ],
+     "interpretation": "외부 유지보수 업체를 통한 공급망 공격이 현실화됨에 따라, 기업 및 기관의 보안 관리 체계 강화가 시급하며 이는 관련 보안 솔루션 수요 증가로 이어질 수 있음.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "immediate",
+     "confidence": "high",
+     "watch_next": "유사 보안 사고의 추가 발생 여부 및 보안 예산 증액 여부",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "323ced5cf93bd590",
+      "e886508dd203acf2"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "MS, 보안 특화 AI 모델 출시 및 AI 규제 본격화",
+     "facts": [
+      "마이크로소프트가 추론 비용을 9분의 1로 낮춘 보안 취약점 탐지 모델 출시",
+      "미국 뉴욕주 등에서 AI 기업의 안전 사고 보고 의무를 강화하는 RAISE Act 시행"
+     ],
+     "interpretation": "AI를 활용한 공격과 방어의 기술 경쟁이 격화되는 가운데, 법적 규제 강화는 AI 기업의 운영 비용 증가 및 컴플라이언스 부담으로 작용할 것임.",
+     "affected_company_ids": [
+      "microsoft",
+      "alphabet",
+      "meta"
+     ],
+     "event_type": "policy",
+     "impact": "mixed",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "주요 AI 기업들의 규제 준수 비용 및 보안 모델 성능 차별화",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "43a5bcca3318db23",
+      "4a85955da229b5b6"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "11e75d114005806b",
+   "title": "[신년사]'메이드 인 용인' 반도체 시대 개막…이상일 시장, 대도약 시동",
+   "url": "https://www.etnews.com/20270101000103",
+   "source": "전자신문"
+  },
+  {
+   "id": "13978b2de3062f70",
+   "title": "Apple reportedly accepts Samsung memory price increase of about 30%, Sigmaintell says",
+   "url": "https://www.digitimes.com/news/a20261231VL221/apple-samsung-price-dram-mobile-dram.html",
+   "source": "DigiTimes Asia"
+  },
+  {
+   "id": "afa637716d5a2b50",
+   "title": "엔비디아, AI 칩 연산량 점유율 63%...구글 TPU 25%로 추격",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219090",
+   "source": "AI타임스"
+  },
+  {
+   "id": "00391d1aa5f7deba",
+   "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+   "url": "https://www.etnews.com/20270101000055",
+   "source": "전자신문"
+  },
+  {
+   "id": "43a5bcca3318db23",
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "url": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "source": "CNBC Technology"
+  },
+  {
+   "id": "323ced5cf93bd590",
+   "title": "서울대, 유지보수 업체 해킹에 이메일 사용자 목록 유출",
+   "url": "https://zdnet.co.kr/view/?no=20270101170547",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "e886508dd203acf2",
+   "title": "서울대 구글 메일 개인정보 유출…대학가 사이버 보안 비상",
+   "url": "https://www.etnews.com/20270101000088",
+   "source": "전자신문"
+  },
+  {
+   "id": "4a85955da229b5b6",
+   "title": "MS, GPT-6 사이버에 육박하는 보안 모델 출시...추론 비용 9분의 1",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219087",
+   "source": "AI타임스"
+  }
+ ]
+}

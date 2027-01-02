@@ -1,0 +1,99 @@
+{
+ "generated_at": "2026-12-29T19:40:55Z",
+ "date": "2026-12-30",
+ "edition": "morning",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "반도체 섹터는 AI 투자 지속 가능성에 대한 시장의 의구심과 주요 기업의 마케팅 전략 변화가 관찰됨.",
+   "stories": [
+    {
+     "headline": "NVIDIA, AI 투자 회의론 및 규제 당국 압박 직면",
+     "facts": [
+      "NVIDIA가 AI 투자 수익성에 의문을 제기하는 투자자들과 규제 당국의 압박을 받고 있음."
+     ],
+     "interpretation": "AI 인프라 지출의 실질적 수익화(ROI)에 대한 시장의 의구심이 커지면서 NVIDIA의 밸류에이션 유지에 부담으로 작용할 가능성이 있음.",
+     "affected_company_ids": [
+      "nvidia"
+     ],
+     "event_type": "market",
+     "impact": "negative",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "주요 빅테크 기업들의 차기 분기 AI 설비 투자(CAPEX) 가이던스 변화를 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "e2ec98ad65915747"
+     ],
+     "importance": 3
+    },
+    {
+     "headline": "삼성전자, '2027 삼성전자 세일 페스타' 통해 모바일 및 가전 판매 촉진",
+     "facts": [
+      "삼성전자가 2027년 1월 1일부터 2월 15일까지 대규모 할인 행사인 '삼세페'를 진행함.",
+      "기존 가전 중심에서 스마트폰(갤럭시 S26 시리즈 등)으로 행사 품목을 확대함."
+     ],
+     "interpretation": "연초 가전 및 모바일 제품의 재고 소진과 매출 극대화를 위한 전략으로, 단기적인 실적 방어 및 시장 점유율 확보에 긍정적임.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "행사 종료 후 모바일 및 가전 부문의 분기 실적 개선 여부를 확인해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "eeb8e78505680a75"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "소프트웨어 및 IT 인프라 분야에서는 AI 버블론에 대한 경영진의 반박과 효율적인 로컬 솔루션 도입 트렌드가 나타남.",
+   "stories": [
+    {
+     "headline": "HPE CEO, AI 버블론 일축하며 2030년까지 강력한 수요 강조",
+     "facts": [
+      "HPE CEO 안토니오 네리가 AI 버블은 없으며, 자금 조달이 지속되는 한 2030년까지 강력한 수요가 이어질 것으로 전망함."
+     ],
+     "interpretation": "AI 인프라 시장의 장기적 성장성에 대한 확신을 표명했으나, 자금 조달 환경 변화가 성장의 핵심 변수임을 시사함.",
+     "affected_company_ids": [],
+     "event_type": "market",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "medium",
+     "watch_next": "글로벌 금리 환경 및 기업들의 AI 관련 자본 지출 추이를 모니터링해야 함.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "f023830cf4000d75"
+     ],
+     "importance": 2
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "e2ec98ad65915747",
+   "title": "Nvidia Pressured by Skeptical Lawmakers, Leery AI Investors",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPS2lCdDFmYkY0aFRUNURzUWo2dTFTVHAyeTdKOUd0Q3pWSFpUOXZpYmV1MG1YeVBUTlRCRnFhX1I4eFRPSUJlRlZYeDM4ZXRTM2NXOUdwcGwySFlESUwzWkxEalpKNjVqS1U2QXN4Q0pjZzVOTHpSa2VBckdjV1djTDEtYWhreUFFQkdBWF9YOGt1RWhERDNiSTJaWUJDYWl6ZjRWWTVfWXg4b3V4MVVSTGc1RWpIUHlsMDdVTW9HQm42VHBFUEE?oc=5",
+   "source": "Bloomberg.com"
+  },
+  {
+   "id": "eeb8e78505680a75",
+   "title": "삼성전자, 스마트폰 더하고 소상공인 혜택 넓힌 '2027 삼성전자 세일 페스타' 진행",
+   "url": "https://www.kipost.net/news/articleView.html?idxno=344481",
+   "source": "KIPOST"
+  },
+  {
+   "id": "f023830cf4000d75",
+   "title": "HPE boss says there's no AI bubble, just a possible shortage of bottomless money",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/29/hpe-boss-says-theres-no-ai-bubble-just-a-possible-shortage-of-bottomless-money/5317461",
+   "source": "The Register"
+  }
+ ]
+}

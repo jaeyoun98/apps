@@ -1,0 +1,159 @@
+{
+ "generated_at": "2027-01-02T02:46:28Z",
+ "date": "2027-01-02",
+ "edition": "noon",
+ "model": "gemini-3.1-flash-lite",
+ "themes": [
+  {
+   "theme": "semi",
+   "overview": "SK하이닉스의 조직 개편 및 AI 기술 경쟁력 강화 의지와 삼성전자의 차세대 디스플레이 제품군 확대 등 국내 주요 반도체 기업의 전략적 움직임이 두드러짐.",
+   "stories": [
+    {
+     "headline": "SK하이닉스, 전략·재무 등 핵심 조직 서린빌딩 이전 및 AI 기술 주도권 강조",
+     "facts": [
+      "SK하이닉스가 전략·재무·영업 등 주요 조직을 2028년 1월까지 SK서린빌딩으로 이전할 계획임.",
+      "곽노정 SK하이닉스 사장은 신년사를 통해 AI 산업 내 메모리 중요성을 언급하며 변화와 실행 속도를 강조함."
+     ],
+     "interpretation": "그룹 본사 인근으로의 핵심 조직 이전은 반도체 사업의 그룹 내 위상 강화와 의사결정 효율화를 의미하며, AI 메모리 시장에서의 기술 격차 유지를 위한 경영진의 강한 의지가 반영됨.",
+     "affected_company_ids": [
+      "sk-hynix"
+     ],
+     "event_type": "other",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "조직 이전 이후의 구체적인 AI 메모리 로드맵 및 투자 효율성 개선 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "3441d9c80d4bd0c1",
+      "5b505cb9d8824972",
+      "3d01d190109cc96a"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "삼성전자, 2027년형 오디세이 OLED 게이밍 모니터 라인업 공개",
+     "facts": [
+      "삼성전자가 49인치 360Hz 주사율을 구현한 OLED 게이밍 모니터를 포함해 총 6종의 신제품을 공개함.",
+      "1월 4일 미국 라스베이거스 '더 퍼스트룩' 행사에서 공식 발표 예정."
+     ],
+     "interpretation": "고성능 게이밍 디스플레이 시장에서의 기술 리더십을 공고히 하려는 전략으로, 프리미엄 OLED 제품군 확대를 통한 수익성 개선이 기대됨.",
+     "affected_company_ids": [
+      "samsung-electronics"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "신제품 출시 이후 시장 반응 및 프리미엄 모니터 부문 매출 기여도.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "9377cc1012eedb65"
+     ],
+     "importance": 1
+    }
+   ]
+  },
+  {
+   "theme": "sw",
+   "overview": "글로벌 AI 규제 강화 움직임과 빅테크 기업의 AI 보안 이슈가 부각되는 가운데, 전장 및 로봇 분야에서의 AI 협력 생태계가 확장되고 있음.",
+   "stories": [
+    {
+     "headline": "LG전자, CES 2027서 AI 전장 솔루션 공개…엔비디아·구글 등과 협력",
+     "facts": [
+      "LG전자가 차량용 AI 통합 솔루션 'LG 온스파이어'를 CES 2027에서 공개함.",
+      "엔비디아, 퀄컴, 구글과의 협력을 통해 AI 중심 자동차 플랫폼으로 사업 영역을 확장함."
+     ],
+     "interpretation": "전장 사업이 단순 부품 공급에서 AI 기반 플랫폼 사업으로 진화하고 있으며, 글로벌 테크 기업들과의 파트너십은 LG전자의 전장 소프트웨어 경쟁력을 높이는 핵심 동력이 될 것임.",
+     "affected_company_ids": [
+      "nvidia",
+      "alphabet"
+     ],
+     "event_type": "product",
+     "impact": "positive",
+     "horizon": "long_term",
+     "confidence": "high",
+     "watch_next": "CES 2027에서 공개될 구체적인 협력 성과 및 완성차 업체들의 채택 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "36785c2d88b1dfeb"
+     ],
+     "importance": 2
+    },
+    {
+     "headline": "구글 제미나이 코드 유출 및 앤트로픽 개인정보 수집 논란 등 AI 보안 리스크 확대",
+     "facts": [
+      "구글의 제미나이 모델 호스팅 클라우드 테스트 환경에서 코드 유출 사고가 발생함.",
+      "앤트로픽이 클로드 모델의 개인정보 수집 및 외부 전송 사고에 대해 사과하고 전면 감사에 착수함."
+     ],
+     "interpretation": "AI 모델의 기술 자산 유출과 사용자 정보 보호 문제는 빅테크 기업의 신뢰도에 직접적인 타격을 줄 수 있으며, 향후 AI 보안 및 거버넌스 관련 비용 증가가 예상됨.",
+     "affected_company_ids": [
+      "alphabet"
+     ],
+     "event_type": "other",
+     "impact": "negative",
+     "horizon": "quarter",
+     "confidence": "high",
+     "watch_next": "해당 기업들의 보안 강화 조치 및 규제 당국의 후속 대응 여부.",
+     "upcoming_event_ids": [],
+     "article_ids": [
+      "d184adab26dde83b",
+      "74d5f2df6e7718c0",
+      "58cdc6faf7bc1e57"
+     ],
+     "importance": 3
+    }
+   ]
+  }
+ ],
+ "articles": [
+  {
+   "id": "36785c2d88b1dfeb",
+   "title": "LG전자, CES서 자동차 AI '온스파이어' 공개...엔비디아·퀄컴·구글과 협력",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219107",
+   "source": "AI타임스"
+  },
+  {
+   "id": "3441d9c80d4bd0c1",
+   "title": "SK하이닉스, 전략·재무·영업 조직 서린빌딩으로…SK이노베이션은 수송동 이전",
+   "url": "https://www.etnews.com/20270102000027",
+   "source": "전자신문"
+  },
+  {
+   "id": "5b505cb9d8824972",
+   "title": "곽노정 SK하이닉스 사장 “AI가 세상을 바꾸는 속도보다 변화 빨라야”",
+   "url": "https://www.etnews.com/20270102000025",
+   "source": "전자신문"
+  },
+  {
+   "id": "3d01d190109cc96a",
+   "title": "곽노정 SK하이닉스 사장 \"AI 속도보다 우리 변화가 더 빨라야\"",
+   "url": "https://zdnet.co.kr/view/?no=20270102084305",
+   "source": "ZDNet Korea"
+  },
+  {
+   "id": "9377cc1012eedb65",
+   "title": "삼성전자, 49인치 360Hz OLED 모니터 공개",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67593",
+   "source": "디일렉"
+  },
+  {
+   "id": "d184adab26dde83b",
+   "title": "구글 제미나이 코드 털렸다…AI 핵심 기술도 해커 표적",
+   "url": "https://www.thelec.kr/news/articleView.html?idxno=67595",
+   "source": "디일렉"
+  },
+  {
+   "id": "74d5f2df6e7718c0",
+   "title": "앤트로픽, 잇단 개인정보 수집 사고 사과...전면 감사 착수",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219114",
+   "source": "AI타임스"
+  },
+  {
+   "id": "58cdc6faf7bc1e57",
+   "title": "클로드, 최신 모델일수록 사용자 추적에 적극적...25회 모두 구현",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=219112",
+   "source": "AI타임스"
+  }
+ ]
+}
